@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "10_Capability_Study.pdf",
+ "rel_path": "10_Capability_Study.pdf",
+ "sha256": "8395eca9d632bb899d40d14fd00730563bf73a2b2d2a16d6bae95b9d04d5b40c",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nInitial Process Capability Study\n Document\nDoc No.\nRev\nPart Number\nSupplier\nInitial Process Capability Study\nCAP-3306-1180\nA\n3306-1108 (Bracket, Pump Mount)\nProseware Machining\nRun 2026-09-24 to 2026-09-26 on 5-axis Cell 4 (5X-200). 25 subgroups of 5 (n = 125). Measured with CMM-04,\nBG-11 and PR-07. Requirement: Cpk >= 1.33.\nCharacteristic\nn\nMean (mm)\nStd Dev (mm)\nCpk\nOverall length\n125\n64.004\n0.0160\n2.00\nBore diameter\n125\n8.0075\n0.0015\n1.67\nHole spacing\n125\n24.998\n0.0080\n2.00\nThickness\n125\n6.352\n0.0100\n1.60\nBore surface finish Ra (um), one-sided\n125\n0.56\n0.0500\n1.60\nConclusion: all characteristics meet Cpk >= 1.33. The process is capable."
+  }
+ ],
+ "warnings": []
+}

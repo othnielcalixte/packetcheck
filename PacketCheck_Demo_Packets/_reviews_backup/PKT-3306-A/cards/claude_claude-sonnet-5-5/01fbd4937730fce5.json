@@ -1,0 +1,93 @@
+{
+ "file_name": "12_Passivation_Cert.pdf",
+ "rel_path": "12_Passivation_Cert.pdf",
+ "sha256": "01fbd4937730fce51a20f13463199b6f6f1171baf3a54af5f17631ce07d7c1d3",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:15",
+ "doc_type": "test_report",
+ "title": "Certificate of Passivation",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "A synthetic certificate of passivation issued for Proseware Machining covering 400 pieces of part 3306-1180, processed on 2026-09-20 to ASTM A380. It states the parts were cleaned, passivated and water immersion tested for 24 h with no rust observed. No signature, certifier, lot number or revision is shown.",
+ "facts": [
+  {
+   "kind": "other",
+   "subject": "Customer",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number",
+   "value": "3306-1180",
+   "location": "page 1",
+   "quote": "3306-1180",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "measurement",
+   "subject": "Quantity",
+   "value": "400",
+   "location": "page 1",
+   "quote": "400",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "Process date",
+   "value": "2026-09-20",
+   "location": "page 1",
+   "quote": "2026-09-20",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Passivation specification",
+   "value": "ASTM A380",
+   "location": "page 1",
+   "quote": "ASTM A380",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Water immersion test (24 h)",
+   "value": "no rust observed",
+   "location": "page 1",
+   "quote": "tested (water immersion, 24 h) with no rust observed",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [
+  {
+   "severity": "major",
+   "what": "The certificate has no signature, name or approval block for the processor or QA, and no authorizing date. The certificate cannot be attributed to a responsible party.",
+   "location": "page 1",
+   "quote": "Certificate of Passivation",
+   "why": "A certificate without a signed attestation or certifier identity is not verifiable evidence of special process compliance.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "severity": "minor",
+   "what": "No lot/heat number, part revision, or passivation method/type (e.g. nitric or citric) is given, and the test is stated without acceptance criteria detail. Traceability to the material lot and process is incomplete.",
+   "location": "page 1",
+   "quote": "Parts were cleaned, passivated and tested (water immersion, 24 h) with no rust observed.",
+   "why": "Missing traceability and process details weaken the link to the PPAP parts and ASTM A380 requirements.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "notes": []
+}

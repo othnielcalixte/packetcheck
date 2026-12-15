@@ -1,0 +1,108 @@
+{
+ "file_name": "11_Material_Cert_Heat_K44718.pdf",
+ "rel_path": "11_Material_Cert_Heat_K44718.pdf",
+ "sha256": "368202ec0d98d2c07d48c589f49c0dd24f985ecfbde1cd9bbb8ba82465f3e859",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:06",
+ "doc_type": "material_cert",
+ "title": "Mill Test Certificate",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [],
+ "summary": "Mill test certificate for 316L stainless steel bar, 25 mm diameter, heat K44718, to ASTM A276, dated 2026-08-30. Chemical results for C, Cr, Ni and Mo are all within the stated requirements, and the mill certifies conformance to ASTM A276 316L. The text carries no signature block, certifier name, or mill identification.",
+ "facts": [
+  {
+   "kind": "material",
+   "subject": "Product",
+   "value": "316L stainless steel bar",
+   "location": "page 1",
+   "quote": "316L stainless steel bar",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Material specification",
+   "value": "ASTM A276",
+   "location": "page 1",
+   "quote": "ASTM A276",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Heat number",
+   "value": "K44718",
+   "location": "page 1",
+   "quote": "K44718",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "measurement",
+   "subject": "Size",
+   "value": "Dia 25 mm",
+   "location": "page 1",
+   "quote": "Dia 25 mm",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "Certificate date",
+   "value": "2026-08-30",
+   "location": "page 1",
+   "quote": "2026-08-30",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Carbon (C)",
+   "value": "0.021 % vs 0.030 max",
+   "location": "page 1",
+   "quote": "0.030 max",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Chromium (Cr)",
+   "value": "17.2 % vs 16.0 - 18.0",
+   "location": "page 1",
+   "quote": "16.0 - 18.0",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Nickel (Ni)",
+   "value": "12.1 % vs 10.0 - 14.0",
+   "location": "page 1",
+   "quote": "10.0 - 14.0",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Molybdenum (Mo)",
+   "value": "2.3 % vs 2.0 - 3.0",
+   "location": "page 1",
+   "quote": "2.0 - 3.0",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Conformance statement",
+   "value": "We certify the material conforms to ASTM A276 316L.",
+   "location": "page 1",
+   "quote": "We certify the material conforms to ASTM A276 316L.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

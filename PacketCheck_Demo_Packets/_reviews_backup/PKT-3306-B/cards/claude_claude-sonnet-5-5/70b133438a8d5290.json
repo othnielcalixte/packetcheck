@@ -1,0 +1,182 @@
+{
+ "file_name": "03_PPAP_Checklist.xlsx",
+ "rel_path": "03_PPAP_Checklist.xlsx",
+ "sha256": "70b133438a8d5290057cdb15f5981daf5eb374ab76cd1802452f6e2edc1bb2f1",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:07:52",
+ "doc_type": "ppap_checklist",
+ "title": "PPAP Checklist - 3306-1180 Rev C - CR-2026-1122",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "PPAP checklist for part 3306-1180 Rev C under change request CR-2026-1122. It lists 15 PPAP elements, 14 of them required and submitted with file references, and the Appearance Approval Report as not required (N/A). The sheet carries no signature or approval block and no dates.",
+ "facts": [
+  {
+   "kind": "part_number",
+   "subject": "Part number and revision",
+   "value": "3306-1180 Rev C",
+   "location": "sheet Checklist, R2",
+   "quote": "PPAP Checklist - 3306-1180 Rev C - CR-2026-1122",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Change request",
+   "value": "CR-2026-1122",
+   "location": "sheet Checklist, R2",
+   "quote": "PPAP Checklist - 3306-1180 Rev C - CR-2026-1122",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Part Submission Warrant file",
+   "value": "02_PSW_3306-1180.pdf",
+   "location": "sheet Checklist, R4",
+   "quote": "Part Submission Warrant | Y | Y | 02_PSW_3306-1180.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Design Record (Drawing) file",
+   "value": "04_Drawing_3306-1180_RevC.pdf",
+   "location": "sheet Checklist, R5",
+   "quote": "Design Record (Drawing) | Y | Y | 04_Drawing_3306-1180_RevC.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Process Flow Diagram file",
+   "value": "05_Process_Flow_3306-1180.pdf",
+   "location": "sheet Checklist, R6",
+   "quote": "Process Flow Diagram | Y | Y | 05_Process_Flow_3306-1180.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "PFMEA file",
+   "value": "06_PFMEA_3306-1180.xlsx",
+   "location": "sheet Checklist, R7",
+   "quote": "PFMEA | Y | Y | 06_PFMEA_3306-1180.xlsx",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Control Plan file",
+   "value": "07_Control_Plan_3306-1180.xlsx",
+   "location": "sheet Checklist, R8",
+   "quote": "Control Plan | Y | Y | 07_Control_Plan_3306-1180.xlsx",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "MSA Studies file",
+   "value": "08_MSA_GRR_BG-11.pdf",
+   "location": "sheet Checklist, R9",
+   "quote": "MSA Studies | Y | Y | 08_MSA_GRR_BG-11.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Dimensional Results file",
+   "value": "09_Dimensional_Results.xlsx",
+   "location": "sheet Checklist, R10",
+   "quote": "Dimensional Results | Y | Y | 09_Dimensional_Results.xlsx",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Capability study file",
+   "value": "10_Capability_Study.pdf",
+   "location": "sheet Checklist, R11",
+   "quote": "Initial Process Studies (Capability) | Y | Y | 10_Capability_Study.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Material Certification file (heat number)",
+   "value": "11_Material_Cert_Heat_K44718.pdf",
+   "location": "sheet Checklist, R12",
+   "quote": "Material Certification | Y | Y | 11_Material_Cert_Heat_K44718.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Passivation Certificate file",
+   "value": "12_Passivation_Cert.pdf",
+   "location": "sheet Checklist, R13",
+   "quote": "Passivation Certificate | Y | Y | 12_Passivation_Cert.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "OQ Protocol file",
+   "value": "13_OQ_Protocol_OQ-3306-02.pdf",
+   "location": "sheet Checklist, R14",
+   "quote": "OQ Protocol | Y | Y | 13_OQ_Protocol_OQ-3306-02.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "OQ Report file",
+   "value": "14_OQ_Report_OQR-3306-02.pdf",
+   "location": "sheet Checklist, R15",
+   "quote": "OQ Report | Y | Y | 14_OQ_Report_OQR-3306-02.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Calibration Records file",
+   "value": "15_Calibration_Records.pdf",
+   "location": "sheet Checklist, R16",
+   "quote": "Calibration Records | Y | Y | 15_Calibration_Records.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Training Records file",
+   "value": "16_Training_Records_Cell4.pdf",
+   "location": "sheet Checklist, R17",
+   "quote": "Training Records - Cell 4 operators | Y | Y | 16_Training_Records_Cell4.pdf",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "other",
+   "subject": "Appearance Approval Report status",
+   "value": "Required N, Submitted N/A, No appearance requirement",
+   "location": "sheet Checklist, R18",
+   "quote": "Appearance Approval Report | N | N/A |  | No appearance requirement",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  },
+  {
+   "kind": "signature",
+   "subject": "Checklist approval/signature block",
+   "value": "blank",
+   "location": "sheet Checklist",
+   "quote": "PPAP Element | Required | Submitted | File Reference | Notes",
+   "check": "verified",
+   "found_in": "sheet Checklist"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

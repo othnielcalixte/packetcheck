@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "03_PPAP_Checklist.xlsx",
+ "rel_path": "03_PPAP_Checklist.xlsx",
+ "sha256": "70b133438a8d5290057cdb15f5981daf5eb374ab76cd1802452f6e2edc1bb2f1",
+ "ext": ".xlsx",
+ "method": "openpyxl",
+ "units": [
+  {
+   "label": "sheet Checklist",
+   "text": "R1: SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nR2: PPAP Checklist - 3306-1180 Rev C - CR-2026-1122\nR3: PPAP Element | Required | Submitted | File Reference | Notes\nR4: Part Submission Warrant | Y | Y | 02_PSW_3306-1180.pdf\nR5: Design Record (Drawing) | Y | Y | 04_Drawing_3306-1180_RevC.pdf\nR6: Process Flow Diagram | Y | Y | 05_Process_Flow_3306-1180.pdf\nR7: PFMEA | Y | Y | 06_PFMEA_3306-1180.xlsx\nR8: Control Plan | Y | Y | 07_Control_Plan_3306-1180.xlsx\nR9: MSA Studies | Y | Y | 08_MSA_GRR_BG-11.pdf\nR10: Dimensional Results | Y | Y | 09_Dimensional_Results.xlsx\nR11: Initial Process Studies (Capability) | Y | Y | 10_Capability_Study.pdf\nR12: Material Certification | Y | Y | 11_Material_Cert_Heat_K44718.pdf\nR13: Passivation Certificate | Y | Y | 12_Passivation_Cert.pdf\nR14: OQ Protocol | Y | Y | 13_OQ_Protocol_OQ-3306-02.pdf\nR15: OQ Report | Y | Y | 14_OQ_Report_OQR-3306-02.pdf\nR16: Calibration Records | Y | Y | 15_Calibration_Records.pdf\nR17: Training Records - Cell 4 operators | Y | Y | 16_Training_Records_Cell4.pdf\nR18: Appearance Approval Report | N | N/A |  | No appearance requirement"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "09_Dimensional_Results.xlsx",
+ "rel_path": "09_Dimensional_Results.xlsx",
+ "sha256": "d0976ddf08b6fe22587ab21c80b75fcdcada672f2d63418116a62eb4f77560db",
+ "ext": ".xlsx",
+ "method": "openpyxl",
+ "units": [
+  {
+   "label": "sheet Dimensional Results",
+   "text": "R1: SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nR2: Drawing | 3306-1180 Rev C | Inspection date | 2026-09-22 | Inspector | L. Moreno\nR3: Balloon | Characteristic | Requirement | Gauge | S1 | S2 | S3 | S4 | S5 | Result\nR4: 1 | Overall length | 64.00 ±0.10 | CMM-04 | 64.02 | 63.98 | 64.01 | 64 | 63.99 | PASS\nR5: 2 | Bore diameter | 8.000 +0.015 / -0.000 | BG-11 | 8.006 | 8.009 | 8.007 | 8.01 | 8.008 | PASS\nR6: 3 | Hole spacing | 25.00 ±0.05 | CMM-04 | 25.01 | 24.99 | 25 | 25.02 | 24.99 | PASS\nR7: 4 | Flatness | 0.02 max | CMM-04 | 0.011 | 0.009 | 0.013 | 0.01 | 0.012 | PASS\nR8: 5 | Bore surface finish Ra (um) | 0.8 max | PR-07 | 0.52 | 0.61 | 0.48 | 0.57 | 0.55 | PASS\nR9: 6 | Thickness | 6.35 ±0.05 | CMM-04 | 6.36 | 6.412 | 6.34 | 6.35 | 6.37 | PASS"
+  }
+ ],
+ "warnings": []
+}

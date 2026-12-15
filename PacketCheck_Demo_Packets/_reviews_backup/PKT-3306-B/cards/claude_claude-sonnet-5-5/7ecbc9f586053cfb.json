@@ -1,0 +1,110 @@
+{
+ "file_name": "05_Process_Flow_3306-1180.pdf",
+ "rel_path": "05_Process_Flow_3306-1180.pdf",
+ "sha256": "7ecbc9f586053cfb4fb7635c10b4823e3edbc8fa5c2044ea86726d4470df36c7",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:08:07",
+ "doc_type": "process_flow",
+ "title": "Process Flow Diagram",
+ "doc_number": "PFD-3306-1180",
+ "revision": "C",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Process Flow Diagram PFD-3306-1180 Rev C for part 3306-1180 (Bracket, Pump Mount) at Proseware Machining. It lists nine steps from receiving 316L bar stock through CNC machining, deburr, passivation, inspection, cleaning/packaging and shipping. No approval or signature block appears in the text.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "Document number",
+   "value": "PFD-3306-1180",
+   "location": "page 1",
+   "quote": "PFD-3306-1180",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "revision",
+   "subject": "Document revision",
+   "value": "C",
+   "location": "page 1",
+   "quote": "PFD-3306-1180\nC",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number and description",
+   "value": "3306-1180 (Bracket, Pump Mount)",
+   "location": "page 1",
+   "quote": "3306-1180 (Bracket, Pump Mount)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Supplier",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "material",
+   "subject": "Raw material",
+   "value": "316L bar stock",
+   "location": "page 1",
+   "quote": "Receive 316L bar stock; verify material certification",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "CNC machining cell and fixture (Step 30)",
+   "value": "5-axis Cell 4 (5X-200), hydraulic fixture HF-3306",
+   "location": "page 1",
+   "quote": "CNC machining on 5-axis Cell 4 (5X-200), hydraulic fixture HF-3306",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Passivation (Step 50)",
+   "value": "Outside process, ASTM A967",
+   "location": "page 1",
+   "quote": "Passivation (outside process, ASTM A967)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Dimensional inspection equipment (Step 60)",
+   "value": "CMM-04, bore gauge BG-11",
+   "location": "page 1",
+   "quote": "Dimensional inspection (CMM-04, bore gauge BG-11)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Bore surface finish check equipment (Step 70)",
+   "value": "profilometer PR-07",
+   "location": "page 1",
+   "quote": "Bore surface finish check (profilometer PR-07)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Process step sequence",
+   "value": "10 Receive, 20 Saw cut, 30 CNC machining, 40 Deburr, 50 Passivation, 60 Dimensional inspection, 70 Bore surface finish check, 80 Clean and package, 90 Ship",
+   "location": "page 1",
+   "quote": "Clean and package",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

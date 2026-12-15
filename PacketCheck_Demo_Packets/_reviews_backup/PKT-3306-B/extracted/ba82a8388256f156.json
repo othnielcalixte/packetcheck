@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "16_Training_Records_Cell4.pdf",
+ "rel_path": "16_Training_Records_Cell4.pdf",
+ "sha256": "ba82a8388256f15675194658229122b43324d797305af34a4c26d9c506094e3b",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nTraining Records - Cell 4 Operators\n Operator\nTraining\nWork Instruction\nDate\nTrainer\nJ. Alvarez\n5-axis Cell 4 operation\nWI-3306-30 Rev C\n2026-09-10\nT. Okoye\nK. Brooks\n5-axis Cell 4 operation\nWI-3306-30 Rev C\n2026-09-10\nT. Okoye"
+  }
+ ],
+ "warnings": []
+}

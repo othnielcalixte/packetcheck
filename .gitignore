@@ -1,0 +1,14 @@
+.env
+.venv/
+reviews/
+__pycache__/
+.pytest_cache/
+packets/
+.DS_Store
+*.pyc
+
+# Personal / not part of the submission
+CLAUDE.md
+PRESENTATION_BRIEF.md
+PacketCheck_AI_One_Pager*.docx
+KRISTIN SLIDES DESIGN.pptx

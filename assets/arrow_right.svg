@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340">
+ <defs>
+  <pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+   <rect width="7" height="7" fill="#fff"/><line x1="0" y1="0" x2="0" y2="7" stroke="#111" stroke-width="2.4"/>
+  </pattern>
+  <pattern id="hl" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+   <rect width="9" height="9" fill="#fff"/><line x1="0" y1="0" x2="0" y2="9" stroke="#111" stroke-width="1.6"/>
+  </pattern>
+  <filter id="pencil" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+   <feDisplacementMap in="SourceGraphic" in2="n" scale="2.8" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+ </defs>
+ <g filter="url(#pencil)" transform="translate(240,0) scale(-1,1)"><g stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M 14 170 L 182 80 L 148 170 L 182 260 Z" fill="url(#h)"/>
+  <line x1="148" y1="170" x2="200" y2="170" stroke-width="4"/>
+  <rect x="200" y="48" width="12" height="244" rx="3" fill="#111"/>
+ </g></g>
+</svg>

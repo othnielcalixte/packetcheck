@@ -1,0 +1,193 @@
+{
+ "file_name": "01_Cover_Letter_CR-2026-1122.docx",
+ "rel_path": "01_Cover_Letter_CR-2026-1122.docx",
+ "sha256": "c523c0e36916bf72584f0ffa80b681851f0aba2414c86d516eb1d2312317b711",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:07:36",
+ "doc_type": "cover_letter",
+ "title": "PPAP Submission Cover Letter - CR-2026-1122",
+ "doc_number": "CR-2026-1122",
+ "revision": "",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Cover letter from Proseware Machining Quality to Litware Medical Supplier Quality Engineering, dated 2026-11-02, submitting a PPAP Level 3 package for bracket 3306-1180 under change request CR-2026-1122. The change moves machining from manual 3-axis mill M-12 to automated 5-axis Cell 4 (5X-200) and revises the drawing from Rev B to Rev C (bore designated CTQ, bore finish tightened from Ra 1.6 um to Ra 0.8 um). It lists 15 enclosed deliverables. The letter is signed off with a name and title only.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "Change request number",
+   "value": "CR-2026-1122",
+   "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+   "quote": "PPAP Submission Cover Letter - CR-2026-1122",
+   "check": "verified",
+   "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+  },
+  {
+   "kind": "date",
+   "subject": "Letter date",
+   "value": "2026-11-02",
+   "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+   "quote": "Date: 2026-11-02",
+   "check": "verified",
+   "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number and description",
+   "value": "3306-1180 Bracket, Pump Mount",
+   "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+   "quote": "PPAP Level 3 for 3306-1180 Bracket, Pump Mount, drawing Rev B to Rev C",
+   "check": "verified",
+   "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+  },
+  {
+   "kind": "specification",
+   "subject": "PPAP submission level",
+   "value": "Level 3",
+   "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+   "quote": "PPAP Level 3 for 3306-1180 Bracket, Pump Mount",
+   "check": "verified",
+   "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+  },
+  {
+   "kind": "revision",
+   "subject": "Drawing revision change",
+   "value": "Rev B to Rev C",
+   "location": "section: Summary of change",
+   "quote": "drawing 3306-1180 is revised from Rev B to Rev C",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Original machine",
+   "value": "manual 3-axis mill M-12",
+   "location": "section: Summary of change",
+   "quote": "moving from the manual 3-axis mill M-12",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "equipment",
+   "subject": "New machine",
+   "value": "automated 5-axis machining Cell 4 (5X-200)",
+   "location": "section: Summary of change",
+   "quote": "automated 5-axis machining Cell 4 (5X-200)",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "change_description",
+   "subject": "Reason for change",
+   "value": "add capacity and improve bore consistency",
+   "location": "section: Summary of change",
+   "quote": "to add capacity and improve bore consistency",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore diameter classification",
+   "value": "designated CTQ",
+   "location": "section: Summary of change",
+   "quote": "the bore diameter is designated CTQ",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore surface finish",
+   "value": "Ra 1.6 um to Ra 0.8 um",
+   "location": "section: Summary of change",
+   "quote": "tightened from Ra 1.6 um to Ra 0.8 um",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "material",
+   "subject": "Material",
+   "value": "316L stainless steel bar (unchanged)",
+   "location": "section: Summary of change",
+   "quote": "Material (316L stainless steel bar) and passivation (ASTM A967) are unchanged.",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "specification",
+   "subject": "Passivation standard",
+   "value": "ASTM A967 (unchanged)",
+   "location": "section: Summary of change",
+   "quote": "passivation (ASTM A967) are unchanged",
+   "check": "verified",
+   "found_in": "section: Summary of change"
+  },
+  {
+   "kind": "material",
+   "subject": "Material heat number",
+   "value": "Heat K44718",
+   "location": "section: Enclosed deliverables",
+   "quote": "Material Certification (Heat K44718)",
+   "check": "verified",
+   "found_in": "section: Enclosed deliverables"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Enclosed drawing",
+   "value": "Drawing 3306-1180 Rev C",
+   "location": "section: Enclosed deliverables",
+   "quote": "Drawing 3306-1180 Rev C",
+   "check": "verified",
+   "found_in": "section: Enclosed deliverables"
+  },
+  {
+   "kind": "equipment",
+   "subject": "MSA gauge",
+   "value": "Bore gauge BG-11",
+   "location": "section: Enclosed deliverables",
+   "quote": "MSA - Bore gauge BG-11",
+   "check": "verified",
+   "found_in": "section: Enclosed deliverables"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "OQ protocol",
+   "value": "OQ-3306-02",
+   "location": "section: Enclosed deliverables",
+   "quote": "OQ Protocol OQ-3306-02",
+   "check": "verified",
+   "found_in": "section: Enclosed deliverables"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "OQ report",
+   "value": "OQR-3306-02",
+   "location": "section: Enclosed deliverables",
+   "quote": "OQ Report OQR-3306-02",
+   "check": "verified",
+   "found_in": "section: Enclosed deliverables"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Other enclosures",
+   "value": "PSW, PPAP Checklist, Process Flow, PFMEA, Control Plan, Dimensional Results, Capability Study, Passivation Certificate, Calibration Records, Training Records",
+   "location": "section: Enclosed deliverables",
+   "quote": "Training Records - Cell 4 operators",
+   "check": "verified",
+   "found_in": "section: Enclosed deliverables"
+  },
+  {
+   "kind": "signature",
+   "subject": "Letter sender / signatory",
+   "value": "Priya Nair, Quality Manager, Proseware Machining (typed name, no signature or date)",
+   "location": "section: Enclosed deliverables",
+   "quote": "Priya Nair, Quality Manager, Proseware Machining",
+   "check": "verified",
+   "found_in": "section: Enclosed deliverables"
+  }
+ ],
+ "concerns": [],
+ "notes": [
+  "Word files have no fixed page numbers; locations are given by section heading."
+ ]
+}

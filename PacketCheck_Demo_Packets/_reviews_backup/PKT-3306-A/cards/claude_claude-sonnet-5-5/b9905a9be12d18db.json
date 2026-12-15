@@ -1,0 +1,72 @@
+{
+ "file_name": "15_Calibration_Records.pdf",
+ "rel_path": "15_Calibration_Records.pdf",
+ "sha256": "b9905a9be12d18db5b5032754a4efca2919260bfa2168dda64546a680a14cea0",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:37",
+ "doc_type": "calibration",
+ "title": "Calibration Records - Measuring Equipment",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [],
+ "summary": "Calibration record listing three measuring assets (a bridge CMM, an 8 mm air bore gauge and a surface profilometer) with calibration dates, due dates and results. All three are recorded as in tolerance, with one-year calibration intervals. No signatures, certificate numbers or part numbers appear.",
+ "facts": [
+  {
+   "kind": "equipment",
+   "subject": "CMM-04 Bridge CMM calibration",
+   "value": "Calibrated 2026-03-01, due 2027-03-01, In tolerance",
+   "location": "page 1",
+   "quote": "CMM-04 Bridge CMM 2026-03-01 2027-03-01 In tolerance",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "BG-11 Air bore gauge 8 mm calibration",
+   "value": "Calibrated 2026-01-15, due 2027-01-15, In tolerance",
+   "location": "page 1",
+   "quote": "BG-11 Air bore gauge 8 mm 2026-01-15 2027-01-15 In tolerance",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "PR-07 Surface profilometer calibration",
+   "value": "Calibrated 2025-09-30, due 2026-09-30, In tolerance",
+   "location": "page 1",
+   "quote": "PR-07 Surface profilometer 2025-09-30 2026-09-30 In tolerance",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "CMM-04 calibration date",
+   "value": "2026-03-01",
+   "location": "page 1",
+   "quote": "2026-03-01",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "BG-11 calibration date",
+   "value": "2026-01-15",
+   "location": "page 1",
+   "quote": "2026-01-15",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "PR-07 calibration due date",
+   "value": "2026-09-30",
+   "location": "page 1",
+   "quote": "2026-09-30",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

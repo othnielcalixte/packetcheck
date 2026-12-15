@@ -1,0 +1,173 @@
+{
+ "file_name": "06_PFMEA_3306-1180.xlsx",
+ "rel_path": "06_PFMEA_3306-1180.xlsx",
+ "sha256": "895de9cbb634556dfa5057d7630e3d5571a84d5b913b6995f435d07d55b208ff",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:08:19",
+ "doc_type": "pfmea",
+ "title": "PFMEA - 3306-1180 - Rev C",
+ "doc_number": "",
+ "revision": "C",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Process FMEA for part 3306-1180, Rev C, covering nine process steps from receiving bar stock to shipping. Each step lists failure mode, effect, S/O/D ratings, current controls and RPN. The RPN values recalculate correctly from S×O×D, and the highest RPN is 90 for deburr (sharp edge left).",
+ "facts": [
+  {
+   "kind": "part_number",
+   "subject": "Part number",
+   "value": "3306-1180",
+   "location": "sheet PFMEA Rev C, R2",
+   "quote": "PFMEA - 3306-1180 - Rev C",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "revision",
+   "subject": "PFMEA revision",
+   "value": "Rev C",
+   "location": "sheet PFMEA Rev C, R2",
+   "quote": "PFMEA - 3306-1180 - Rev C",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "equipment",
+   "subject": "CNC machine",
+   "value": "5-axis Cell 4 (5X-200)",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "30 CNC machining - 5-axis Cell 4 (5X-200)",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Fixture",
+   "value": "hydraulic fixture HF-3306",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "hydraulic fixture HF-3306",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Bore gage",
+   "value": "BG-11",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "BG-11 check per Control Plan",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Bore control reference",
+   "value": "BG-11 check per Control Plan",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "BG-11 check per Control Plan",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Bore oversize rating (step 30)",
+   "value": "S8 O3 D3 RPN 72",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "Bore oversize | Pump misalignment | 8 | Tool wear | 3",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Wrong material rating (step 10)",
+   "value": "S9 O2 D3 RPN 54",
+   "location": "sheet PFMEA Rev C, R4",
+   "quote": "Wrong material | Corrosion / biocompat risk | 9",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "specification",
+   "subject": "Passivation standard",
+   "value": "Supplier cert per ASTM A967",
+   "location": "sheet PFMEA Rev C, R8",
+   "quote": "Supplier cert per ASTM A967",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Passivation rating (step 50)",
+   "value": "S8 O2 D4 RPN 64",
+   "location": "sheet PFMEA Rev C, R8",
+   "quote": "Incomplete passivation | Corrosion | 8",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Deburr rating (step 40)",
+   "value": "S6 O3 D5 RPN 90",
+   "location": "sheet PFMEA Rev C, R7",
+   "quote": "Sharp edge left | Handling injury | 6",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Saw cut rating (step 20)",
+   "value": "S3 O3 D3 RPN 27",
+   "location": "sheet PFMEA Rev C, R5",
+   "quote": "Blank too short | Scrap | 3",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Dimensional inspection rating (step 60)",
+   "value": "S8 O2 D3 RPN 48",
+   "location": "sheet PFMEA Rev C, R9",
+   "quote": "Escape of OOT part | Nonconforming part shipped | 8",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Surface finish check rating (step 70)",
+   "value": "S7 O2 D3 RPN 42",
+   "location": "sheet PFMEA Rev C, R10",
+   "quote": "Rough bore not detected | Seal wear | 7",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Clean and package rating (step 80)",
+   "value": "S5 O2 D4 RPN 40",
+   "location": "sheet PFMEA Rev C, R11",
+   "quote": "Contamination | Customer rejection | 5",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "result",
+   "subject": "Ship rating (step 90)",
+   "value": "S6 O2 D3 RPN 36",
+   "location": "sheet PFMEA Rev C, R12",
+   "quote": "Wrong part shipped | Line stop at customer | 6",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Document status marking",
+   "value": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD",
+   "location": "sheet PFMEA Rev C, R1",
+   "quote": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

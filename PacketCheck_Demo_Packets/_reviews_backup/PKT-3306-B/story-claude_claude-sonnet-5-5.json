@@ -1,0 +1,369 @@
+{
+ "packet": "PKT-3306-B",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "story-v1",
+ "created": "2026-12-01T10:09:43",
+ "updated": "2026-12-01T10:11:29",
+ "instructions": "",
+ "overview": "Proseware Machining submitted PPAP Level 3 package PKT-3306-B to Litware Medical for bracket 3306-1180 (Pump Mount) under change request CR-2026-1122. All 16 documents are now read. The last batch added the OQ protocol OQ-3306-02 Rev A, the OQ report OQR-3306-02 Rev A, the calibration records and the Cell 4 training records. One referenced document, WI-3306-30 Rev C, is still not in the packet.",
+ "parts_changing": "Two things change. (1) Machining moves from manual 3-axis mill M-12 to automated 5-axis Cell 4 (5X-200) with hydraulic fixture HF-3306. (2) Drawing 3306-1180 goes from Rev B to Rev C. Rev C makes the bore (8.000 +0.015/-0.000) a CTQ and tightens the bore finish from Ra 1.6 um to Ra 0.8 um max. Material (316L bar) and passivation (ASTM A967 after machining) are stated as unchanged.",
+ "change_driver": "The cover letter says the change is 'to add capacity and improve bore consistency'. The PSW reason is a change to the manufacturing process (new 5-axis cell). Drawing Rev C cites CR-2026-1122 for the CTQ designation and the tighter finish. The OQ documents do not explain why the bore became CTQ or why Ra was tightened, so that reason is still unexplained.",
+ "change_makes_sense": "The evidence now fits the change, with gaps in the records. The OQ protocol covers Cell 4 at low, nominal and high settings with 30 parts each (90 parts) and requires bore Ra 0.8 max. The OQ report (executed 2026-10-14 and 2026-10-15) says all 90 parts conform, with bore Ra max of 0.66, 0.58 and 0.71. It is signed by preparer, reviewer and QA (2026-10-20 to 2026-10-22). Earlier results also support the change: all six characteristics pass in the dimensional results, and bore Cpk is 1.67 and Ra Cpk 1.60 on Cell 4. The calibration records show CMM-04 (due 2027-03-01), BG-11 (due 2027-01-15) and PR-07 (due 2027-04-30) all in tolerance on the OQ dates and on the MSA date 2026-09-08. Two operators were trained on 2026-09-10 to WI-3306-30 Rev C, before the capability run. Weak points: the OQ report gives no limits or measured values for the dimensions, only 'All conform'. The OQ protocol, calibration records and training records lack approvals or traceability. WI-3306-30 Rev C is missing. The passivation cert (I04) and mill cert (I05) are still weak, and neither can be tied to the OQ parts built in October. No MSA for PR-07 is visible.",
+ "verdict": "not_ready",
+ "model_verdict": "not_ready",
+ "verdict_reasoning": "The review is complete, but two major issues are still open. The passivation cert (12_Passivation_Cert.pdf) is unsigned and has no lot number, so it cannot be tied to any part lot (I04). The mill cert (11_Material_Cert_Heat_K44718.pdf) has no mill identity or signer, shows only four elements, and has no link to the part lots (I05). The technical evidence supports the Cell 4 change: bore Cpk is 1.67, Ra Cpk is 1.60, the OQ passed on 90 parts and the equipment was in calibration. The remaining items are minor documentation fixes, including the missing WI-3306-30 Rev C, the unsigned records and the OQ data gap. The supplier must fix the two cert issues before approval..",
+ "verdict_note": "",
+ "questions_for_supplier": [
+  "Please send WI-3306-30 Rev C, which is cited in 16_Training_Records_Cell4.pdf but is not in the packet.",
+  "Please provide a signed and dated 01_Cover_Letter_CR-2026-1122.docx and a signed and dated 03_PPAP_Checklist.xlsx, or confirm that the PSW signature is the only formal sign-off.",
+  "Please confirm whether 05_Process_Flow_3306-1180.pdf, 07_Control_Plan_3306-1180.xlsx and 08_MSA_GRR_BG-11.pdf have an approval, signature and date. None is shown. Please send approved copies if they exist.",
+  "Please send the raw data and variance breakdown for 08_MSA_GRR_BG-11.pdf (3 appraisers x 10 parts x 3 trials) and the appraiser names. The calibration record now shows BG-11 in calibration on the study date 2026-09-08.",
+  "Please confirm whether the MSA parts came from Cell 4 production.",
+  "Please provide gauge studies for PR-07 (Ra 0.8 max) and CMM-04, which the control plan, the results and the OQ use, or explain why they are not needed.",
+  "Please explain why drawing Rev C makes the bore a CTQ and tightens Ra from 1.6 to 0.8 um. The cover letter only says 'to add capacity and improve bore consistency'.",
+  "Please send a signed and dated 12_Passivation_Cert.pdf with a lot number, certificate number and part revision. Please state which parts (production lot, capability parts and the OQ parts run on 2026-10-14 and 2026-10-15) the 400 parts processed on 2026-09-20 cover.",
+  "Please send the original mill test report for heat K44718 with the mill name, signature and full ASTM A276 chemistry (Mn, Si, P, S) and mechanical properties. Please show how heat K44718 is traced to the parts built in the dimensional, capability and OQ runs.",
+  "Please send a signed version of 10_Capability_Study.pdf with the specification limits for each characteristic and the date and preparer. Please also say why flatness is not included.",
+  "Please confirm which machine and lot the 09_Dimensional_Results.xlsx samples came from (Cell 4?), and which gauges measured flatness and thickness. Thickness S2 reads 6.392 against an upper limit of 6.40. Please confirm it is a valid reading.",
+  "Please send the measured OQ data for the 90 parts in 14_OQ_Report_OQR-3306-02.pdf (each characteristic against its drawing limit, including the bore at 8.000 +0.015/-0.000), or state the limits used for 'All conform'.",
+  "Please provide the approved copy of 13_OQ_Protocol_OQ-3306-02.pdf with signatures and dates, and show it was approved before the 2026-10-14 execution.",
+  "Please send calibration certificates for CMM-04, BG-11 and PR-07 with certificate numbers, the calibrating lab or technician, and traceability to standards. 15_Calibration_Records.pdf shows none.",
+  "Please send a controlled and signed version of 16_Training_Records_Cell4.pdf with a document number and approval. Please confirm that J. Alvarez and K. Brooks are the only operators who ran the capability and OQ builds on Cell 4."
+ ],
+ "issues": [
+  {
+   "id": "I01",
+   "source": "crosscheck",
+   "key": "deliverables | 16_Training_Records_Cell4.pdf: page 1",
+   "check": "deliverables",
+   "status": "open",
+   "severity": "minor",
+   "title": "Missing document: 16_Training_Records_Cell4.pdf",
+   "what": "WI-3306-30 Rev C is cited by 16_Training_Records_Cell4.pdf, but it is not in the packet. Waiting for the reviewer's answer (run `requests`).",
+   "why": "Another document relies on it, so that part of the packet can't be confirmed without it.",
+   "where": [
+    "16_Training_Records_Cell4.pdf: page 1"
+   ],
+   "evidence": [
+    {
+     "file": "16_Training_Records_Cell4.pdf",
+     "location": "page 1",
+     "quote": "WI-3306-30 Rev C"
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "cross-check",
+   "closed_by": "",
+   "history": [
+    "2026-12-01: found by the cross-check (X01)"
+   ]
+  },
+  {
+   "id": "I02",
+   "source": "review",
+   "key": "",
+   "check": "",
+   "status": "open",
+   "severity": "minor",
+   "title": "Cover letter and checklist lack signature/approval",
+   "what": "The cover letter ends with a typed name and title only, with no signature or date. The PPAP checklist has a blank approval/signature block and no dates. The PSW itself is signed and dated 2026-11-02.",
+   "why": "The submission and the checklist of what was submitted are not formally attested. This is a documentation fix and does not block approval on its own.",
+   "where": [
+    "01_Cover_Letter_CR-2026-1122.docx: section Enclosed deliverables"
+   ],
+   "evidence": [
+    {
+     "file": "01_Cover_Letter_CR-2026-1122.docx",
+     "location": "section Enclosed deliverables",
+     "quote": "Priya Nair, Quality Manager, Proseware Machining"
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "batch 1",
+   "closed_by": "",
+   "history": [
+    "batch 1: opened"
+   ]
+  },
+  {
+   "id": "I03",
+   "source": "review",
+   "key": "",
+   "check": "",
+   "status": "open",
+   "severity": "minor",
+   "title": "BG-11 MSA is summary only, no raw data",
+   "what": "The MSA reports only %GR&R of tolerance 7.8% and ndc 6 for the CTQ bore gauge BG-11. It gives no raw data, no variance breakdown and no BG-11 calibration status or due date. The study also has no appraiser names, reviewer or approval, and no date beyond the study date 2026-09-08.",
+   "why": "The CTQ bore depends on this gauge. The 7.8% result cannot be verified or checked against calibration without the underlying data and an approval.",
+   "where": [
+    "08_MSA_GRR_BG-11.pdf: page 1"
+   ],
+   "evidence": [
+    {
+     "file": "08_MSA_GRR_BG-11.pdf",
+     "location": "page 1",
+     "quote": "%GR&R (of tolerance) 7.8% PASS"
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "batch 2",
+   "closed_by": "",
+   "history": [
+    "batch 2: opened"
+   ]
+  },
+  {
+   "id": "I04",
+   "source": "review",
+   "key": "",
+   "check": "",
+   "status": "open",
+   "severity": "major",
+   "title": "Passivation cert unsigned, no lot number",
+   "what": "The Certificate of Passivation for 400 parts of 3306-1180 (processed 2026-09-20, ASTM A967 Nitric 2) has no signature, approver, approval date, lot number, certificate number or part revision. It is issued by Proseware Machining itself. The process date is before the capability run (2026-09-24 to 26), so it is unclear which parts it covers.",
+   "why": "An unauthenticated, untraceable cert is not objective evidence that the machined 316L parts were passivated. Passivation is the claimed unchanged post-machining step. It cannot be accepted as-is.",
+   "where": [
+    "12_Passivation_Cert.pdf: page 1"
+   ],
+   "evidence": [
+    {
+     "file": "12_Passivation_Cert.pdf",
+     "location": "page 1",
+     "quote": "Certificate of Passivation"
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "batch 3",
+   "closed_by": "",
+   "history": [
+    "batch 3: opened"
+   ]
+  },
+  {
+   "id": "I05",
+   "source": "review",
+   "key": "",
+   "check": "",
+   "status": "open",
+   "severity": "major",
+   "title": "Mill cert lacks mill identity and signer",
+   "what": "The 316L mill test certificate for heat K44718 (2026-08-30) names no mill, certifier or signature. It reports only C, Cr, Ni and Mo, with no Mn, Si, P, S or mechanical properties. It has no link to the part lots in the packet.",
+   "why": "A conformance statement from an unnamed source cannot be authenticated. Material traceability to the 3306-1180 parts is the core evidence that the material is unchanged.",
+   "where": [
+    "11_Material_Cert_Heat_K44718.pdf: page 1"
+   ],
+   "evidence": [
+    {
+     "file": "11_Material_Cert_Heat_K44718.pdf",
+     "location": "page 1",
+     "quote": "We certify the material conforms to ASTM A276 316L."
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "batch 3",
+   "closed_by": "",
+   "history": [
+    "batch 3: opened"
+   ]
+  },
+  {
+   "id": "I06",
+   "source": "review",
+   "key": "",
+   "check": "",
+   "status": "open",
+   "severity": "minor",
+   "title": "Capability study unsigned, no limits stated",
+   "what": "CAP-3306-1180 Rev A gives no specification limits or nominals, and no preparer, approver or date signature. Flatness is not included. I verified the five Cpk values against the drawing tolerances, and they match (bore 1.67, Ra 1.60).",
+   "why": "Without limits and sign-off, the study cannot be checked from the document alone and has no accountable owner. The fix is documentation only.",
+   "where": [
+    "10_Capability_Study.pdf: page 1"
+   ],
+   "evidence": [
+    {
+     "file": "10_Capability_Study.pdf",
+     "location": "page 1",
+     "quote": "Conclusion: all characteristics meet Cpk >= 1.33."
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "batch 3",
+   "closed_by": "",
+   "history": [
+    "batch 3: opened"
+   ]
+  },
+  {
+   "id": "I07",
+   "source": "review",
+   "key": "",
+   "check": "",
+   "status": "open",
+   "severity": "minor",
+   "title": "OQ report gives no limits or measured values",
+   "what": "OQR-3306-02 reports 'All conform' for the 30-part low, nominal and high runs. It states no dimensional limits and no measured values. Only bore Ra max is given (0.66, 0.58, 0.71), and the 0.8 limit is not stated in the report. The conclusion cannot be checked from the report alone.",
+   "why": "The OQ is the main validation for the move to Cell 4 and the new CTQ bore. Pass/fail on 90 parts cannot be confirmed without data, so the raw results are needed.",
+   "where": [
+    "14_OQ_Report_OQR-3306-02.pdf: page 1"
+   ],
+   "evidence": [
+    {
+     "file": "14_OQ_Report_OQR-3306-02.pdf",
+     "location": "page 1",
+     "quote": "Conclusion: all OQ acceptance criteria were met."
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "batch 4",
+   "closed_by": "",
+   "history": [
+    "batch 4: opened"
+   ]
+  },
+  {
+   "id": "I08",
+   "source": "review",
+   "key": "",
+   "check": "",
+   "status": "open",
+   "severity": "minor",
+   "title": "OQ protocol, calibration and training records lack approvals",
+   "what": "The OQ protocol has no author, reviewer or approver signature or date, so approval before the 2026-10-14 execution cannot be verified. The calibration records (15_Calibration_Records.pdf) show no lab, signer, certificate number or as-found/as-left values. The training records (16_Training_Records_Cell4.pdf) have typed names only, no signatures and no document number.",
+   "why": "Records without approval or traceability may not be accepted as objective evidence. This is a documentation fix and is not blocking on its own.",
+   "where": [
+    "13_OQ_Protocol_OQ-3306-02.pdf: page 1"
+   ],
+   "evidence": [
+    {
+     "file": "13_OQ_Protocol_OQ-3306-02.pdf",
+     "location": "page 1",
+     "quote": "Operational Qualification Protocol"
+    }
+   ],
+   "quote_check": "verified",
+   "opened_in": "batch 4",
+   "closed_by": "",
+   "history": [
+    "batch 4: opened"
+   ]
+  }
+ ],
+ "received": [
+  "01_Cover_Letter_CR-2026-1122.docx (cover_letter)",
+  "02_PSW_3306-1180.pdf (psw)",
+  "03_PPAP_Checklist.xlsx (ppap_checklist)",
+  "04_Drawing_3306-1180_RevC.pdf (drawing)",
+  "05_Process_Flow_3306-1180.pdf (process_flow)",
+  "06_PFMEA_3306-1180.xlsx (pfmea)",
+  "07_Control_Plan_3306-1180.xlsx (control_plan)",
+  "08_MSA_GRR_BG-11.pdf (msa)",
+  "09_Dimensional_Results.xlsx (dimensional_results)",
+  "10_Capability_Study.pdf (capability_study)",
+  "11_Material_Cert_Heat_K44718.pdf (material_cert)",
+  "12_Passivation_Cert.pdf (material_cert)",
+  "13_OQ_Protocol_OQ-3306-02.pdf (oq_protocol)",
+  "14_OQ_Report_OQR-3306-02.pdf (oq_report)",
+  "15_Calibration_Records.pdf (calibration)",
+  "16_Training_Records_Cell4.pdf (training)"
+ ],
+ "missing": [
+  {
+   "label": "WI-3306-30 Rev C",
+   "level": "referenced",
+   "request_status": "open",
+   "note": "",
+   "cited_in": [
+    "16_Training_Records_Cell4.pdf"
+   ]
+  }
+ ],
+ "reviewed_files": [
+  {
+   "file_name": "01_Cover_Letter_CR-2026-1122.docx",
+   "sha256": "c523c0e36916bf72584f0ffa80b681851f0aba2414c86d516eb1d2312317b711",
+   "batch": 1
+  },
+  {
+   "file_name": "02_PSW_3306-1180.pdf",
+   "sha256": "726c8e25887920567ca5e75bbabecabeac98a6d12bc8f78310004ad3547701f6",
+   "batch": 1
+  },
+  {
+   "file_name": "03_PPAP_Checklist.xlsx",
+   "sha256": "70b133438a8d5290057cdb15f5981daf5eb374ab76cd1802452f6e2edc1bb2f1",
+   "batch": 1
+  },
+  {
+   "file_name": "04_Drawing_3306-1180_RevC.pdf",
+   "sha256": "d8eef863dbf38a4545db72c5c42e92586f77fcc948b069e2c7fcc4e5374c8f5f",
+   "batch": 1
+  },
+  {
+   "file_name": "05_Process_Flow_3306-1180.pdf",
+   "sha256": "7ecbc9f586053cfb4fb7635c10b4823e3edbc8fa5c2044ea86726d4470df36c7",
+   "batch": 2
+  },
+  {
+   "file_name": "06_PFMEA_3306-1180.xlsx",
+   "sha256": "895de9cbb634556dfa5057d7630e3d5571a84d5b913b6995f435d07d55b208ff",
+   "batch": 2
+  },
+  {
+   "file_name": "07_Control_Plan_3306-1180.xlsx",
+   "sha256": "6bdbe395fff62216720e99a02286d8a217734c5c45d01bc23eca537f9062ac49",
+   "batch": 2
+  },
+  {
+   "file_name": "08_MSA_GRR_BG-11.pdf",
+   "sha256": "a6f83f8c8ae498f34cb8c752dc1a6c61f8b3b8991c191b3ebb69484c3b609d4d",
+   "batch": 2
+  },
+  {
+   "file_name": "09_Dimensional_Results.xlsx",
+   "sha256": "6c6cc92af98782eb4d84779243df9db73844484b0c87b4281e152fdf6aaf3f94",
+   "batch": 3
+  },
+  {
+   "file_name": "10_Capability_Study.pdf",
+   "sha256": "1af90ee2e228e8655284bbe31fc50e8faf146a199a9747bb483dff2d60065c0a",
+   "batch": 3
+  },
+  {
+   "file_name": "11_Material_Cert_Heat_K44718.pdf",
+   "sha256": "368202ec0d98d2c07d48c589f49c0dd24f985ecfbde1cd9bbb8ba82465f3e859",
+   "batch": 3
+  },
+  {
+   "file_name": "12_Passivation_Cert.pdf",
+   "sha256": "a3befd12caf5a16f11f89bf91422776c3e4bdf87806faa19394cbc62a6e88c39",
+   "batch": 3
+  },
+  {
+   "file_name": "13_OQ_Protocol_OQ-3306-02.pdf",
+   "sha256": "54fd0f8a353f8626412e0c50c620766abf8f5282417414227f7bb38be9a211ec",
+   "batch": 4
+  },
+  {
+   "file_name": "14_OQ_Report_OQR-3306-02.pdf",
+   "sha256": "04203cd74b95d18af2701ae4e5a239381111d999141fcf0c30f17ae6f447bc96",
+   "batch": 4
+  },
+  {
+   "file_name": "15_Calibration_Records.pdf",
+   "sha256": "54c63e451e49201342c1669c278bb7720d8953d074f620c6e04ed2ea683fb790",
+   "batch": 4
+  },
+  {
+   "file_name": "16_Training_Records_Cell4.pdf",
+   "sha256": "ba82a8388256f15675194658229122b43324d797305af34a4c26d9c506094e3b",
+   "batch": 4
+  }
+ ],
+ "batches": [
+  "2026-12-01T10:09 cross-check: opened I01",
+  "2026-12-01T10:10 batch 1 (01_Cover_Letter_CR-2026-1122.docx, 02_PSW_3306-1180.pdf, 03_PPAP_Checklist.xlsx, 04_Drawing_3306-1180_RevC.pdf): opened I02",
+  "2026-12-01T10:10 batch 2 (05_Process_Flow_3306-1180.pdf, 06_PFMEA_3306-1180.xlsx, 07_Control_Plan_3306-1180.xlsx, 08_MSA_GRR_BG-11.pdf): opened I03",
+  "2026-12-01T10:11 batch 3 (09_Dimensional_Results.xlsx, 10_Capability_Study.pdf, 11_Material_Cert_Heat_K44718.pdf, 12_Passivation_Cert.pdf): opened I04, opened I05, opened I06",
+  "2026-12-01T10:11 batch 4 (13_OQ_Protocol_OQ-3306-02.pdf, 14_OQ_Report_OQR-3306-02.pdf, 15_Calibration_Records.pdf, 16_Training_Records_Cell4.pdf): opened I07, opened I08"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "12_Passivation_Cert.pdf",
+ "rel_path": "12_Passivation_Cert.pdf",
+ "sha256": "01fbd4937730fce51a20f13463199b6f6f1171baf3a54af5f17631ce07d7c1d3",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nCertificate of Passivation\n Customer\nPart Number\nQuantity\nProcess Date\nSpecification\nProseware Machining\n3306-1180\n400\n2026-09-20\nASTM A380\nParts were cleaned, passivated and tested (water immersion, 24 h) with no rust observed."
+  }
+ ],
+ "warnings": []
+}

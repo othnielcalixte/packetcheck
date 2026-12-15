@@ -1,0 +1,19 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "14_OQ_Report_OQR-3306-02.pdf",
+ "rel_path": "14_OQ_Report_OQR-3306-02.pdf",
+ "sha256": "04203cd74b95d18af2701ae4e5a239381111d999141fcf0c30f17ae6f447bc96",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nOperational Qualification Report\n Document\nDoc No.\nRev\nPart Number\nSupplier\nOperational Qualification Report\nOQR-3306-02\nA\n3306-1180 (Bracket, Pump Mount)\nProseware Machining\nExecuted per OQ-3306-02 on 2026-10-14 and 2026-10-15 on 5X-200 (Cell 4). Measurements on CMM-04, BG-11\nand profilometer PR-07.\nRun\nParts\nDimensional\nBore finish (Ra max found)\nLow\n30\nAll conform\n0.66\nNominal\n30\nAll conform\n0.58\nHigh\n30\nAll conform\n0.71\nConclusion: all OQ acceptance criteria were met."
+  },
+  {
+   "label": "page 2",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 2\nApprovals\n Role\nName\nSignature\nDate\nPrepared by (Manufacturing Engineering)\nT. Okoye\nT. Okoye\n2026-10-20\nReviewed by (Engineering)\nS. Lindqvist\nS. Lindqvist\n2026-10-21\nApproved by (Quality Assurance)\nR. Haddad\nR. Haddad\n2026-10-22"
+  }
+ ],
+ "warnings": []
+}

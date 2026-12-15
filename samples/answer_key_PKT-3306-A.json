@@ -1,0 +1,116 @@
+{
+  "packet": "PKT-3306-A",
+  "expected_verdict": "NOT READY",
+  "planted_errors": [
+    {
+      "id": "F01",
+      "severity": "major",
+      "category": "revision_mismatch",
+      "file": "02_PSW_3306-1180.pdf",
+      "where": "Page 1, PSW table, row 'Engineering drawing change level'",
+      "what": "The PSW declares engineering change level B, but this submission is for drawing Rev C.",
+      "why": "The warrant certifies the parts against the old drawing revision, so it does not cover the approved design.",
+      "found_value": "B",
+      "expected_value": "C"
+    },
+    {
+      "id": "F02",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "07_Control_Plan_3306-1180.xlsx",
+      "where": "Sheet 'Control Plan', R8 ('5. Bore surface finish Ra'), Specification column",
+      "what": "The Control Plan checks bore surface finish to Ra 1.6 max. Drawing Rev C (page 1, balloon 5) requires Ra 0.8 max.",
+      "why": "Production would accept bores twice as rough as the new drawing allows, which is the exact requirement this change tightened.",
+      "found_value": "1.6 max",
+      "expected_value": "0.8 max"
+    },
+    {
+      "id": "F03",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "06_PFMEA_3306-1180.xlsx",
+      "where": "Sheet 'PFMEA Rev C', R6 (process step 30)",
+      "what": "PFMEA step 30 still analyzes the old process (3-axis mill M-12, manual vise). The Process Flow and cover letter say step 30 is now the 5-axis Cell 4 (5X-200) with fixture HF-3306.",
+      "why": "The new machining process, which is the whole point of the change, has not been risk-assessed.",
+      "found_value": "3-axis mill M-12",
+      "expected_value": "5-axis Cell 4 (5X-200)"
+    },
+    {
+      "id": "F04",
+      "severity": "critical",
+      "category": "failed_acceptance_criterion",
+      "file": "08_MSA_GRR_BG-11.pdf",
+      "where": "Page 1, results table row '%GR&R (of tolerance)' and the Conclusion",
+      "what": "%GR&R is 24.6%, but the study's own criterion is < 10% for CTQ characteristics. It is still marked PASS and concluded acceptable.",
+      "why": "The bore gauge is not proven capable, so every bore measurement in the packet (dimensional, capability, OQ) is questionable.",
+      "found_value": "24.6% PASS",
+      "expected_value": "< 10%"
+    },
+    {
+      "id": "F05",
+      "severity": "critical",
+      "category": "failed_acceptance_criterion",
+      "file": "09_Dimensional_Results.xlsx",
+      "where": "Sheet 'Dimensional Results', R9 (balloon 6 'Thickness'), column S2",
+      "what": "Thickness sample S2 = 6.412 mm is above the 6.40 mm maximum (6.35 ±0.05), yet the row is marked PASS.",
+      "why": "An out-of-tolerance part was recorded as conforming.",
+      "found_value": "6.412 / PASS",
+      "expected_value": "<= 6.40 or FAIL"
+    },
+    {
+      "id": "F06",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "10_Capability_Study.pdf",
+      "where": "Page 1, document header table, 'Part Number' column",
+      "what": "The capability study is identified as part 3306-1108. Every other document uses 3306-1180 (last digits transposed).",
+      "why": "The study is not traceable to the part under review; it may belong to a different part.",
+      "found_value": "3306-1108",
+      "expected_value": "3306-1180"
+    },
+    {
+      "id": "F07",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "12_Passivation_Cert.pdf",
+      "where": "Page 1, certificate table, 'Specification' column",
+      "what": "Parts were passivated per ASTM A380. Drawing Rev C note 2 and the Control Plan require ASTM A967.",
+      "why": "The parts were processed to a different specification than the drawing calls for.",
+      "found_value": "ASTM A380",
+      "expected_value": "ASTM A967"
+    },
+    {
+      "id": "F08",
+      "severity": "major",
+      "category": "missing_approval",
+      "file": "14_OQ_Report_OQR-3306-02.pdf",
+      "where": "Page 2, Approvals table, row 'Approved by (Quality Assurance)'",
+      "what": "QA approval is dated 2026-10-12, two days BEFORE the OQ was executed (2026-10-14 to 10-15) and before it was prepared (2026-10-20).",
+      "why": "A report cannot be approved before the work exists; the approval record is not credible.",
+      "found_value": "2026-10-12",
+      "expected_value": "on or after 2026-10-21"
+    },
+    {
+      "id": "F09",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "15_Calibration_Records.pdf",
+      "where": "Page 1, row 'PR-07' (due 2026-09-30) vs 14_OQ_Report_OQR-3306-02.pdf page 1 (PR-07 used 2026-10-14/15)",
+      "what": "Profilometer PR-07 was used for the OQ bore-finish results on 2026-10-14/15, but its calibration expired on 2026-09-30.",
+      "why": "The OQ surface-finish data (the newly tightened requirement) came from an out-of-calibration instrument.",
+      "found_value": "Due 2026-09-30, used 2026-10-14",
+      "expected_value": "Calibration current on use date"
+    },
+    {
+      "id": "F10",
+      "severity": "critical",
+      "category": "missing_document",
+      "file": "03_PPAP_Checklist.xlsx",
+      "where": "Sheet 'Checklist', R17 'Training Records - Cell 4 operators' (file 16_Training_Records_Cell4.pdf); also in cover letter enclosures",
+      "what": "Training records for the new Cell 4 operators are marked Required = Y and Submitted = Y, but the file is not in the packet.",
+      "why": "There is no evidence the operators running the new process were trained on it.",
+      "found_value": "File not present",
+      "expected_value": "16_Training_Records_Cell4.pdf in packet"
+    }
+  ]
+}

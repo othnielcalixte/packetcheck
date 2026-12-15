@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "15_Calibration_Records.pdf",
+ "rel_path": "15_Calibration_Records.pdf",
+ "sha256": "54c63e451e49201342c1669c278bb7720d8953d074f620c6e04ed2ea683fb790",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nCalibration Records - Measuring Equipment\n Asset ID\nDescription\nCalibrated\nDue\nResult\nCMM-04\nBridge CMM\n2026-03-01\n2027-03-01\nIn tolerance\nBG-11\nAir bore gauge 8 mm\n2026-01-15\n2027-01-15\nIn tolerance\nPR-07\nSurface profilometer\n2026-04-30\n2027-04-30\nIn tolerance"
+  }
+ ],
+ "warnings": []
+}

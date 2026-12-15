@@ -1,0 +1,18 @@
+Talking to claude:claude-sonnet-5-5
+
+06_Control_Plan_7741-0215.xlsx: control_plan, "Control Plan"  (12 facts, 2 concerns, way: json_schema, 14s)
+
+  verified    sheet Control Plan, R2       'Control Plan No. | CP-7741-0215'
+  verified    sheet Control Plan, R2       'Part Number | 7741-0251'
+  verified    sheet Control Plan, R2       'Rev | D'
+  verified    sheet Control Plan, R4       '1. Overall length | 42.50 ±0.10'
+  verified    sheet Control Plan, R5       '2. Overall width | 18.00 ±0.10'
+  verified    sheet Control Plan, R6       '3. Wall thickness | 1.20 ±0.10'
+  verified    sheet Control Plan, R7       '4. Hole diameter | 3.20 +0.05 / 0.00'
+  verified    sheet Control Plan, R8       '5. Boss height | 6.40 ±0.08'
+  verified    sheet Control Plan, R4       'Overall length | 42.50 ±0.10 | CMM-02'
+  verified    sheet Control Plan, R6       'CMM-02 | 5 | Per shift'
+  verified    sheet Control Plan, R9       'Material grade | PC-245 | Cert review'
+  verified    sheet Control Plan, R9       'Each lot | Each lot | Reject lot'
+  verified    sheet Control Plan, R2       'CP-7741-0215 | Part Number | 7741-0251'
+  verified    sheet Control Plan, R7       '3.20 +0.05 / 0.00'

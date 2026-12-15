@@ -1,0 +1,91 @@
+{
+ "file_name": "15_Calibration_Records.pdf",
+ "rel_path": "15_Calibration_Records.pdf",
+ "sha256": "54c63e451e49201342c1669c278bb7720d8953d074f620c6e04ed2ea683fb790",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:36",
+ "doc_type": "calibration",
+ "title": "Calibration Records - Measuring Equipment",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [],
+ "summary": "Calibration record listing three measuring instruments (a bridge CMM, an 8 mm air bore gauge and a surface profilometer) with calibration dates, due dates and results. All three are shown as In tolerance with one-year calibration intervals. The document carries no signature, approver, or calibration lab information.",
+ "facts": [
+  {
+   "kind": "equipment",
+   "subject": "Bridge CMM calibration",
+   "value": "CMM-04, Bridge CMM, calibrated 2026-03-01, due 2027-03-01, In tolerance",
+   "location": "page 1",
+   "quote": "CMM-04 Bridge CMM 2026-03-01 2027-03-01 In tolerance",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Air bore gauge 8 mm calibration",
+   "value": "BG-11, Air bore gauge 8 mm, calibrated 2026-01-15, due 2027-01-15, In tolerance",
+   "location": "page 1",
+   "quote": "BG-11 Air bore gauge 8 mm 2026-01-15 2027-01-15 In tolerance",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Surface profilometer calibration",
+   "value": "PR-07, Surface profilometer, calibrated 2026-04-30, due 2027-04-30, In tolerance",
+   "location": "page 1",
+   "quote": "PR-07 Surface profilometer 2026-04-30 2027-04-30 In tolerance",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "CMM-04 calibration date and due date",
+   "value": "2026-03-01 / 2027-03-01",
+   "location": "page 1",
+   "quote": "2026-03-01",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "BG-11 calibration date and due date",
+   "value": "2026-01-15 / 2027-01-15",
+   "location": "page 1",
+   "quote": "2026-01-15",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "PR-07 calibration date and due date",
+   "value": "2026-04-30 / 2027-04-30",
+   "location": "page 1",
+   "quote": "2026-04-30",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Calibration results for all assets",
+   "value": "In tolerance",
+   "location": "page 1",
+   "quote": "In tolerance",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [
+  {
+   "severity": "minor",
+   "what": "No calibrating technician/lab, approver signature, calibration certificate number, or standards traceability appears on the record. Actual as-found/as-left values are also not shown.",
+   "location": "page 1",
+   "quote": "Calibration Records - Measuring Equipment",
+   "why": "Calibration evidence without signature, certificate reference or traceability may not be accepted as objective evidence of valid calibration.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "notes": []
+}

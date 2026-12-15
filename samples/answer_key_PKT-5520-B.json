@@ -1,0 +1,5 @@
+{
+  "packet": "PKT-5520-B",
+  "expected_verdict": "READY",
+  "planted_errors": []
+}

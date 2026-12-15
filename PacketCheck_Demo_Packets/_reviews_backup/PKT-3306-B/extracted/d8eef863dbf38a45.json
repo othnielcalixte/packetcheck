@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "04_Drawing_3306-1180_RevC.pdf",
+ "rel_path": "04_Drawing_3306-1180_RevC.pdf",
+ "sha256": "d8eef863dbf38a4545db72c5c42e92586f77fcc948b069e2c7fcc4e5374c8f5f",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nEngineering Drawing\n Document\nDoc No.\nRev\nPart Number\nSupplier\nEngineering Drawing\n3306-1180\nC\n3306-1180 (Bracket, Pump Mount)\nProseware Machining\nCharacteristics\n Balloon\nCharacteristic\nRequirement (mm unless noted)\nCTQ\n1\nOverall length\n64.00 ±0.10\n2\nBore diameter\n8.000 +0.015 / -0.000\nYes\n3\nHole spacing\n25.00 ±0.05\n4\nFlatness\n0.02 max\n5\nBore surface finish Ra (um)\n0.8 max\nYes\n6\nThickness\n6.35 ±0.05\nNotes\n1. MATERIAL: 316L STAINLESS STEEL BAR PER ASTM A276.\n2. PASSIVATE PER ASTM A967 AFTER MACHINING.\n3. CTQ CHARACTERISTICS REQUIRE CPK >= 1.33 AND GAGE R&R; < 10% OF TOLERANCE.\n4. BREAK ALL SHARP EDGES 0.2 MAX.\nRevision History\n Rev\nDescription\nDate\nB\nAdded edge break note\n2023-05-02\nC\nCR-2026-1122: bore designated CTQ; bore finish Ra 1.6 to Ra 0.8\n2026-08-18"
+  }
+ ],
+ "warnings": []
+}

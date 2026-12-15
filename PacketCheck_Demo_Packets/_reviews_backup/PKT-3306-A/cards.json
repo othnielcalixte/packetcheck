@@ -1,0 +1,2316 @@
+[
+ {
+  "file_name": "01_Cover_Letter_CR-2026-1122.docx",
+  "rel_path": "01_Cover_Letter_CR-2026-1122.docx",
+  "sha256": "c523c0e36916bf72584f0ffa80b681851f0aba2414c86d516eb1d2312317b711",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:07:38",
+  "doc_type": "cover_letter",
+  "title": "PPAP Submission Cover Letter - CR-2026-1122",
+  "doc_number": "CR-2026-1122",
+  "revision": "",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Cover letter from Proseware Machining Quality to Litware Medical Supplier Quality Engineering, dated 2026-11-02, submitting a PPAP Level 3 package for bracket 3306-1180. The change moves machining from manual 3-axis mill M-12 to automated 5-axis Cell 4 (5X-200) and revises the drawing from Rev B to Rev C (bore designated CTQ, bore finish tightened from Ra 1.6 um to Ra 0.8 um). It lists the enclosed deliverables. The letter has a typed name for Priya Nair but no handwritten signature is shown.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Change request number",
+    "value": "CR-2026-1122",
+    "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+    "quote": "PPAP Submission Cover Letter - CR-2026-1122",
+    "check": "verified",
+    "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+   },
+   {
+    "kind": "date",
+    "subject": "Letter date",
+    "value": "2026-11-02",
+    "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+    "quote": "Date: 2026-11-02",
+    "check": "verified",
+    "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number and description",
+    "value": "3306-1180 Bracket, Pump Mount",
+    "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+    "quote": "PPAP Level 3 for 3306-1180 Bracket, Pump Mount",
+    "check": "verified",
+    "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+   },
+   {
+    "kind": "revision",
+    "subject": "Drawing revision change",
+    "value": "Rev B to Rev C",
+    "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+    "quote": "drawing Rev B to Rev C",
+    "check": "verified",
+    "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+   },
+   {
+    "kind": "other",
+    "subject": "PPAP submission level",
+    "value": "Level 3",
+    "location": "section: PPAP Submission Cover Letter - CR-2026-1122",
+    "quote": "PPAP Level 3 for 3306-1180",
+    "check": "verified",
+    "found_in": "section: PPAP Submission Cover Letter - CR-2026-1122"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Original machine",
+    "value": "manual 3-axis mill M-12",
+    "location": "section: Summary of change",
+    "quote": "moving from the manual 3-axis mill M-12",
+    "check": "verified",
+    "found_in": "section: Summary of change"
+   },
+   {
+    "kind": "equipment",
+    "subject": "New machine",
+    "value": "automated 5-axis machining Cell 4 (5X-200)",
+    "location": "section: Summary of change",
+    "quote": "automated 5-axis machining Cell 4 (5X-200)",
+    "check": "verified",
+    "found_in": "section: Summary of change"
+   },
+   {
+    "kind": "change_description",
+    "subject": "Reason for change",
+    "value": "add capacity and improve bore consistency",
+    "location": "section: Summary of change",
+    "quote": "to add capacity and improve bore consistency",
+    "check": "verified",
+    "found_in": "section: Summary of change"
+   },
+   {
+    "kind": "change_description",
+    "subject": "Bore diameter classification",
+    "value": "designated CTQ",
+    "location": "section: Summary of change",
+    "quote": "the bore diameter is designated CTQ",
+    "check": "verified",
+    "found_in": "section: Summary of change"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore surface finish",
+    "value": "Ra 1.6 um to Ra 0.8 um",
+    "location": "section: Summary of change",
+    "quote": "tightened from Ra 1.6 um to Ra 0.8 um",
+    "check": "verified",
+    "found_in": "section: Summary of change"
+   },
+   {
+    "kind": "material",
+    "subject": "Material",
+    "value": "316L stainless steel bar (unchanged)",
+    "location": "section: Summary of change",
+    "quote": "Material (316L stainless steel bar)",
+    "check": "verified",
+    "found_in": "section: Summary of change"
+   },
+   {
+    "kind": "specification",
+    "subject": "Passivation specification",
+    "value": "ASTM A967 (unchanged)",
+    "location": "section: Summary of change",
+    "quote": "passivation (ASTM A967) are unchanged",
+    "check": "verified",
+    "found_in": "section: Summary of change"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Drawing enclosed",
+    "value": "Drawing 3306-1180 Rev C",
+    "location": "section: Enclosed deliverables",
+    "quote": "Drawing 3306-1180 Rev C",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   },
+   {
+    "kind": "equipment",
+    "subject": "MSA gauge",
+    "value": "Bore gauge BG-11",
+    "location": "section: Enclosed deliverables",
+    "quote": "MSA - Bore gauge BG-11",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   },
+   {
+    "kind": "material",
+    "subject": "Material cert heat number",
+    "value": "Heat K44718",
+    "location": "section: Enclosed deliverables",
+    "quote": "Material Certification (Heat K44718)",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "OQ protocol",
+    "value": "OQ-3306-02",
+    "location": "section: Enclosed deliverables",
+    "quote": "OQ Protocol OQ-3306-02",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "OQ report",
+    "value": "OQR-3306-02",
+    "location": "section: Enclosed deliverables",
+    "quote": "OQ Report OQR-3306-02",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Enclosed deliverables list",
+    "value": "PSW, PPAP Checklist, Drawing, Process Flow, PFMEA, Control Plan, MSA, Dimensional Results, Capability Study, Material Cert, Passivation Certificate, OQ Protocol, OQ Report, Calibration Records, Training Records",
+    "location": "section: Enclosed deliverables",
+    "quote": "Training Records - Cell 4 operators",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   },
+   {
+    "kind": "signature",
+    "subject": "Letter sender",
+    "value": "Priya Nair, Quality Manager, Proseware Machining (typed name, no signature)",
+    "location": "section: Enclosed deliverables",
+    "quote": "Priya Nair, Quality Manager, Proseware Machining",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "minor",
+    "what": "The letter closes with a typed name only; no handwritten or electronic signature is shown.",
+    "location": "section: Enclosed deliverables",
+    "quote": "Priya Nair, Quality Manager, Proseware Machining",
+    "why": "A cover letter submitting a PPAP package is normally signed by the responsible quality representative; the missing signature leaves the sender's endorsement unconfirmed.",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   },
+   {
+    "severity": "minor",
+    "what": "The enclosed deliverables list has no PQ protocol or report and no IQ record, even though the change moves production to a new automated machine.",
+    "location": "section: Enclosed deliverables",
+    "quote": "OQ Protocol OQ-3306-02",
+    "why": "Without IQ or PQ records in the list, qualification of the new Cell 4 equipment may be incomplete, which the reviewer should verify against the packet requirements.",
+    "check": "verified",
+    "found_in": "section: Enclosed deliverables"
+   }
+  ],
+  "notes": [
+   "Word files have no fixed page numbers; locations are given by section heading."
+  ]
+ },
+ {
+  "file_name": "02_PSW_3306-1180.pdf",
+  "rel_path": "02_PSW_3306-1180.pdf",
+  "sha256": "00302f9638a8f5dccdec523c3e205793634fa94aa051d10d2d7f85e52fe2a0f7",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:07:44",
+  "doc_type": "psw",
+  "title": "Part Submission Warrant",
+  "doc_number": "",
+  "revision": "",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Part Submission Warrant for Bracket, Pump Mount, customer part number 3306-1180, drawing change level B, submitted at Level 3 by Proseware Machining to Litware Medical. The reason for submission is a change to optional construction / manufacturing process (new 5-axis cell). The warrant is signed by Priya Nair, Quality Manager, dated 2026-11-02.",
+  "facts": [
+   {
+    "kind": "other",
+    "subject": "Part name",
+    "value": "Bracket, Pump Mount",
+    "location": "page 1",
+    "quote": "Bracket, Pump Mount",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Customer part number",
+    "value": "3306-1180",
+    "location": "page 1",
+    "quote": "Customer part number",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Engineering drawing change level",
+    "value": "B",
+    "location": "page 1",
+    "quote": "Engineering drawing change level",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Drawing date",
+    "value": "2026-08-18",
+    "location": "page 1",
+    "quote": "Drawing date",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Submission level",
+    "value": "Level 3",
+    "location": "page 1",
+    "quote": "Submission level",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "change_description",
+    "subject": "Reason for submission",
+    "value": "Change to optional construction / manufacturing process (new 5-axis cell)",
+    "location": "page 1",
+    "quote": "Change to optional construction / manufacturing process (new 5-axis cell)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Organization",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Customer",
+    "value": "Litware Medical",
+    "location": "page 1",
+    "quote": "Litware Medical",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "signature",
+    "subject": "Authorized signature",
+    "value": "Priya Nair",
+    "location": "page 1",
+    "quote": "Priya Nair",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Signatory title",
+    "value": "Quality Manager",
+    "location": "page 1",
+    "quote": "Quality Manager",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Signature date",
+    "value": "2026-11-02",
+    "location": "page 1",
+    "quote": "2026-11-02",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Declaration",
+    "value": "all results conform to the drawing",
+    "location": "page 1",
+    "quote": "all results conform to the drawing",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [],
+  "notes": []
+ },
+ {
+  "file_name": "03_PPAP_Checklist.xlsx",
+  "rel_path": "03_PPAP_Checklist.xlsx",
+  "sha256": "70b133438a8d5290057cdb15f5981daf5eb374ab76cd1802452f6e2edc1bb2f1",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:07:56",
+  "doc_type": "ppap_checklist",
+  "title": "PPAP Checklist - 3306-1180 Rev C - CR-2026-1122",
+  "doc_number": "",
+  "revision": "",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "PPAP checklist for part 3306-1180 Rev C under change request CR-2026-1122. It lists 15 PPAP elements; 14 are required and submitted with file references, and the Appearance Approval Report is not required (N/A). The checklist carries no signature or approval block and no dates.",
+  "facts": [
+   {
+    "kind": "part_number",
+    "subject": "Part number and revision",
+    "value": "3306-1180 Rev C",
+    "location": "sheet Checklist, R2",
+    "quote": "PPAP Checklist - 3306-1180 Rev C - CR-2026-1122",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Change request",
+    "value": "CR-2026-1122",
+    "location": "sheet Checklist, R2",
+    "quote": "PPAP Checklist - 3306-1180 Rev C - CR-2026-1122",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Part Submission Warrant file",
+    "value": "02_PSW_3306-1180.pdf",
+    "location": "sheet Checklist, R4",
+    "quote": "Part Submission Warrant | Y | Y | 02_PSW_3306-1180.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Design Record (Drawing) file",
+    "value": "04_Drawing_3306-1180_RevC.pdf",
+    "location": "sheet Checklist, R5",
+    "quote": "Design Record (Drawing) | Y | Y | 04_Drawing_3306-1180_RevC.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Process Flow Diagram file",
+    "value": "05_Process_Flow_3306-1180.pdf",
+    "location": "sheet Checklist, R6",
+    "quote": "Process Flow Diagram | Y | Y | 05_Process_Flow_3306-1180.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "PFMEA file",
+    "value": "06_PFMEA_3306-1180.xlsx",
+    "location": "sheet Checklist, R7",
+    "quote": "PFMEA | Y | Y | 06_PFMEA_3306-1180.xlsx",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Control Plan file",
+    "value": "07_Control_Plan_3306-1180.xlsx",
+    "location": "sheet Checklist, R8",
+    "quote": "Control Plan | Y | Y | 07_Control_Plan_3306-1180.xlsx",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "MSA Studies file",
+    "value": "08_MSA_GRR_BG-11.pdf",
+    "location": "sheet Checklist, R9",
+    "quote": "MSA Studies | Y | Y | 08_MSA_GRR_BG-11.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Dimensional Results file",
+    "value": "09_Dimensional_Results.xlsx",
+    "location": "sheet Checklist, R10",
+    "quote": "Dimensional Results | Y | Y | 09_Dimensional_Results.xlsx",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Capability study file",
+    "value": "10_Capability_Study.pdf",
+    "location": "sheet Checklist, R11",
+    "quote": "Initial Process Studies (Capability) | Y | Y | 10_Capability_Study.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Material Certification file (heat K44718)",
+    "value": "11_Material_Cert_Heat_K44718.pdf",
+    "location": "sheet Checklist, R12",
+    "quote": "Material Certification | Y | Y | 11_Material_Cert_Heat_K44718.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Passivation Certificate file",
+    "value": "12_Passivation_Cert.pdf",
+    "location": "sheet Checklist, R13",
+    "quote": "Passivation Certificate | Y | Y | 12_Passivation_Cert.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "OQ Protocol file",
+    "value": "13_OQ_Protocol_OQ-3306-02.pdf",
+    "location": "sheet Checklist, R14",
+    "quote": "OQ Protocol | Y | Y | 13_OQ_Protocol_OQ-3306-02.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "OQ Report file",
+    "value": "14_OQ_Report_OQR-3306-02.pdf",
+    "location": "sheet Checklist, R15",
+    "quote": "OQ Report | Y | Y | 14_OQ_Report_OQR-3306-02.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Calibration Records file",
+    "value": "15_Calibration_Records.pdf",
+    "location": "sheet Checklist, R16",
+    "quote": "Calibration Records | Y | Y | 15_Calibration_Records.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Training Records file",
+    "value": "16_Training_Records_Cell4.pdf",
+    "location": "sheet Checklist, R17",
+    "quote": "Training Records - Cell 4 operators | Y | Y | 16_Training_Records_Cell4.pdf",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "other",
+    "subject": "Appearance Approval Report",
+    "value": "Required N, Submitted N/A, No appearance requirement",
+    "location": "sheet Checklist, R18",
+    "quote": "Appearance Approval Report | N | N/A |  | No appearance requirement",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "kind": "signature",
+    "subject": "Checklist approval/signature block",
+    "value": "blank",
+    "location": "sheet Checklist, R3",
+    "quote": "PPAP Element | Required | Submitted | File Reference | Notes",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "minor",
+    "what": "The checklist has no preparer/approver signature, name or date, so it cannot be traced to an accountable person or a date.",
+    "location": "sheet Checklist, R2",
+    "quote": "PPAP Checklist - 3306-1180 Rev C - CR-2026-1122",
+    "why": "Unsigned and undated checklist provides no evidence of review or completeness verification for approval.",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   },
+   {
+    "severity": "minor",
+    "what": "The checklist lists no file for item 03 or for the change request, and the file numbering skips 01 and 03 (it begins at 02 and goes straight to 04). The checklist file itself is 03, but no cover letter or CR document is listed.",
+    "location": "sheet Checklist, R4",
+    "quote": "Part Submission Warrant | Y | Y | 02_PSW_3306-1180.pdf",
+    "why": "The change request CR-2026-1122 is cited in the title but no CR document is listed as submitted, so the packet's completeness cannot be confirmed.",
+    "check": "verified",
+    "found_in": "sheet Checklist"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "04_Drawing_3306-1180_RevC.pdf",
+  "rel_path": "04_Drawing_3306-1180_RevC.pdf",
+  "sha256": "6f4faf35b9a87314c528dd781f277d29687665112d3ee909225a0380210f350c",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:08:05",
+  "doc_type": "drawing",
+  "title": "Engineering Drawing",
+  "doc_number": "3306-1180",
+  "revision": "C",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Engineering drawing for part 3306-1180 (Bracket, Pump Mount), Rev C, supplier Proseware Machining. It lists six characteristics with tolerances, two flagged CTQ (bore diameter and bore surface finish), and notes on material (316L stainless per ASTM A276), passivation, CTQ capability and gage R&R requirements. Rev C incorporates CR-2026-1122, designating the bore CTQ and tightening bore finish from Ra 1.6 to Ra 0.8.",
+  "facts": [
+   {
+    "kind": "part_number",
+    "subject": "Part number",
+    "value": "3306-1180 (Bracket, Pump Mount)",
+    "location": "page 1",
+    "quote": "3306-1180 (Bracket, Pump Mount)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Drawing revision",
+    "value": "C",
+    "location": "page 1",
+    "quote": "3306-1180 C",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Supplier",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Overall length (balloon 1)",
+    "value": "64.00 ±0.10",
+    "location": "page 1",
+    "quote": "Overall length 64.00 ±0.10",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore diameter (balloon 2), CTQ",
+    "value": "8.000 +0.015 / -0.000",
+    "location": "page 1",
+    "quote": "Bore diameter 8.000 +0.015 / -0.000",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Hole spacing (balloon 3)",
+    "value": "25.00 ±0.05",
+    "location": "page 1",
+    "quote": "Hole spacing 25.00 ±0.05",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Flatness (balloon 4)",
+    "value": "0.02 max",
+    "location": "page 1",
+    "quote": "Flatness 0.02 max",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore surface finish Ra (um) (balloon 5), CTQ",
+    "value": "0.8 max",
+    "location": "page 1",
+    "quote": "Bore surface finish Ra (um) 0.8 max",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Thickness (balloon 6)",
+    "value": "6.35 ±0.05",
+    "location": "page 1",
+    "quote": "Thickness 6.35 ±0.05",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "material",
+    "subject": "Material",
+    "value": "316L STAINLESS STEEL BAR PER ASTM A276",
+    "location": "page 1",
+    "quote": "MATERIAL: 316L STAINLESS STEEL BAR PER ASTM A276.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Passivation",
+    "value": "PASSIVATE PER ASTM A967 AFTER MACHINING",
+    "location": "page 1",
+    "quote": "PASSIVATE PER ASTM A967 AFTER MACHINING.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "CTQ capability and gage R&R requirement",
+    "value": "CPK >= 1.33 AND GAGE R&R < 10% OF TOLERANCE",
+    "location": "page 1",
+    "quote": "CTQ CHARACTERISTICS REQUIRE CPK >= 1.33",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Edge break",
+    "value": "0.2 MAX",
+    "location": "page 1",
+    "quote": "BREAK ALL SHARP EDGES 0.2 MAX.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "change_description",
+    "subject": "Rev C change",
+    "value": "CR-2026-1122: bore designated CTQ; bore finish Ra 1.6 to Ra 0.8",
+    "location": "page 1",
+    "quote": "CR-2026-1122: bore designated CTQ; bore finish Ra 1.6 to Ra 0.8",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Rev C date",
+    "value": "2026-08-18",
+    "location": "page 1",
+    "quote": "2026-08-18",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "change_description",
+    "subject": "Rev B change",
+    "value": "Added edge break note",
+    "location": "page 1",
+    "quote": "Added edge break note",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Rev B date",
+    "value": "2023-05-02",
+    "location": "page 1",
+    "quote": "2023-05-02",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Change request referenced",
+    "value": "CR-2026-1122",
+    "location": "page 1",
+    "quote": "CR-2026-1122",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [],
+  "notes": []
+ },
+ {
+  "file_name": "05_Process_Flow_3306-1180.pdf",
+  "rel_path": "05_Process_Flow_3306-1180.pdf",
+  "sha256": "e63528c51f76ae590b2ae66d80f1b0698aabec3eaa422a9d242ed62009a58cdf",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:08:11",
+  "doc_type": "process_flow",
+  "title": "Process Flow Diagram",
+  "doc_number": "PFD-3306-1180",
+  "revision": "C",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Process Flow Diagram PFD-3306-1180 Rev C for part 3306-1180 (Bracket, Pump Mount) at Proseware Machining. It lists nine steps from receiving 316L bar stock through CNC machining, deburr, passivation, inspection, cleaning/packaging and shipping. No approval or signature block appears in the text.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Document number",
+    "value": "PFD-3306-1180",
+    "location": "page 1",
+    "quote": "PFD-3306-1180",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Document revision",
+    "value": "C",
+    "location": "page 1",
+    "quote": "PFD-3306-1180 C 3306-1180",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number and description",
+    "value": "3306-1180 (Bracket, Pump Mount)",
+    "location": "page 1",
+    "quote": "3306-1180 (Bracket, Pump Mount)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Supplier",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "material",
+    "subject": "Raw material",
+    "value": "316L bar stock",
+    "location": "page 1",
+    "quote": "Receive 316L bar stock; verify material certification",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Step 30 machine and fixture",
+    "value": "5-axis Cell 4 (5X-200), hydraulic fixture HF-3306",
+    "location": "page 1",
+    "quote": "CNC machining on 5-axis Cell 4 (5X-200), hydraulic fixture HF-3306",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Passivation (step 50)",
+    "value": "Outside process, ASTM A967",
+    "location": "page 1",
+    "quote": "Passivation (outside process, ASTM A967)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Step 60 dimensional inspection equipment",
+    "value": "CMM-04, bore gauge BG-11",
+    "location": "page 1",
+    "quote": "Dimensional inspection (CMM-04, bore gauge BG-11)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Step 70 bore surface finish equipment",
+    "value": "profilometer PR-07",
+    "location": "page 1",
+    "quote": "Bore surface finish check (profilometer PR-07)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Process steps",
+    "value": "Steps 10-90: receive, saw cut, CNC machine, deburr, passivation, dimensional inspection, surface finish check, clean and package, ship",
+    "location": "page 1",
+    "quote": "Clean and package",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [],
+  "notes": []
+ },
+ {
+  "file_name": "06_PFMEA_3306-1180.xlsx",
+  "rel_path": "06_PFMEA_3306-1180.xlsx",
+  "sha256": "a5affdc3504700cdad7e51bf51a723e09afd56ae0ed69e23a438602c6bee7b72",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:08:22",
+  "doc_type": "pfmea",
+  "title": "PFMEA - 3306-1180 - Rev C",
+  "doc_number": "",
+  "revision": "Rev C",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Process FMEA for part 3306-1180, Rev C, covering nine process steps from receiving bar stock through shipping. Each step lists failure mode, effect, severity, occurrence, detection and RPN. The RPN values all equal S x O x D, with a maximum of 90 for deburr. The sheet is marked as a synthetic test document.",
+  "facts": [
+   {
+    "kind": "part_number",
+    "subject": "Part number",
+    "value": "3306-1180",
+    "location": "sheet PFMEA Rev C, R2",
+    "quote": "PFMEA - 3306-1180 - Rev C",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "revision",
+    "subject": "PFMEA revision",
+    "value": "Rev C",
+    "location": "sheet PFMEA Rev C, R2",
+    "quote": "PFMEA - 3306-1180 - Rev C",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 10 wrong material risk",
+    "value": "S9 O2 D3 RPN 54; control: Cert review",
+    "location": "sheet PFMEA Rev C, R4",
+    "quote": "Wrong material | Corrosion / biocompat risk | 9",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 20 saw cut",
+    "value": "S3 O3 D3 RPN 27; First-piece check",
+    "location": "sheet PFMEA Rev C, R5",
+    "quote": "Blank too short | Scrap | 3 | Stop setting | 3 | First-piece check | 3 | 27",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Step 30 machine and fixture",
+    "value": "3-axis mill M-12, manual vise fixture",
+    "location": "sheet PFMEA Rev C, R6",
+    "quote": "30 CNC machining - 3-axis mill M-12, manual vise fixture",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 30 bore oversize risk",
+    "value": "S8 O3 D3 RPN 72; Effect: Pump misalignment",
+    "location": "sheet PFMEA Rev C, R6",
+    "quote": "Bore oversize | Pump misalignment | 8 | Tool wear | 3",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Step 30 bore inspection gage",
+    "value": "BG-11 check per Control Plan",
+    "location": "sheet PFMEA Rev C, R6",
+    "quote": "BG-11 check per Control Plan",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 40 deburr",
+    "value": "S6 O3 D5 RPN 90; control: Visual",
+    "location": "sheet PFMEA Rev C, R7",
+    "quote": "Sharp edge left | Handling injury | 6 | Missed edge | 3 | Visual | 5 | 90",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "specification",
+    "subject": "Step 50 passivation requirement",
+    "value": "Supplier cert per ASTM A967",
+    "location": "sheet PFMEA Rev C, R8",
+    "quote": "Supplier cert per ASTM A967",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 50 passivation ratings",
+    "value": "S8 O2 D4 RPN 64",
+    "location": "sheet PFMEA Rev C, R8",
+    "quote": "Incomplete passivation | Corrosion | 8 | Bath chemistry | 2",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 60 dimensional inspection",
+    "value": "S8 O2 D3 RPN 48; controls: MSA, calibration",
+    "location": "sheet PFMEA Rev C, R9",
+    "quote": "MSA, calibration | 3 | 48",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 70 surface finish check",
+    "value": "S7 O2 D3 RPN 42; control: Calibration (profilometer error)",
+    "location": "sheet PFMEA Rev C, R10",
+    "quote": "Rough bore not detected | Seal wear | 7 | Profilometer error | 2",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 80 clean and package",
+    "value": "S5 O2 D4 RPN 40; control: Visual",
+    "location": "sheet PFMEA Rev C, R11",
+    "quote": "Contamination | Customer rejection | 5 | Dirty bags | 2 | Visual | 4 | 40",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   },
+   {
+    "kind": "other",
+    "subject": "Step 90 ship",
+    "value": "S6 O2 D3 RPN 36; control: Label scan",
+    "location": "sheet PFMEA Rev C, R12",
+    "quote": "Wrong part shipped | Line stop at customer | 6 | Label mix-up | 2 | Label scan | 3 | 36",
+    "check": "verified",
+    "found_in": "sheet PFMEA Rev C"
+   }
+  ],
+  "concerns": [],
+  "notes": []
+ },
+ {
+  "file_name": "07_Control_Plan_3306-1180.xlsx",
+  "rel_path": "07_Control_Plan_3306-1180.xlsx",
+  "sha256": "1980f513123f1882664309b52c0076052feb8ce21056814b4ecf3cf45b08b2b3",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:08:32",
+  "doc_type": "control_plan",
+  "title": "Control Plan",
+  "doc_number": "CP-3306-1180",
+  "revision": "C",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Control Plan CP-3306-1180 for part 3306-1180 Rev C. It lists six dimensional/surface characteristics with specifications, gauges, sample sizes, frequencies and reaction plans, plus a passivation requirement controlled by certificate review. The document has no approval or signature block and no date.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Control Plan number",
+    "value": "CP-3306-1180",
+    "location": "sheet Control Plan, R2",
+    "quote": "Control Plan No. | CP-3306-1180",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number",
+    "value": "3306-1180",
+    "location": "sheet Control Plan, R2",
+    "quote": "Part Number | 3306-1180",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "revision",
+    "subject": "Part/control plan revision",
+    "value": "C",
+    "location": "sheet Control Plan, R2",
+    "quote": "Rev | C",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "specification",
+    "subject": "Overall length",
+    "value": "64.00 ±0.10",
+    "location": "sheet Control Plan, R4",
+    "quote": "1. Overall length | 64.00 ±0.10",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Overall length gauge",
+    "value": "CMM-04",
+    "location": "sheet Control Plan, R4",
+    "quote": "64.00 ±0.10 | CMM-04 | 5 | Per shift",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore diameter",
+    "value": "8.000 +0.015 / -0.000",
+    "location": "sheet Control Plan, R5",
+    "quote": "2. Bore diameter | 8.000 +0.015 / -0.000",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Bore diameter gauge",
+    "value": "BG-11",
+    "location": "sheet Control Plan, R5",
+    "quote": "BG-11 | 5 | Every 10 parts",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "specification",
+    "subject": "Hole spacing",
+    "value": "25.00 ±0.05",
+    "location": "sheet Control Plan, R6",
+    "quote": "3. Hole spacing | 25.00 ±0.05",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Hole spacing gauge",
+    "value": "CMM-04",
+    "location": "sheet Control Plan, R6",
+    "quote": "25.00 ±0.05 | CMM-04 | 5 | Per shift",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "specification",
+    "subject": "Flatness",
+    "value": "0.02 max",
+    "location": "sheet Control Plan, R7",
+    "quote": "4. Flatness | 0.02 max",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Flatness gauge",
+    "value": "CMM-04",
+    "location": "sheet Control Plan, R7",
+    "quote": "0.02 max | CMM-04 | 5 | Per shift",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore surface finish Ra (um)",
+    "value": "1.6 max",
+    "location": "sheet Control Plan, R8",
+    "quote": "5. Bore surface finish Ra (um) | 1.6 max",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Surface finish gauge",
+    "value": "PR-07",
+    "location": "sheet Control Plan, R8",
+    "quote": "1.6 max | PR-07 | 5 | Every 10 parts",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "specification",
+    "subject": "Thickness",
+    "value": "6.35 ±0.05",
+    "location": "sheet Control Plan, R9",
+    "quote": "6. Thickness | 6.35 ±0.05",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Thickness gauge",
+    "value": "CMM-04",
+    "location": "sheet Control Plan, R9",
+    "quote": "6.35 ±0.05 | CMM-04 | 5 | Per shift",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "specification",
+    "subject": "Passivation",
+    "value": "ASTM A967",
+    "location": "sheet Control Plan, R10",
+    "quote": "Passivation | ASTM A967 | Cert review",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "kind": "other",
+    "subject": "Passivation control method and reaction",
+    "value": "Cert review, Each lot, Reject lot",
+    "location": "sheet Control Plan, R10",
+    "quote": "Cert review | Each lot | Each lot | Reject lot",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "minor",
+    "what": "No approval/signature block, author, or date on the control plan; no approval or effective date is recorded.",
+    "location": "sheet Control Plan, R2",
+    "quote": "Control Plan No. | CP-3306-1180 | Part Number | 3306-1180 | Rev | C",
+    "why": "A control plan should show approval and issue date to be accepted in a PPAP/change package.",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   },
+   {
+    "severity": "minor",
+    "what": "Passivation row is not numbered like the other characteristics and uses a different structure; it has no characteristic number.",
+    "location": "sheet Control Plan, R10",
+    "quote": "Passivation | ASTM A967 | Cert review",
+    "why": "Inconsistent numbering may indicate the item was added without being integrated into the characteristic list; the A967 method/type is also not specified.",
+    "check": "verified",
+    "found_in": "sheet Control Plan"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "08_MSA_GRR_BG-11.pdf",
+  "rel_path": "08_MSA_GRR_BG-11.pdf",
+  "sha256": "1aaafb7f8ed6582dc0f5e9875bea4d5b375bc1f09a12e7d348ff2a2ac94fa1dc",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:08:41",
+  "doc_type": "msa",
+  "title": "Gage R&R Study",
+  "doc_number": "MSA-BG-11-2026",
+  "revision": "A",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Gage R&R study for the BG-11 air bore gauge measuring the CTQ bore diameter 8.000 +0.015/-0.000 on part 3306-1180 (Bracket, Pump Mount) from Proseware Machining. Study used 3 appraisers x 10 parts x 3 trials on 2026-09-08. Reports %GR&R of 24.6% (PASS) and ndc of 6 (PASS), concluding the gage is acceptable, although the stated criterion is under 10%.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Document number",
+    "value": "MSA-BG-11-2026",
+    "location": "page 1",
+    "quote": "MSA-BG-11-2026",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Document revision",
+    "value": "A",
+    "location": "page 1",
+    "quote": "MSA-BG-11-2026 A",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number",
+    "value": "3306-1180 (Bracket, Pump Mount)",
+    "location": "page 1",
+    "quote": "3306-1180 (Bracket, Pump Mount)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Supplier",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Gauge",
+    "value": "BG-11 air bore gauge",
+    "location": "page 1",
+    "quote": "Gauge: BG-11 air bore gauge.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore diameter (CTQ)",
+    "value": "8.000 +0.015/-0.000",
+    "location": "page 1",
+    "quote": "Bore diameter 8.000 +0.015/-0.000 (CTQ)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Study date",
+    "value": "2026-09-08",
+    "location": "page 1",
+    "quote": "Study date: 2026-09-08.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Study design",
+    "value": "3 appraisers x 10 parts x 3 trials",
+    "location": "page 1",
+    "quote": "3 appraisers x 10 parts x 3 trials.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "%GR&R acceptance criterion",
+    "value": "less than 10% of tolerance for CTQ characteristics (drawing note 3)",
+    "location": "page 1",
+    "quote": "%GR&R; must be less than 10% of tolerance for CTQ characteristics.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "%GR&R (of tolerance)",
+    "value": "24.6% PASS",
+    "location": "page 1",
+    "quote": "%GR&R (of tolerance)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Number of distinct categories (ndc)",
+    "value": "6 PASS",
+    "location": "page 1",
+    "quote": "Number of distinct categories (ndc)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Conclusion",
+    "value": "BG-11 is acceptable for measuring the bore diameter.",
+    "location": "page 1",
+    "quote": "Conclusion: BG-11 is acceptable for measuring the bore diameter.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "Drawing note referenced",
+    "value": "drawing note 3",
+    "location": "page 1",
+    "quote": "Acceptance criterion (drawing note 3)",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "critical",
+    "what": "%GR&R of 24.6% exceeds the stated acceptance criterion of less than 10% of tolerance for CTQ characteristics, yet it is marked PASS.",
+    "location": "page 1",
+    "quote": "%GR&R (of tolerance) 24.6% PASS",
+    "why": "The gage fails its own criterion, so the PASS status and the conclusion that BG-11 is acceptable are unsupported; the CTQ bore measurements may not be reliable.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "severity": "critical",
+    "what": "Conclusion states BG-11 is acceptable although the data (24.6% vs <10%) show it is not acceptable under the stated criterion.",
+    "location": "page 1",
+    "quote": "Conclusion: BG-11 is acceptable for measuring the bore diameter.",
+    "why": "The conclusion contradicts the document's own data and would wrongly validate the measurement system.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "severity": "minor",
+    "what": "No approval or signature block, no appraiser names, and no raw data are shown; the document gives only summary results.",
+    "location": "page 1",
+    "quote": "Conclusion: BG-11 is acceptable for measuring the bore diameter.",
+    "why": "Results cannot be verified and there is no evidence of review or approval.",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "09_Dimensional_Results.xlsx",
+  "rel_path": "09_Dimensional_Results.xlsx",
+  "sha256": "d0976ddf08b6fe22587ab21c80b75fcdcada672f2d63418116a62eb4f77560db",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:08:51",
+  "doc_type": "dimensional_results",
+  "title": "Dimensional Results",
+  "doc_number": "",
+  "revision": "",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Dimensional inspection results for drawing 3306-1180 Rev C, inspected 2026-09-22 by L. Moreno. Six characteristics were measured on five samples each and all are marked PASS. One thickness reading (6.412) exceeds its stated tolerance, so the PASS result for that characteristic is contradicted by the data.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Drawing and revision",
+    "value": "3306-1180 Rev C",
+    "location": "sheet Dimensional Results, R2",
+    "quote": "Drawing | 3306-1180 Rev C",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "date",
+    "subject": "Inspection date",
+    "value": "2026-09-22",
+    "location": "sheet Dimensional Results, R2",
+    "quote": "Inspection date | 2026-09-22",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "signature",
+    "subject": "Inspector",
+    "value": "L. Moreno",
+    "location": "sheet Dimensional Results, R2",
+    "quote": "Inspector | L. Moreno",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "specification",
+    "subject": "Overall length",
+    "value": "64.00 ±0.10",
+    "location": "sheet Dimensional Results, R4",
+    "quote": "Overall length | 64.00 ±0.10 | CMM-04",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "result",
+    "subject": "Overall length measurements",
+    "value": "64.02, 63.98, 64.01, 64, 63.99 - PASS",
+    "location": "sheet Dimensional Results, R4",
+    "quote": "64.02 | 63.98 | 64.01 | 64 | 63.99 | PASS",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore diameter",
+    "value": "8.000 +0.015 / -0.000",
+    "location": "sheet Dimensional Results, R5",
+    "quote": "Bore diameter | 8.000 +0.015 / -0.000 | BG-11",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "result",
+    "subject": "Bore diameter measurements",
+    "value": "8.006, 8.009, 8.007, 8.01, 8.008 - PASS",
+    "location": "sheet Dimensional Results, R5",
+    "quote": "8.006 | 8.009 | 8.007 | 8.01 | 8.008 | PASS",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "specification",
+    "subject": "Hole spacing",
+    "value": "25.00 ±0.05",
+    "location": "sheet Dimensional Results, R6",
+    "quote": "Hole spacing | 25.00 ±0.05 | CMM-04",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "result",
+    "subject": "Hole spacing measurements",
+    "value": "25.01, 24.99, 25, 25.02, 24.99 - PASS",
+    "location": "sheet Dimensional Results, R6",
+    "quote": "25.01 | 24.99 | 25 | 25.02 | 24.99 | PASS",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "specification",
+    "subject": "Flatness",
+    "value": "0.02 max",
+    "location": "sheet Dimensional Results, R7",
+    "quote": "Flatness | 0.02 max | CMM-04",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "result",
+    "subject": "Flatness measurements",
+    "value": "0.011, 0.009, 0.013, 0.01, 0.012 - PASS",
+    "location": "sheet Dimensional Results, R7",
+    "quote": "0.011 | 0.009 | 0.013 | 0.01 | 0.012 | PASS",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore surface finish Ra (um)",
+    "value": "0.8 max",
+    "location": "sheet Dimensional Results, R8",
+    "quote": "Bore surface finish Ra (um) | 0.8 max | PR-07",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "result",
+    "subject": "Surface finish measurements",
+    "value": "0.52, 0.61, 0.48, 0.57, 0.55 - PASS",
+    "location": "sheet Dimensional Results, R8",
+    "quote": "0.52 | 0.61 | 0.48 | 0.57 | 0.55 | PASS",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "specification",
+    "subject": "Thickness",
+    "value": "6.35 ±0.05",
+    "location": "sheet Dimensional Results, R9",
+    "quote": "Thickness | 6.35 ±0.05 | CMM-04",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "result",
+    "subject": "Thickness measurements",
+    "value": "6.36, 6.412, 6.34, 6.35, 6.37 - PASS",
+    "location": "sheet Dimensional Results, R9",
+    "quote": "6.36 | 6.412 | 6.34 | 6.35 | 6.37 | PASS",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Gauges used",
+    "value": "CMM-04, BG-11, PR-07",
+    "location": "sheet Dimensional Results, R3",
+    "quote": "Balloon | Characteristic | Requirement | Gauge",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "critical",
+    "what": "Thickness sample S2 measured 6.412 against requirement 6.35 ±0.05 (limits 6.30 to 6.40); it is 0.012 above the upper limit, yet the characteristic is marked PASS.",
+    "location": "sheet Dimensional Results, R9",
+    "quote": "6.36 | 6.412 | 6.34 | 6.35 | 6.37 | PASS",
+    "why": "An out-of-tolerance measurement recorded as PASS means the dimensional conformance claim is unreliable, and the part or lot may be nonconforming.",
+    "check": "verified",
+    "found_in": "sheet Dimensional Results"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "10_Capability_Study.pdf",
+  "rel_path": "10_Capability_Study.pdf",
+  "sha256": "8395eca9d632bb899d40d14fd00730563bf73a2b2d2a16d6bae95b9d04d5b40c",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:09:02",
+  "doc_type": "capability_study",
+  "title": "Initial Process Capability Study",
+  "doc_number": "CAP-3306-1180",
+  "revision": "A",
+  "part_numbers": [
+   "3306-1108"
+  ],
+  "summary": "Initial process capability study for part 3306-1108 (Bracket, Pump Mount) from Proseware Machining. It covers 25 subgroups of 5 (n = 125) run on 5-axis Cell 4 (5X-200) from 2026-09-24 to 2026-09-26. Five characteristics are reported with Cpk values from 1.60 to 2.00, all above the 1.33 requirement, and the conclusion is that the process is capable.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Capability study document number",
+    "value": "CAP-3306-1180",
+    "location": "page 1",
+    "quote": "CAP-3306-1180",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Capability study revision",
+    "value": "A",
+    "location": "page 1",
+    "quote": "CAP-3306-1180",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number and description",
+    "value": "3306-1108 (Bracket, Pump Mount)",
+    "location": "page 1",
+    "quote": "3306-1108 (Bracket, Pump Mount)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Supplier",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Study run dates",
+    "value": "2026-09-24 to 2026-09-26",
+    "location": "page 1",
+    "quote": "Run 2026-09-24 to 2026-09-26 on 5-axis Cell 4 (5X-200).",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Production machine",
+    "value": "5-axis Cell 4 (5X-200)",
+    "location": "page 1",
+    "quote": "5-axis Cell 4 (5X-200)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Measurement equipment",
+    "value": "CMM-04, BG-11 and PR-07",
+    "location": "page 1",
+    "quote": "Measured with CMM-04,",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Sampling plan",
+    "value": "25 subgroups of 5 (n = 125)",
+    "location": "page 1",
+    "quote": "25 subgroups of 5 (n = 125).",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Capability requirement",
+    "value": "Cpk >= 1.33",
+    "location": "page 1",
+    "quote": "Requirement: Cpk >= 1.33.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Overall length",
+    "value": "n 125, Mean 64.004 mm, Std Dev 0.0160 mm, Cpk 2.00",
+    "location": "page 1",
+    "quote": "Overall length",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Bore diameter",
+    "value": "n 125, Mean 8.0075 mm, Std Dev 0.0015 mm, Cpk 1.67",
+    "location": "page 1",
+    "quote": "Bore diameter",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Hole spacing",
+    "value": "n 125, Mean 24.998 mm, Std Dev 0.0080 mm, Cpk 2.00",
+    "location": "page 1",
+    "quote": "Hole spacing",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Thickness",
+    "value": "n 125, Mean 6.352 mm, Std Dev 0.0100 mm, Cpk 1.60",
+    "location": "page 1",
+    "quote": "Thickness",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Bore surface finish Ra (um), one-sided",
+    "value": "n 125, Mean 0.56, Std Dev 0.0500, Cpk 1.60",
+    "location": "page 1",
+    "quote": "Bore surface finish Ra (um), one-sided",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Overall conclusion",
+    "value": "all characteristics meet Cpk >= 1.33. The process is capable.",
+    "location": "page 1",
+    "quote": "Conclusion: all characteristics meet Cpk >= 1.33. The process is capable.",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [],
+  "notes": []
+ },
+ {
+  "file_name": "11_Material_Cert_Heat_K44718.pdf",
+  "rel_path": "11_Material_Cert_Heat_K44718.pdf",
+  "sha256": "780c29537e0624aadbf30ea4e21473ffe6c03d9d643fa0760c861c0e66faacbf",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:09:09",
+  "doc_type": "material_cert",
+  "title": "Mill Test Certificate",
+  "doc_number": "",
+  "revision": "",
+  "part_numbers": [],
+  "summary": "Mill test certificate for 316L stainless steel bar, 25 mm diameter, heat K44718, certified to ASTM A276 and dated 2026-08-30. It lists chemical results for C, Cr, Ni and Mo, all within their stated requirements, and certifies conformance to ASTM A276 316L. No signature, certifier name or mill identification appears in the text.",
+  "facts": [
+   {
+    "kind": "material",
+    "subject": "Product",
+    "value": "316L stainless steel bar",
+    "location": "page 1",
+    "quote": "316L stainless steel bar",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Material specification",
+    "value": "ASTM A276",
+    "location": "page 1",
+    "quote": "ASTM A276",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Heat number",
+    "value": "K44718",
+    "location": "page 1",
+    "quote": "K44718",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "measurement",
+    "subject": "Bar size",
+    "value": "Dia 25 mm",
+    "location": "page 1",
+    "quote": "Dia 25 mm",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Certificate date",
+    "value": "2026-08-30",
+    "location": "page 1",
+    "quote": "2026-08-30",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Carbon (C) content",
+    "value": "0.021 % (requirement 0.030 max)",
+    "location": "page 1",
+    "quote": "0.030 max",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Chromium (Cr) content",
+    "value": "17.2 % (requirement 16.0 - 18.0)",
+    "location": "page 1",
+    "quote": "16.0 - 18.0",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Nickel (Ni) content",
+    "value": "12.1 % (requirement 10.0 - 14.0)",
+    "location": "page 1",
+    "quote": "10.0 - 14.0",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Molybdenum (Mo) content",
+    "value": "2.3 % (requirement 2.0 - 3.0)",
+    "location": "page 1",
+    "quote": "2.0 - 3.0",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Conformance statement",
+    "value": "We certify the material conforms to ASTM A276 316L.",
+    "location": "page 1",
+    "quote": "We certify the material conforms to ASTM A276 316L.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "signature",
+    "subject": "Certifier signature / approval",
+    "value": "blank",
+    "location": "page 1",
+    "quote": "We certify the material conforms to ASTM A276 316L.",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "minor",
+    "what": "Certificate has no visible signature, named certifier, or mill identification next to the conformance statement; no signature or approval block appears in the text.",
+    "location": "page 1",
+    "quote": "We certify the material conforms to ASTM A276 316L.",
+    "why": "A material certificate without an identified, signed certifying authority may not be accepted as objective evidence of material conformance.",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "12_Passivation_Cert.pdf",
+  "rel_path": "12_Passivation_Cert.pdf",
+  "sha256": "01fbd4937730fce51a20f13463199b6f6f1171baf3a54af5f17631ce07d7c1d3",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:09:15",
+  "doc_type": "test_report",
+  "title": "Certificate of Passivation",
+  "doc_number": "",
+  "revision": "",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "A synthetic certificate of passivation issued for Proseware Machining covering 400 pieces of part 3306-1180, processed on 2026-09-20 to ASTM A380. It states the parts were cleaned, passivated and water immersion tested for 24 h with no rust observed. No signature, certifier, lot number or revision is shown.",
+  "facts": [
+   {
+    "kind": "other",
+    "subject": "Customer",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number",
+    "value": "3306-1180",
+    "location": "page 1",
+    "quote": "3306-1180",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "measurement",
+    "subject": "Quantity",
+    "value": "400",
+    "location": "page 1",
+    "quote": "400",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Process date",
+    "value": "2026-09-20",
+    "location": "page 1",
+    "quote": "2026-09-20",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Passivation specification",
+    "value": "ASTM A380",
+    "location": "page 1",
+    "quote": "ASTM A380",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Water immersion test (24 h)",
+    "value": "no rust observed",
+    "location": "page 1",
+    "quote": "tested (water immersion, 24 h) with no rust observed",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "major",
+    "what": "The certificate has no signature, name or approval block for the processor or QA, and no authorizing date. The certificate cannot be attributed to a responsible party.",
+    "location": "page 1",
+    "quote": "Certificate of Passivation",
+    "why": "A certificate without a signed attestation or certifier identity is not verifiable evidence of special process compliance.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "severity": "minor",
+    "what": "No lot/heat number, part revision, or passivation method/type (e.g. nitric or citric) is given, and the test is stated without acceptance criteria detail. Traceability to the material lot and process is incomplete.",
+    "location": "page 1",
+    "quote": "Parts were cleaned, passivated and tested (water immersion, 24 h) with no rust observed.",
+    "why": "Missing traceability and process details weaken the link to the PPAP parts and ASTM A380 requirements.",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "13_OQ_Protocol_OQ-3306-02.pdf",
+  "rel_path": "13_OQ_Protocol_OQ-3306-02.pdf",
+  "sha256": "75420754584a02f4f138459ebaa4f5144dbb9eb9451f409a2e2fa7fd5cbd335f",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:09:23",
+  "doc_type": "oq_protocol",
+  "title": "Operational Qualification Protocol",
+  "doc_number": "OQ-3306-02",
+  "revision": "A",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Operational Qualification protocol OQ-3306-02 Rev A for part 3306-1180 (Bracket, Pump Mount) at Proseware Machining. It defines three runs (low, nominal, high) on 5-axis Cell 4 (5X-200) with 30 parts each. Acceptance requires all 90 parts to meet every drawing characteristic, including bore surface finish Ra 0.8 max. No signature or approval block appears in the text provided.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Protocol document number",
+    "value": "OQ-3306-02",
+    "location": "page 1",
+    "quote": "OQ-3306-02",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Protocol revision",
+    "value": "A",
+    "location": "page 1",
+    "quote": "OQ-3306-02 A",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number",
+    "value": "3306-1180 (Bracket, Pump Mount)",
+    "location": "page 1",
+    "quote": "3306-1180 (Bracket, Pump Mount)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Supplier",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Part drawing revision under qualification",
+    "value": "Rev C",
+    "location": "page 1, 1. Purpose",
+    "quote": "produces 3306-1180 Rev C parts conforming to the drawing",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Machine",
+    "value": "5X-200 (Cell 4)",
+    "location": "page 1, 2. Equipment",
+    "quote": "5X-200 (Cell 4); fixture HF-3306",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Fixture",
+    "value": "HF-3306",
+    "location": "page 1, 2. Equipment",
+    "quote": "fixture HF-3306",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "CMM",
+    "value": "CMM-04",
+    "location": "page 1, 2. Equipment",
+    "quote": "CMM-04",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Bore gauge",
+    "value": "BG-11",
+    "location": "page 1, 2. Equipment",
+    "quote": "bore gauge BG-11",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Profilometer",
+    "value": "PR-07",
+    "location": "page 1, 2. Equipment",
+    "quote": "profilometer PR-07",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Calibration requirement",
+    "value": "All measuring equipment must be in calibration on the execution dates",
+    "location": "page 1, 2. Equipment",
+    "quote": "All measuring equipment must be in calibration on the execution dates.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Low run parameters",
+    "value": "6000 rpm, 400 mm/min, 30 parts",
+    "location": "page 1, 3. Runs",
+    "quote": "Low 6000 400 30",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Nominal run parameters",
+    "value": "8000 rpm, 600 mm/min, 30 parts",
+    "location": "page 1, 3. Runs",
+    "quote": "Nominal 8000 600 30",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "High run parameters",
+    "value": "10000 rpm, 800 mm/min, 30 parts",
+    "location": "page 1, 3. Runs",
+    "quote": "High 10000 800 30",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Acceptance criteria",
+    "value": "All 90 parts meet every drawing characteristic",
+    "location": "page 1, 4. Acceptance criteria",
+    "quote": "All 90 parts meet every drawing characteristic",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "specification",
+    "subject": "Bore surface finish",
+    "value": "Ra 0.8 max",
+    "location": "page 1, 4. Acceptance criteria",
+    "quote": "bore surface finish Ra 0.8 max",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "signature",
+    "subject": "Protocol approval signatures",
+    "value": "blank",
+    "location": "page 1",
+    "quote": "Operational Qualification Protocol",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "minor",
+    "what": "No approval/signature block or date is present in the protocol text; protocol approval cannot be verified.",
+    "location": "page 1",
+    "quote": "Operational Qualification Protocol",
+    "why": "A protocol should be approved before execution; absence of approval evidence weakens its validity.",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "14_OQ_Report_OQR-3306-02.pdf",
+  "rel_path": "14_OQ_Report_OQR-3306-02.pdf",
+  "sha256": "4cb9f9a0abaf1a6c7c1f45e5382278370c52409fd9b8478a0dff551f24f79fb2",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:09:32",
+  "doc_type": "oq_report",
+  "title": "Operational Qualification Report",
+  "doc_number": "OQR-3306-02",
+  "revision": "A",
+  "part_numbers": [
+   "3306-1180"
+  ],
+  "summary": "Operational Qualification Report for part 3306-1180 (Bracket, Pump Mount) from Proseware Machining, executed per OQ-3306-02 on 5X-200 (Cell 4) on 2026-10-14 and 2026-10-15. Low, nominal and high runs of 30 parts each all conformed dimensionally, with bore finish Ra max of 0.66, 0.58 and 0.71. The report concludes all OQ acceptance criteria were met; the QA approval date precedes the execution dates.",
+  "facts": [
+   {
+    "kind": "document_reference",
+    "subject": "Document number",
+    "value": "OQR-3306-02",
+    "location": "page 1",
+    "quote": "OQR-3306-02",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "revision",
+    "subject": "Report revision",
+    "value": "A",
+    "location": "page 1",
+    "quote": "OQR-3306-02 A",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "part_number",
+    "subject": "Part number",
+    "value": "3306-1180 (Bracket, Pump Mount)",
+    "location": "page 1",
+    "quote": "3306-1180 (Bracket, Pump Mount)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "other",
+    "subject": "Supplier",
+    "value": "Proseware Machining",
+    "location": "page 1",
+    "quote": "Proseware Machining",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "document_reference",
+    "subject": "OQ protocol executed",
+    "value": "OQ-3306-02",
+    "location": "page 1",
+    "quote": "Executed per OQ-3306-02 on 2026-10-14 and 2026-10-15",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "Execution dates",
+    "value": "2026-10-14 and 2026-10-15",
+    "location": "page 1",
+    "quote": "2026-10-14 and 2026-10-15",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Machine",
+    "value": "5X-200 (Cell 4)",
+    "location": "page 1",
+    "quote": "5X-200 (Cell 4)",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "Measurement equipment",
+    "value": "CMM-04, BG-11 and profilometer PR-07",
+    "location": "page 1",
+    "quote": "Measurements on CMM-04, BG-11",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Low run",
+    "value": "30 parts, All conform, Ra max 0.66",
+    "location": "page 1",
+    "quote": "Low 30 All conform 0.66",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Nominal run",
+    "value": "30 parts, All conform, Ra max 0.58",
+    "location": "page 1",
+    "quote": "Nominal 30 All conform 0.58",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "High run",
+    "value": "30 parts, All conform, Ra max 0.71",
+    "location": "page 1",
+    "quote": "High 30 All conform 0.71",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "result",
+    "subject": "Conclusion",
+    "value": "all OQ acceptance criteria were met",
+    "location": "page 1",
+    "quote": "Conclusion: all OQ acceptance criteria were met.",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "signature",
+    "subject": "Prepared by (Manufacturing Engineering)",
+    "value": "T. Okoye, signed, 2026-10-20",
+    "location": "page 2",
+    "quote": "T. Okoye T. Okoye 2026-10-20",
+    "check": "verified",
+    "found_in": "page 2"
+   },
+   {
+    "kind": "signature",
+    "subject": "Reviewed by (Engineering)",
+    "value": "S. Lindqvist, signed, 2026-10-21",
+    "location": "page 2",
+    "quote": "S. Lindqvist S. Lindqvist 2026-10-21",
+    "check": "verified",
+    "found_in": "page 2"
+   },
+   {
+    "kind": "signature",
+    "subject": "Approved by (Quality Assurance)",
+    "value": "R. Haddad, signed, 2026-10-12",
+    "location": "page 2",
+    "quote": "R. Haddad R. Haddad 2026-10-12",
+    "check": "verified",
+    "found_in": "page 2"
+   }
+  ],
+  "concerns": [
+   {
+    "severity": "major",
+    "what": "QA approval date 2026-10-12 is before the OQ execution dates (2026-10-14/15) and before the preparer (2026-10-20) and reviewer (2026-10-21) signatures, so the report was apparently approved before the work was done or reviewed.",
+    "location": "page 2",
+    "quote": "R. Haddad R. Haddad 2026-10-12",
+    "why": "Approval predating execution and review undermines the validity of the approval and the data integrity of the qualification record.",
+    "check": "verified",
+    "found_in": "page 2"
+   },
+   {
+    "severity": "minor",
+    "what": "The Ra acceptance limit for bore finish and the dimensional acceptance criteria are not stated, so 'All conform' and the conclusion cannot be verified from the report itself.",
+    "location": "page 1",
+    "quote": "Bore finish (Ra max found)",
+    "why": "Reviewers cannot confirm results meet criteria without stated limits and actual dimensional data.",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "notes": []
+ },
+ {
+  "file_name": "15_Calibration_Records.pdf",
+  "rel_path": "15_Calibration_Records.pdf",
+  "sha256": "b9905a9be12d18db5b5032754a4efca2919260bfa2168dda64546a680a14cea0",
+  "model": "claude:claude-sonnet-5-5",
+  "prompt_version": "cards-v1",
+  "created": "2026-12-01T10:09:37",
+  "doc_type": "calibration",
+  "title": "Calibration Records - Measuring Equipment",
+  "doc_number": "",
+  "revision": "",
+  "part_numbers": [],
+  "summary": "Calibration record listing three measuring assets (a bridge CMM, an 8 mm air bore gauge and a surface profilometer) with calibration dates, due dates and results. All three are recorded as in tolerance, with one-year calibration intervals. No signatures, certificate numbers or part numbers appear.",
+  "facts": [
+   {
+    "kind": "equipment",
+    "subject": "CMM-04 Bridge CMM calibration",
+    "value": "Calibrated 2026-03-01, due 2027-03-01, In tolerance",
+    "location": "page 1",
+    "quote": "CMM-04 Bridge CMM 2026-03-01 2027-03-01 In tolerance",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "BG-11 Air bore gauge 8 mm calibration",
+    "value": "Calibrated 2026-01-15, due 2027-01-15, In tolerance",
+    "location": "page 1",
+    "quote": "BG-11 Air bore gauge 8 mm 2026-01-15 2027-01-15 In tolerance",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "equipment",
+    "subject": "PR-07 Surface profilometer calibration",
+    "value": "Calibrated 2025-09-30, due 2026-09-30, In tolerance",
+    "location": "page 1",
+    "quote": "PR-07 Surface profilometer 2025-09-30 2026-09-30 In tolerance",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "CMM-04 calibration date",
+    "value": "2026-03-01",
+    "location": "page 1",
+    "quote": "2026-03-01",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "BG-11 calibration date",
+    "value": "2026-01-15",
+    "location": "page 1",
+    "quote": "2026-01-15",
+    "check": "verified",
+    "found_in": "page 1"
+   },
+   {
+    "kind": "date",
+    "subject": "PR-07 calibration due date",
+    "value": "2026-09-30",
+    "location": "page 1",
+    "quote": "2026-09-30",
+    "check": "verified",
+    "found_in": "page 1"
+   }
+  ],
+  "concerns": [],
+  "notes": []
+ }
+]

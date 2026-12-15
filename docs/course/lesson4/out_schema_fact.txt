@@ -1,0 +1,38 @@
+    "Fact": {
+      "properties": {
+        "kind": {
+          "description": "One of: part_number, revision, material, specification, measurement, result, date, signature, equipment, document_reference, change_description, other",
+          "title": "Kind",
+          "type": "string"
+        },
+        "subject": {
+          "description": "What the fact is about, e.g. 'Wall thickness', 'QA approval', 'Resin grade'",
+          "title": "Subject",
+          "type": "string"
+        },
+        "value": {
+          "description": "The value exactly as written, e.g. '1.20 ±0.05', 'PC-245', '2026-09-03'. Use 'blank' for an empty signature/date field.",
+          "title": "Value",
+          "type": "string"
+        },
+        "location": {
+          "description": "The [bracketed label] the text came from, plus row/cell for spreadsheets, e.g. 'page 2' or 'sheet Control Plan, R5'",
+          "title": "Location",
+          "type": "string"
+        },
+        "quote": {
+          "description": "Short text copied character-for-character from the document (under 20 words) that shows this fact",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "subject",
+        "value",
+        "location",
+        "quote"
+      ],
+      "title": "Fact",
+      "type": "object"
+    }

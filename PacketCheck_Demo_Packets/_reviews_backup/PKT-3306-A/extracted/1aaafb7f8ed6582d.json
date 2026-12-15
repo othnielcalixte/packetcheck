@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "08_MSA_GRR_BG-11.pdf",
+ "rel_path": "08_MSA_GRR_BG-11.pdf",
+ "sha256": "1aaafb7f8ed6582dc0f5e9875bea4d5b375bc1f09a12e7d348ff2a2ac94fa1dc",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nGage R&R; Study\n Document\nDoc No.\nRev\nPart Number\nSupplier\nGage R&R Study\nMSA-BG-11-2026\nA\n3306-1180 (Bracket, Pump Mount)\nProseware Machining\nGauge: BG-11 air bore gauge. Characteristic: Bore diameter 8.000 +0.015/-0.000 (CTQ). Study date: 2026-09-08. 3\nappraisers x 10 parts x 3 trials.\nAcceptance criterion (drawing note 3): %GR&R; must be less than 10% of tolerance for CTQ characteristics.\nMetric\nResult\nStatus\n%GR&R (of tolerance)\n24.6%\nPASS\nNumber of distinct categories (ndc)\n6\nPASS\nConclusion: BG-11 is acceptable for measuring the bore diameter."
+  }
+ ],
+ "warnings": []
+}

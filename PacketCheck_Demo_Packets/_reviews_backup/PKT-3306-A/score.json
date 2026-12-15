@@ -1,0 +1,205 @@
+{
+ "packet": "PKT-3306-A",
+ "key_file": "samples/answer_key_PKT-3306-A.json",
+ "created": "2026-12-01T10:11:49",
+ "scores": [
+  {
+   "model": "claude:claude-sonnet-5-5",
+   "story_file": "story-claude_claude-sonnet-5-5.json",
+   "story_updated": "2026-12-01T10:11:33",
+   "caught": 10,
+   "total": 10,
+   "severity_right": 9,
+   "verdict": "not_ready",
+   "expected_verdict": "not_ready",
+   "verdict_right": true,
+   "errors": [
+    {
+     "id": "F01",
+     "severity": "major",
+     "what": "The PSW declares engineering change level B, but this submission is for drawing Rev C.",
+     "status": "caught",
+     "issue_id": "I04",
+     "issue_title": "Wrong revision referenced: 02_PSW_3306-1180.pdf",
+     "issue_severity": "major",
+     "issue_source": "crosscheck",
+     "severity_match": true,
+     "match_reason": "values REV C (1/1)"
+    },
+    {
+     "id": "F02",
+     "severity": "major",
+     "what": "The Control Plan checks bore surface finish to Ra 1.6 max. Drawing Rev C (page 1, balloon 5) requires Ra 0.8 max.",
+     "status": "caught",
+     "issue_id": "I09",
+     "issue_title": "Control plan bore Ra limit still Ra 1.6, not Rev C 0.8",
+     "issue_severity": "major",
+     "issue_source": "review",
+     "severity_match": true,
+     "match_reason": "values 0.8, 1.6, REV C (3/3)"
+    },
+    {
+     "id": "F03",
+     "severity": "major",
+     "what": "PFMEA step 30 still analyzes the old process (3-axis mill M-12, manual vise). The Process Flow and cover letter say step 30 is now the 5-axis Cell 4 (5X-200) with fixture HF-3306.",
+     "status": "caught",
+     "issue_id": "I10",
+     "issue_title": "PFMEA still describes 3-axis mill M-12",
+     "issue_severity": "major",
+     "issue_source": "review",
+     "severity_match": true,
+     "match_reason": "values HF-3306, M-12, PFMEA, STEP 30 (4/4)"
+    },
+    {
+     "id": "F04",
+     "severity": "critical",
+     "what": "%GR&R is 24.6%, but the study's own criterion is < 10% for CTQ characteristics. It is still marked PASS and concluded acceptable.",
+     "status": "caught",
+     "issue_id": "I08",
+     "issue_title": "BG-11 gage R&R 24.6% fails <10% but marked PASS",
+     "issue_severity": "critical",
+     "issue_source": "review",
+     "severity_match": true,
+     "match_reason": "values 24.6, PASS (2/2)"
+    },
+    {
+     "id": "F05",
+     "severity": "critical",
+     "what": "Thickness sample S2 = 6.412 mm is above the 6.40 mm maximum (6.35 ±0.05), yet the row is marked PASS.",
+     "status": "caught",
+     "issue_id": "I01",
+     "issue_title": "Out-of-tolerance result: 09_Dimensional_Results.xlsx",
+     "issue_severity": "critical",
+     "issue_source": "crosscheck",
+     "severity_match": true,
+     "match_reason": "values 0.05, 6.35, 6.4, 6.412, PASS (5/5)"
+    },
+    {
+     "id": "F06",
+     "severity": "major",
+     "what": "The capability study is identified as part 3306-1108. Every other document uses 3306-1180 (last digits transposed).",
+     "status": "caught",
+     "issue_id": "I03",
+     "issue_title": "Part number problem: 10_Capability_Study.pdf",
+     "issue_severity": "major",
+     "issue_source": "crosscheck",
+     "severity_match": true,
+     "match_reason": "values 3306-1108, 3306-1180 (2/2)"
+    },
+    {
+     "id": "F07",
+     "severity": "major",
+     "what": "Parts were passivated per ASTM A380. Drawing Rev C note 2 and the Control Plan require ASTM A967.",
+     "status": "caught",
+     "issue_id": "I17",
+     "issue_title": "Passivation certified to ASTM A380, not A967",
+     "issue_severity": "major",
+     "issue_source": "review",
+     "severity_match": true,
+     "match_reason": "values ASTM (1/2)"
+    },
+    {
+     "id": "F08",
+     "severity": "major",
+     "what": "QA approval is dated 2026-10-12, two days BEFORE the OQ was executed (2026-10-14 to 10-15) and before it was prepared (2026-10-20).",
+     "status": "caught",
+     "issue_id": "I14",
+     "issue_title": "OQ report approved before OQ execution",
+     "issue_severity": "major",
+     "issue_source": "review",
+     "severity_match": true,
+     "match_reason": "values 2026-10-12, 2026-10-14, 2026-10-20, BEFORE (4/4)"
+    },
+    {
+     "id": "F09",
+     "severity": "major",
+     "what": "Profilometer PR-07 was used for the OQ bore-finish results on 2026-10-14/15, but its calibration expired on 2026-09-30.",
+     "status": "caught",
+     "issue_id": "I15",
+     "issue_title": "PR-07 calibration expired before OQ runs",
+     "issue_severity": "major",
+     "issue_source": "review",
+     "severity_match": true,
+     "match_reason": "values 2026-09-30, 2026-10-14, PR-07 (3/3)"
+    },
+    {
+     "id": "F10",
+     "severity": "critical",
+     "what": "Training records for the new Cell 4 operators are marked Required = Y and Submitted = Y, but the file is not in the packet.",
+     "status": "caught",
+     "issue_id": "I02",
+     "issue_title": "Missing document: 03_PPAP_Checklist.xlsx",
+     "issue_severity": "minor",
+     "issue_source": "crosscheck",
+     "severity_match": false,
+     "match_reason": "4/7 key words"
+    }
+   ],
+   "extras": [
+    {
+     "issue_id": "I05",
+     "severity": "major",
+     "status": "open",
+     "source": "crosscheck",
+     "title": "Missing document: 01_Cover_Letter_CR-2026-1122.docx"
+    },
+    {
+     "issue_id": "I06",
+     "severity": "minor",
+     "status": "open",
+     "source": "review",
+     "title": "No IQ/PQ records for new Cell 4 equipment"
+    },
+    {
+     "issue_id": "I07",
+     "severity": "minor",
+     "status": "open",
+     "source": "review",
+     "title": "Cover letter and checklist lack signatures"
+    },
+    {
+     "issue_id": "I11",
+     "severity": "major",
+     "status": "open",
+     "source": "review",
+     "title": "No gage R&R for profilometer PR-07 (bore Ra)"
+    },
+    {
+     "issue_id": "I12",
+     "severity": "major",
+     "status": "open",
+     "source": "review",
+     "title": "Bore and Ra capability rest on unqualified gages"
+    },
+    {
+     "issue_id": "I13",
+     "severity": "minor",
+     "status": "open",
+     "source": "review",
+     "title": "Material cert lacks certifier, mill ID and mechanical data"
+    },
+    {
+     "issue_id": "I16",
+     "severity": "major",
+     "status": "open",
+     "source": "review",
+     "title": "OQ bore results measured on failed gage BG-11"
+    },
+    {
+     "issue_id": "I18",
+     "severity": "major",
+     "status": "open",
+     "source": "review",
+     "title": "Passivation cert unsigned, no certifier or lot link"
+    },
+    {
+     "issue_id": "I19",
+     "severity": "minor",
+     "status": "open",
+     "source": "review",
+     "title": "OQ report states no acceptance limits or data"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+  "packet": "PKT-5520-A",
+  "expected_verdict": "NOT READY",
+  "planted_errors": [
+    {
+      "id": "E01",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "04_Control_Plan_5520-0410.xlsx",
+      "where": "Sheet 'Control Plan', header row, 'Part Number' cell (D2)",
+      "what": "The control plan header lists part number 5520-0401; every other document uses 5520-0410 (last two digits swapped).",
+      "why": "The control plan may not be controlling the right part.",
+      "found_value": "5520-0401",
+      "expected_value": "5520-0410"
+    },
+    {
+      "id": "E02",
+      "severity": "critical",
+      "category": "data_mismatch",
+      "file": "06_Material_Cert_Lot_L-4471.pdf",
+      "where": "Page 1, product table, 'Grade' column",
+      "what": "The material cert for lot L-4471 shows grade PP-110, the discontinued plastic. The drawing and cover letter require PP-120.",
+      "why": "The whole change is the plastic switch; this cert proves the OLD plastic was used.",
+      "found_value": "PP-110",
+      "expected_value": "PP-120"
+    },
+    {
+      "id": "E03",
+      "severity": "critical",
+      "category": "failed_acceptance_criterion",
+      "file": "05_Dimensional_Results.xlsx",
+      "where": "Sheet 'Dimensional Results', row balloon 1 'Outer diameter', column S3",
+      "what": "Outer diameter sample S3 = 38.27 mm is above the maximum of 38.20 (38.00 ±0.20), yet the row is marked ACCEPT.",
+      "why": "A CTQ dimension is out of tolerance and was accepted anyway; a cap this size may not seal the bottle.",
+      "found_value": "38.27 / ACCEPT",
+      "expected_value": "<= 38.20 or REJECT"
+    },
+    {
+      "id": "E04",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "05_Dimensional_Results.xlsx",
+      "where": "Row 2 (inspected 2026-10-20 with CAL-07) vs 07_Calibration_Cert_CAL-07.pdf (CAL-07 calibration due 2026-10-01)",
+      "what": "The parts were measured on 2026-10-20 with caliper CAL-07, but its calibration expired on 2026-10-01.",
+      "why": "Measurements from an out-of-calibration gage are not valid evidence.",
+      "found_value": "Inspected 2026-10-20, cal due 2026-10-01",
+      "expected_value": "Calibration current at inspection"
+    },
+    {
+      "id": "E05",
+      "severity": "critical",
+      "category": "missing_document",
+      "file": "02_PPAP_Checklist.xlsx",
+      "where": "Sheet 'Checklist', row 'Initial Process Studies (Capability)' (10_Capability_Study_5520-0410.pdf); also in the cover letter enclosures",
+      "what": "The capability study is marked Required = Y and Submitted = Y, but the file is not in the packet.",
+      "why": "There is no proof the process makes good caps consistently.",
+      "found_value": "File not present",
+      "expected_value": "10_Capability_Study_5520-0410.pdf in packet"
+    },
+    {
+      "id": "E06",
+      "severity": "major",
+      "category": "failed_acceptance_criterion",
+      "file": "09_Torque_Test_Report_TR-0410.pdf",
+      "where": "Page 1, results table, sample 4",
+      "what": "Sample 4 removal torque is 23.1 in-lb, above the 20.0 maximum, but it is marked PASS and the conclusion says all 10 caps pass.",
+      "why": "A cap that needs too much force may be too hard for older patients to open.",
+      "found_value": "23.1 in-lb / PASS",
+      "expected_value": "<= 20.0 in-lb or FAIL"
+    },
+    {
+      "id": "E07",
+      "severity": "major",
+      "category": "missing_approval",
+      "file": "09_Torque_Test_Report_TR-0410.pdf",
+      "where": "Page 1, Approvals table, row 'Approved by (Quality Assurance)'",
+      "what": "The QA approval row of the torque test report is blank (no name, signature or date).",
+      "why": "An unapproved test report is not an effective record.",
+      "found_value": "blank",
+      "expected_value": "QA name, signature, date"
+    }
+  ]
+}

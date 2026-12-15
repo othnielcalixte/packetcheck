@@ -1,0 +1,192 @@
+{
+ "file_name": "14_OQ_Report_OQR-3306-02.pdf",
+ "rel_path": "14_OQ_Report_OQR-3306-02.pdf",
+ "sha256": "04203cd74b95d18af2701ae4e5a239381111d999141fcf0c30f17ae6f447bc96",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:30",
+ "doc_type": "oq_report",
+ "title": "Operational Qualification Report",
+ "doc_number": "OQR-3306-02",
+ "revision": "A",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Operational Qualification Report for part 3306-1180 (Bracket, Pump Mount) from Proseware Machining, executed per protocol OQ-3306-02 on 5X-200 (Cell 4). Low, nominal and high runs of 30 parts each all conformed dimensionally, with bore finish Ra max found of 0.66, 0.58 and 0.71. The report concludes all OQ acceptance criteria were met and is signed by preparer, reviewer and QA approver.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "OQ report number",
+   "value": "OQR-3306-02",
+   "location": "page 1",
+   "quote": "OQR-3306-02",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "revision",
+   "subject": "Report revision",
+   "value": "A",
+   "location": "page 1",
+   "quote": "OQR-3306-02 A",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number",
+   "value": "3306-1180 (Bracket, Pump Mount)",
+   "location": "page 1",
+   "quote": "3306-1180 (Bracket, Pump Mount)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Supplier",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Governing OQ protocol",
+   "value": "OQ-3306-02",
+   "location": "page 1",
+   "quote": "Executed per OQ-3306-02",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "OQ execution dates",
+   "value": "2026-10-14 and 2026-10-15",
+   "location": "page 1",
+   "quote": "on 2026-10-14 and 2026-10-15",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Machine",
+   "value": "5X-200 (Cell 4)",
+   "location": "page 1",
+   "quote": "5X-200 (Cell 4)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Measurement equipment",
+   "value": "CMM-04, BG-11 and profilometer PR-07",
+   "location": "page 1",
+   "quote": "CMM-04, BG-11",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Low run dimensional",
+   "value": "30 parts, All conform",
+   "location": "page 1",
+   "quote": "Low 30 All conform 0.66",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Low run bore finish Ra max found",
+   "value": "0.66",
+   "location": "page 1",
+   "quote": "Low 30 All conform 0.66",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Nominal run dimensional",
+   "value": "30 parts, All conform",
+   "location": "page 1",
+   "quote": "Nominal 30 All conform 0.58",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Nominal run bore finish Ra max found",
+   "value": "0.58",
+   "location": "page 1",
+   "quote": "Nominal 30 All conform 0.58",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "High run dimensional",
+   "value": "30 parts, All conform",
+   "location": "page 1",
+   "quote": "High 30 All conform 0.71",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "High run bore finish Ra max found",
+   "value": "0.71",
+   "location": "page 1",
+   "quote": "High 30 All conform 0.71",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "OQ conclusion",
+   "value": "all OQ acceptance criteria were met",
+   "location": "page 1",
+   "quote": "Conclusion: all OQ acceptance criteria were met.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "signature",
+   "subject": "Prepared by (Manufacturing Engineering)",
+   "value": "T. Okoye, signed, 2026-10-20",
+   "location": "page 2",
+   "quote": "Prepared by (Manufacturing Engineering) T. Okoye T. Okoye 2026-10-20",
+   "check": "verified",
+   "found_in": "page 2"
+  },
+  {
+   "kind": "signature",
+   "subject": "Reviewed by (Engineering)",
+   "value": "S. Lindqvist, signed, 2026-10-21",
+   "location": "page 2",
+   "quote": "Reviewed by (Engineering) S. Lindqvist S. Lindqvist 2026-10-21",
+   "check": "verified",
+   "found_in": "page 2"
+  },
+  {
+   "kind": "signature",
+   "subject": "Approved by (Quality Assurance)",
+   "value": "R. Haddad, signed, 2026-10-22",
+   "location": "page 2",
+   "quote": "Approved by (Quality Assurance) R. Haddad R. Haddad 2026-10-22",
+   "check": "verified",
+   "found_in": "page 2"
+  }
+ ],
+ "concerns": [
+  {
+   "severity": "minor",
+   "what": "The report gives bore finish Ra max found values (0.66, 0.58, 0.71) but does not state the acceptance limit or the dimensional characteristics and tolerances, so the conclusion cannot be verified from this document alone. Dimensional results are only 'All conform' with no values.",
+   "location": "page 1",
+   "quote": "Conclusion: all OQ acceptance criteria were met.",
+   "why": "Without stated criteria or measured data, pass/fail cannot be independently confirmed and must be checked against the OQ protocol and drawing.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "notes": []
+}

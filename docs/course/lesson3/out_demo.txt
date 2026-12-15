@@ -1,0 +1,17 @@
+Read .env from my-packetcheck/
+
+provider         claude
+model            claude-sonnet-5-5
+base_url         
+api_key          sk-a...x7
+api_version      
+auth_header      
+structured_mode  auto
+temperature      None
+num_ctx          16384
+max_tokens       8192
+chunk_chars      12000
+max_rpm          0
+output_dir       reviews
+profile          open
+intro            True

@@ -1,0 +1,686 @@
+<title>Build PacketCheck Yourself</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a personal coding course, calm and exact
+   IDEA the build route: the project as a line of stations, one file per stop, drawn like PacketCheck itself
+   PICTURE the 13-stop route with the current lesson hatched dark as "you are here", finished ones marked Done
+   COLOUR white paper, black ink, hatching for emphasis (PacketCheck's own black-and-white pencil style)
+   TYPE Inter Tight (display) + Inter (text) + JetBrains Mono (code)
+   LAYOUT title and promise across the top, route full width under it; then one reading column with code */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f0f0f0);--muted:light-dark(#5f5f5f,#a8a8a8);--line:light-dark(#e2e2e2,#2c2c2c);--soft:light-dark(#f6f6f6,#1b1b1b);--code:light-dark(#fafafa,#181818);--com:light-dark(#6d6d6d,#9a9a9a);--str:light-dark(#1f1f1f,#e6e6e6)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(26px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.read{max-width:880px;margin:0 auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,6vw,58px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:14px}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 12px}
+a{color:var(--ink)}
+code{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;font-size:.88em}
+.lede{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:720px;margin-top:14px}
+.hatch{background:repeating-linear-gradient(45deg,var(--ink) 0 1.6px,transparent 1.6px 6px)}
+.hatch-soft{background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--ink) 18%,transparent) 0 1.2px,transparent 1.2px 8px)}
+.top{display:grid;gap:26px}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px;counter-reset:s}
+.stop{position:relative;border:1.5px dashed var(--line);border-radius:16px;padding:14px 14px 16px;background:var(--bg);display:flex;flex-direction:column;gap:4px;min-height:132px}
+.stop .n{font:800 34px/1 "Inter Tight",sans-serif;letter-spacing:-.03em}
+.stop .f{font:600 13.5px/1.3 "JetBrains Mono",monospace;overflow-wrap:anywhere}
+.stop .j{font-size:14px;color:var(--muted);line-height:1.35}
+.stop.now{border:2px solid var(--ink)}
+.stop.now .n{display:inline-block;align-self:flex-start;padding:2px 10px 4px;border-radius:10px;background:repeating-linear-gradient(45deg,var(--ink) 0 2.4px,transparent 2.4px 5px)}
+.stop.now .n span{background:var(--bg)}
+.stop.done{border:1.5px solid var(--ink)}
+.donetag{position:absolute;top:12px;right:12px;font-size:12px;font-weight:700;color:var(--muted);border:1.5px dashed var(--muted);border-radius:999px;padding:1px 9px}
+.here{position:absolute;top:12px;right:12px;font-size:12px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:1px 9px;background:var(--bg)}
+.note{border-left:4px solid var(--ink);padding:10px 14px;background:var(--soft);border-radius:0 12px 12px 0;margin:16px 0}
+.steps{counter-reset:st;list-style:none;padding:0;margin:0}
+.steps>li{counter-increment:st;position:relative;padding-left:52px;margin-bottom:24px}
+.steps>li::before{content:counter(st);position:absolute;left:0;top:-2px;width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:800 17px "Inter Tight",sans-serif}
+.code{position:relative;margin:10px 0 18px}
+.code pre{margin:0;background:var(--code);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;overflow-x:auto;font:13.5px/1.6 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;tab-size:4}
+.code pre code{font-size:inherit}
+.copy{position:absolute;top:10px;right:10px;font:700 12px Inter,sans-serif;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer;min-height:32px}
+.copy:hover{background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--ink) 20%,transparent) 0 1.5px,var(--bg) 1.5px 6px)}
+.copy.done{background:var(--ink);color:var(--bg)}
+.token.comment{color:var(--com);font-style:italic}
+.token.string,.token.triple-quoted-string{color:var(--str);background:color-mix(in srgb,var(--ink) 6%,transparent);border-radius:3px}
+.token.keyword,.token.builtin,.token.boolean{font-weight:600}
+.token.function,.token.class-name{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.token.decorator{font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1.5px dashed var(--line);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink)}
+.nw{white-space:nowrap}
+.lesson-head{display:grid;gap:18px;align-items:end;grid-template-columns:minmax(0,1fr)}
+.badge{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:4px 14px 4px 4px;font-weight:700;font-size:14px}
+.badge b{border-radius:999px;padding:2px 10px;background:repeating-linear-gradient(45deg,var(--ink) 0 2px,transparent 2px 5px)}
+.badge b span{background:var(--bg);padding:0 4px;border-radius:4px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 8px}
+.flow div{border:1.5px solid var(--line);border-radius:14px;padding:12px}
+.flow b{display:block;font-size:14px}
+.flow code{display:block;margin-top:6px;font-size:12.5px;overflow-wrap:anywhere}
+.flow span{font-size:13.5px;color:var(--muted)}
+.concepts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;margin:8px 0 0;padding:0;list-style:none}
+.concepts li{border-top:1.5px dashed var(--line);padding-top:8px}
+.part{border-top:2px solid var(--ink);padding-top:22px;margin-top:34px}
+.part-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.pnum{font:800 13px Inter,sans-serif;border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px}
+.explain ul{padding-left:20px;margin:6px 0 4px}
+.explain li{margin-bottom:7px}
+.whole{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border:2px solid var(--ink);border-radius:16px;padding:14px 16px;margin:18px 0 0}
+.whole button{font:700 14px Inter,sans-serif;border:none;background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 18px;cursor:pointer;min-height:44px}
+.tries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.try{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.try h3{font-size:17px;margin-bottom:6px}
+details{border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:700}
+details[open] summary{margin-bottom:8px}
+.next{border:2px solid var(--ink);border-radius:20px;padding:20px 22px;display:grid;gap:10px}
+footer{color:var(--muted);font-size:14px}
+@media(max-width:820px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.tries{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.concepts{grid-template-columns:minmax(0,1fr)}.steps>li{padding-left:46px}table{font-size:13px}th,td{padding:7px 5px}.route{grid-template-columns:repeat(2,minmax(0,1fr))}.stop{min-height:118px}.here,.donetag{position:static;align-self:flex-start;margin-top:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <h1>Build PacketCheck yourself</h1>
+      <p class="lede">You'll rebuild the whole project by hand, one file at a time, with code written to be read: long names, no shortcuts, a comment on every new idea. Each finished lesson stays on this page, and the next one is added below it. You're on <a href="#lesson-5">Lesson 5</a>.</p>
+    </div>
+    <ol class="route" aria-label="The build route, one file per lesson">{{ROUTE}}</ol>
+  </div>
+</header>
+
+<main>
+<section class="band" id="setup" style="background:var(--soft)">
+  <div class="read">
+    <h2>Before you start: a new project</h2>
+    <p>This is a brand-new folder, separate from the PacketCheck you already have. Keep the old one: it's your answer sheet when you get stuck, and it's what you demo.</p>
+    <ol class="steps">
+      <li>
+        <h3>Make the folder and a virtual environment</h3>
+        <p>A virtual environment (<code>.venv</code>) is a private box of packages just for this project, so nothing clashes with other projects. Open a terminal in VS Code (<b>Terminal → New Terminal</b>) and run:</p>
+        <p><b>Mac</b></p>
+        <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">mkdir my-packetcheck
+cd my-packetcheck
+python3 -m venv .venv
+source .venv/bin/activate</code></pre></div>
+        <p><b>Windows (work laptop, PowerShell)</b></p>
+        <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-powershell">mkdir my-packetcheck
+cd my-packetcheck
+py -m venv .venv
+.venv\Scripts\Activate.ps1</code></pre></div>
+        <p>You'll see <code>(.venv)</code> at the start of the prompt. That means it's on. Do the <code>activate</code> line again every time you open a new terminal. Then in VS Code: <b>Cmd+Shift+P → Python: Select Interpreter</b> and pick the one inside <code>.venv</code>.</p>
+      </li>
+      <li>
+        <h3>Install the packages</h3>
+        <p>Make a file named <code>requirements.txt</code> in the folder and paste this in:</p>
+        {{REQUIREMENTS}}
+        <p>Then install everything at once, and check the three Lesson 1 packages load:</p>
+        <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">pip install -r requirements.txt
+python -c "import pypdf, docx, openpyxl; print('ready')"</code></pre></div>
+        <div class="scroll"><table>
+          <thead><tr><th>Package</th><th>What it does</th><th>First used</th></tr></thead>
+          <tbody>{{DEPS}}</tbody>
+        </table></div>
+        <p class="note">Note: the package is <i>installed</i> as <code>python-docx</code> but <i>imported</i> as <code>docx</code>. That trips everybody up once.</p>
+      </li>
+      <li>
+        <h3>Copy the sample packet in</h3>
+        <p>In Finder (or File Explorer), copy the <code>samples</code> folder from your current PacketCheck project and paste it into <code>my-packetcheck</code>. It holds the 13 synthetic files you'll test with, plus the answer key, which always stays <i>outside</i> the packet folder. Real work documents never go on your home Mac.</p>
+      </li>
+      <li>
+        <h3>Make the package folder</h3>
+        <p>Create a folder named <code>packetcheck</code> inside the project, and inside it an <b>empty</b> file named <code>__init__.py</code>. That empty file tells Python "this folder is a package", which is what makes <code>python -m packetcheck.reader</code> work. When you're done it looks like this:</p>
+        {{TREE}}
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="lesson-1">
+  <div class="read">
+    <div class="lesson-head">
+      <span class="badge"><b><span>Lesson 1</span></b> packetcheck/reader.py · {{LINES}} lines</span>
+      <h2 style="margin:0">Turn a packet into labeled text</h2>
+    </div>
+    <p style="margin-top:14px">Everything PacketCheck does later (the fact cards, the cross-check, the story, the chat) starts from what this file produces. Its one job: open every PDF, Word, Excel and text file in a folder and turn it into plain text cut into <b>labeled pieces</b>. The labels matter most. They're how every finding can later say exactly <i>where</i>: <i>"06_Control_Plan, sheet Control Plan, R2"</i>. No AI, no API key, no cost.</p>
+    <div class="flow" aria-label="What each file type becomes">
+      <div><b>PDF</b><span>one unit per page</span><code>[page 2]</code></div>
+      <div><b>Word</b><span>one unit per heading</span><code>[section: Summary of change]</code></div>
+      <div><b>Excel</b><span>one unit per sheet, rows numbered</span><code>[sheet Control Plan]<br>R6: 3. Wall thickness | …</code></div>
+      <div><b>Text</b><span>the whole file</span><code>[lines 1-40]</code></div>
+    </div>
+
+    <h3 style="margin-top:26px">New Python in this lesson</h3>
+    <ul class="concepts">
+      <li><b>dataclass</b>: a class that just holds data</li>
+      <li><b>pathlib.Path</b>: files and folders, Mac and Windows alike</li>
+      <li><b>f-strings</b>: <code>f"page {number}"</code> puts values into text</li>
+      <li><b>enumerate</b>: loop and count at the same time</li>
+      <li><b>try / except</b>: catch an error instead of crashing</li>
+      <li><b>a dictionary of functions</b>: pick the right reader by file type</li>
+      <li><b>returning several values</b>: <code>units, warnings = read_pdf(path)</code></li>
+      <li><b><code>if __name__ == "__main__"</code></b>: code that runs only when you run the file</li>
+    </ul>
+
+    <div class="note" style="margin-top:22px"><b>How to work through it:</b> type each part by hand rather than pasting. Your fingers learn the patterns, and your typos teach you to read error messages. Read the explanation first, type the code, then move to the next part. The Copy buttons are there to check your version or recover from a mess. All seven parts go, in order, into one file: <code>packetcheck/reader.py</code>.</div>
+
+    <div class="whole">
+      <span>Want the finished file to compare against?</span>
+      <button type="button" class="copy-all" data-lesson="l1" data-label="Copy the whole reader.py">Copy the whole reader.py</button>
+    </div>
+
+    {{PARTS}}
+
+    <section class="part" id="run">
+      <div class="part-head"><span class="pnum">Run it</span><h3>See it work</h3></div>
+      <p>From the <code>my-packetcheck</code> folder, with <code>(.venv)</code> showing:</p>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.reader samples/RC-DEMO-7741</code></pre></div>
+      <p>You should see exactly this (it was produced by the code on this page):</p>
+      {{TABLE}}
+      <p>Now print one file in full. This is the Control Plan:</p>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.reader samples/RC-DEMO-7741 06_</code></pre></div>
+      <p>Look at row <code>R2</code>: the part number says <code>7741-0251</code>, but every other document says <code>7741-0215</code>. That's planted error E01, and your reader just put it on screen. Lesson 8 teaches the code to catch it on its own.</p>
+      <p class="note">If you get <code>ModuleNotFoundError: No module named 'docx'</code>, the virtual environment isn't on (run the activate line again). If you get <code>No module named packetcheck</code>, you're not in the <code>my-packetcheck</code> folder, or <code>__init__.py</code> is missing.</p>
+    </section>
+
+    <section class="part" id="try">
+      <div class="part-head"><span class="pnum">Try it</span><h3>Three experiments</h3></div>
+      <p>Copy the packet to a scratch folder first, so the real samples stay clean: copy <code>samples/RC-DEMO-7741</code> and name the copy <code>samples/trial</code>. Then run each experiment with <code>python -m packetcheck.reader samples/trial</code>.</p>
+      <div class="tries">
+        <div class="try"><h3>A file it can't read</h3><p>Put any <code>.png</code> picture in <code>trial</code>.</p><p><b>Expect:</b> <code>skipped: photo.png (can't read .png yet)</code></p></div>
+        <div class="try"><h3>A duplicate</h3><p>Copy the Control Plan inside <code>trial</code> and rename the copy.</p><p><b>Expect:</b> <code>duplicate: … is identical to 06_Control_Plan_7741-0215.xlsx</code>. Different name, same fingerprint.</p></div>
+        <div class="try"><h3>A broken file</h3><p>Make a text file containing <code>hello</code> and rename it <code>broken.pdf</code>.</p><p><b>Expect:</b> a row with method <code>failed</code> and a note saying why. pypdf prints its own warning lines too; that's fine. The other 13 files still read.</p></div>
+      </div>
+    </section>
+
+    <section class="part" id="check">
+      <div class="part-head"><span class="pnum">Check yourself</span><h3>Can you answer these?</h3></div>
+      <details><summary>Why fingerprint files instead of comparing their names?</summary><p>Names lie. Suppliers send the same document twice under different names, or two different documents with similar names. The fingerprint compares the actual content. Later it also tells PacketCheck which files are new since the last review, so only those cost an AI call.</p></details>
+      <details><summary>Why <code>field(default_factory=list)</code> and not <code>= []</code>?</summary><p>A default written as <code>= []</code> is created once and shared by every object. Add a warning to one file and every file would show it. <code>default_factory=list</code> makes a new empty list for each object.</p></details>
+      <details><summary>What does <code>data_only=True</code> change, and why does a quality engineer care?</summary><p>Without it, a cell with a formula gives you the formula text, like <code>=MIN(C5:C9)</code>. With it, you get the saved result, like <code>1.21</code>. A Cpk check needs the number, not the formula.</p></details>
+      <details><summary>Why does <code>read_file</code> wrap the reader in <code>try</code> / <code>except</code>?</summary><p>One corrupt PDF in a 300-file packet must never stop the review. The broken file comes back marked <code>failed</code> with the reason, gets reported, and every other file is still read.</p></details>
+      <details><summary>Why go to the trouble of labels like <code>sheet Control Plan</code> and <code>R6:</code>?</summary><p>PacketCheck's core rule: every finding carries file + location + exact quote. The labels <i>are</i> the location. Without them a finding could only say "somewhere in the Control Plan".</p></details>
+      <details><summary>Challenge: print one more line at the end with the packet's total characters</summary><p>Hint: after the table, loop over <code>docs</code> and add up <code>doc.total_chars()</code>, the same way <code>total_chars()</code> adds up units. One possible answer:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-python">    total = 0
+    for doc in docs:
+        total = total + doc.total_chars()
+    print(f"\nTotal: {total} characters in {len(docs)} files")</code></pre></div><p>Put it inside the <code>if __name__ == "__main__":</code> block, right after the <code>for name, original in duplicates:</code> loop, with the same indentation as that loop.</p></details>
+    </section>
+
+    <section class="part" id="next" style="border-top:none">
+      <div class="next">
+        <h3>Lesson 1 done</h3>
+        <p style="margin:0">Your reader turns any packet into labeled text. Continue with <a href="#lesson-2">Lesson 2 · verify.py</a>, which checks quotes against those labels.</p>
+      </div>
+    </section>
+  </div>
+</section>
+<section class="band" id="lesson-2" style="border-top:2px solid var(--ink)">
+  <div class="read">
+    <div class="lesson-head">
+      <span class="badge"><b><span>Lesson 2</span></b> packetcheck/verify.py · {{L2_LINES}} lines</span>
+      <h2 style="margin:0">Prove a quote is really there</h2>
+    </div>
+    <p style="margin-top:14px">From Lesson 6 on, the AI reads each document and hands back facts with a <b>quote</b> and a <b>location</b>: <i>"Approved by (Quality Assurance)", page 2</i>. An AI can invent a quote that sounds exactly right. A quality engineer would never sign off on a citation nobody checked, and neither does PacketCheck. This file takes a quote, the location the AI gave, and the units from your <code>reader.py</code>, and gives one of four answers:</p>
+    <div class="flow" aria-label="The four answers">
+      <div><b>verified</b><span>in the unit the AI named</span><code>page 2 → page 2</code></div>
+      <div><b>relocated</b><span>real, but somewhere else; location fixed</span><code>page 1 → page 2</code></div>
+      <div><b>approximate</b><span>90%+ of its words in one unit; a human looks</span><code>one word off</code></div>
+      <div><b>unverified</b><span>not found: possibly made up</span><code>→ needs a human</code></div>
+    </div>
+    <p>Still no AI and no API key. You can test all of it right now, and this lesson also introduces your first <b>automated tests</b>.</p>
+
+    <h3 style="margin-top:26px">New Python in this lesson</h3>
+    <ul class="concepts">
+      <li><b>importing your own file</b>: <code>from .reader import Unit</code></li>
+      <li><b>regular expressions</b>: find text by pattern with <code>re</code></li>
+      <li><b>string methods</b>: <code>lower</code>, <code>replace</code>, <code>split</code>, <code>join</code>, <code>strip</code>, <code>find</code></li>
+      <li><b>slicing</b>: <code>name[5:]</code> = from character 5 on</li>
+      <li><b><code>while True</code></b> with <code>return</code> to stop</li>
+      <li><b>the "best so far" loop</b> and <code>None</code></li>
+      <li><b>returning a tuple</b>: <code>status, found_in = check_quote(...)</code></li>
+      <li><b>pytest and <code>assert</code></b>: code that checks your code</li>
+    </ul>
+
+    <div class="note" style="margin-top:22px"><b>How to work through it:</b> same as before. Read, type, move on. All seven parts go, in order, into one new file: <code>packetcheck/verify.py</code>, next to your <code>reader.py</code>. Then the test file goes in a new <code>tests</code> folder. Nothing to install: <code>pytest</code> is already in your <code>requirements.txt</code>.</div>
+
+    <div class="whole">
+      <span>Want the finished file to compare against?</span>
+      <button type="button" class="copy-all" data-lesson="l2" data-label="Copy the whole verify.py">Copy the whole verify.py</button>
+    </div>
+
+    {{L2_PARTS}}
+
+    <section class="part" id="l2-run">
+      <div class="part-head"><span class="pnum">Run it</span><h3>Watch all four answers</h3></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.verify samples/RC-DEMO-7741</code></pre></div>
+      <p>You should see exactly this:</p>
+      {{L2_DEMO}}
+      <p>Read it as a reviewer would:</p>
+      <ul>
+        <li><b>1 and 2</b> are the same quote. Pointed at page 2 it's verified; pointed at page 1 it's <b>relocated</b>, and the code tells you where it really is.</li>
+        <li><b>3</b> is planted error E01, quoted without the <code>|</code> pipes and the <code>R2:</code> row number. <code>norm()</code> made that not matter.</li>
+        <li><b>4</b> is the sheet's own name, which lives in the label, not the cells.</li>
+        <li><b>5</b> changed "all ... settings" to "every ... setting": 9 of 10 words found, so <b>approximate</b>.</li>
+        <li><b>6</b> is invented. Look at the real page 2 of the OQ report: the QA signature line is blank (that's planted error E07). A fake approval like this is exactly what the check exists to catch.</li>
+      </ul>
+    </section>
+
+    <section class="part" id="l2-test">
+      <div class="part-head"><span class="pnum">Test it</span><h3>Your first automated tests · {{L2_TEST_LINES}} lines</h3></div>
+      <div class="explain">
+        <p>Running the demo and reading the output works, but you'd have to do it by eye after every change. A <b>test</b> is a small function that runs your code and <em>states</em> the right answer. If you break something later, the test fails and tells you where.</p>
+        <ul>
+          <li>Make a folder <code>tests</code> in <code>my-packetcheck</code> (next to <code>packetcheck</code>, not inside it), and in it a file <code>test_verify.py</code>.</li>
+          <li><b>pytest</b> finds files named <code>test_*.py</code>, runs every function named <code>test_*</code>, and reports each <b><code>assert</code></b> that turns out false.</li>
+          <li><code>assert a == b</code> means "this must be true". The tests build their units <em>by hand</em>, so they need no files, run in a fraction of a second, and test exactly one idea each. The test names say what that idea is.</li>
+          <li>The real PacketCheck has 22 of these, and they all run before anything changes. Every lesson from now on comes with its tests.</li>
+        </ul>
+      </div>
+      {{L2_TEST}}
+      <p>Run them from the <code>my-packetcheck</code> folder:</p>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m pytest -q</code></pre></div>
+      <div class="code"><pre><code class="language-none">.........                                                                [100%]
+9 passed in 0.04s</code></pre></div>
+      <p class="note">Each dot is one passing test. Use <code>python -m pytest</code>, not just <code>pytest</code>: the <code>python -m</code> form starts from your project folder, which is what lets the tests <code>import packetcheck</code>. If you see <code>No module named packetcheck</code>, that's the reason.</p>
+    </section>
+
+    <section class="part" id="l2-try">
+      <div class="part-head"><span class="pnum">Try it</span><h3>Three experiments</h3></div>
+      <div class="tries">
+        <div class="try"><h3>Quote the right number</h3><p>The drawing says the part is <code>7741-0215</code>. Check that against the Control Plan:</p><div class="code"><pre><code class="language-bash">python -m packetcheck.verify samples/RC-DEMO-7741 06_ "Part Number 7741-0215" "sheet Control Plan"</code></pre></div><p><b>Expect:</b> <code>APPROXIMATE</code>, not unverified, because <code>7741-0215</code> appears inside <code>CP-7741-0215</code>, the Control Plan's own number. The code can't tell those apart; you can. That's why approximate always goes to a human.</p></div>
+        <div class="try"><h3>Loosen the rule</h3><p>In <code>check_quote</code>, change <code>best_score &gt;= 0.9</code> to <code>0.8</code> and run <code>python -m pytest -q</code>.</p><p><b>Expect:</b> <code>1 failed, 8 passed</code>, and the failure names <code>test_two_words_changed_is_unverified</code>. A paraphrase with two words changed would now pass as real. Change it back.</p></div>
+        <div class="try"><h3>Remove the digit rule</h3><p>In <code>mentions()</code>, replace the line <code>if after == len(location) or not location[after].isdigit():</code> with <code>if True:</code> and run the tests.</p><p><b>Expect:</b> <code>test_page_1_is_not_page_12</code> fails with <code>assert 'verified' == 'relocated'</code>. A quote on page 1 would be "verified" for a location that said page 12. Put the line back.</p></div>
+      </div>
+    </section>
+
+    <section class="part" id="l2-check">
+      <div class="part-head"><span class="pnum">Check yourself</span><h3>Can you answer these?</h3></div>
+      <details><summary>Why run <code>norm()</code> on both the quote and the document text?</summary><p>Matching only works if both sides went through the same clean-up. Normalize just the quote and <code>"rev d"</code> will never be found in <code>"Rev D"</code>.</p></details>
+      <details><summary>Why is "relocated" not counted as a wrong quote?</summary><p>The quote is real, word for word. Only the location was wrong, and the code knows the right one, so the finding is kept and its location corrected. Throwing it away would lose a real finding.</p></details>
+      <details><summary>Why does <code>check_quote</code> look in the named unit first, before searching everywhere?</summary><p>The same text can appear on several pages (headers, part numbers). If the AI said page 5 and it's on page 5, that's verified. Searching everywhere first would find page 2 and wrongly report "relocated".</p></details>
+      <details><summary>Why does a quote shorter than 3 characters come back unverified?</summary><p>A quote like <code>"a"</code> or <code>"D"</code> is found in almost any document, so finding it proves nothing. A citation has to be long enough to point at one place.</p></details>
+      <details><summary>What would go wrong without <code>mentions()</code>, using plain <code>in</code>?</summary><p><code>"page 1" in "page 12"</code> is <code>True</code>, so a location of "page 12" would also count as pointing at page 1 (and "page 10", "page 11"…). On a 30-page report that marks the wrong pages as verified.</p></details>
+      <details><summary>Challenge: print a summary line after the examples, <code>3 verified, 1 relocated, 1 approximate, 1 unverified</code></summary><p>Hint: before the loop, make an empty dictionary <code>counts = {}</code>. Inside the loop, after <code>check_quote</code>, add one to <code>counts[status]</code>. <code>counts.get(status, 0)</code> gives 0 the first time. One possible answer:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-python">    counts = {}
+    for name_part, quote, location in checks:
+        ...                                             # the lines that are already there
+        counts[status] = counts.get(status, 0) + 1
+
+    summary = []
+    for status, count in counts.items():
+        summary.append(f"{count} {status}")
+    print(", ".join(summary))</code></pre></div><p>Put the <code>counts[status] = ...</code> line at the end of the loop body, at the same indentation as the <code>print</code> lines. Put the last four lines after the loop, at the same indentation as the <code>for</code>. (One catch: the <code>continue</code> for a missing file skips the counting, which is what you want.)</p></details>
+    </section>
+
+    <section class="part" id="l2-next" style="border-top:none">
+      <div class="next">
+        <h3>Lesson 2 done</h3>
+        <p style="margin:0">Every quote can now be proven or flagged. Continue with <a href="#lesson-3">Lesson 3 · settings.py</a>, which gets PacketCheck ready to talk to Claude.</p>
+      </div>
+    </section>
+  </div>
+</section>
+<section class="band" id="lesson-3" style="border-top:2px solid var(--ink)">
+  <div class="read">
+    <div class="lesson-head">
+      <span class="badge"><b><span>Lesson 3</span></b> packetcheck/settings.py · {{L3_LINES}} lines</span>
+      <h2 style="margin:0">Your settings and your key, kept safe</h2>
+    </div>
+    <p style="margin-top:14px">From Lesson 5 on, PacketCheck talks to an AI, and it needs to know <b>which</b> one: the provider, the model, the API key, a few limits. None of that goes in the code. The code will be copied to your work laptop and shown in class; your key must never be in it. Instead the settings live in a small text file named <code>.env</code>, and <code>settings.py</code> reads them into one object the rest of the program uses.</p>
+    <div class="flow" aria-label="How a setting travels">
+      <div><b>.env</b><span>a text file you edit</span><code>MAX_TOKENS=8192</code></div>
+      <div><b>os.environ</b><span>load_dotenv copies it in</span><code>"8192"</code> (text)</div>
+      <div><b>Settings</b><span>converted and checked</span><code>max_tokens=8192</code></div>
+      <div><b>The program</b><span>Lesson 5 on</span><code>settings.max_tokens</code></div>
+    </div>
+    <p>The same code then talks to Claude at home and to the company AI at work. Only <code>.env</code> changes.</p>
+
+    <h3 style="margin-top:26px">New Python in this lesson</h3>
+    <ul class="concepts">
+      <li><b>environment variables</b>: <code>os.environ</code></li>
+      <li><b>a package you installed</b>: <code>python-dotenv</code></li>
+      <li><b>converting text</b>: <code>int("8192")</code>, <code>float("0.7")</code></li>
+      <li><b>raising your own error</b>: <code>raise ValueError(...)</code></li>
+      <li><b><code>None</code> vs <code>0</code></b>: "nothing" is not "zero"</li>
+      <li><b><code>@classmethod</code></b>: <code>Settings.load()</code></li>
+      <li><b>negative indexes</b>: <code>key[-2:]</code> = the last 2 characters</li>
+      <li><b>pytest tools</b>: <code>monkeypatch</code>, <code>tmp_path</code>, <code>pytest.raises</code></li>
+    </ul>
+
+    <section class="part" id="l3-setup">
+      <div class="part-head"><span class="pnum">Set up</span><h3>Three small files first</h3></div>
+      <p>Make these in VS Code (Finder and File Explorer hide names that start with a dot, so VS Code is easier). All three go in the <code>my-packetcheck</code> folder itself, not inside <code>packetcheck</code>.</p>
+      <ol class="steps">
+        <li>
+          <h3><code>.gitignore</code></h3>
+          <p>A list of things git must never save. If you ever put this project on GitHub, it's what keeps your key off the internet. Make it now, before there's a key to leak.</p>
+          {{L3_GITIGNORE}}
+        </li>
+        <li>
+          <h3><code>.env.example</code></h3>
+          <p>A template with the setting names and no real key. This one is safe to share, and it reminds you (and your classmates) what <code>.env</code> should contain.</p>
+          {{L3_ENV}}
+        </li>
+        <li>
+          <h3><code>.env</code>: your copy, with your key</h3>
+          <p>Copy the example, then open <code>.env</code> and replace <code>paste_your_anthropic_key_here</code> with your Anthropic key from console.anthropic.com.</p>
+          <p><b>Mac</b></p>
+          <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">cp .env.example .env</code></pre></div>
+          <p><b>Windows (PowerShell)</b></p>
+          <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-powershell">copy .env.example .env</code></pre></div>
+          <p class="note"><b>The rules for <code>.env</code>:</b> never paste it into a chat (including with Claude), never send it, never print it. On the work laptop, its key is the company's key and it stays on that machine. If a key ever leaks, delete it in the console and make a new one. No key yet? Put <code>PROVIDER=fake</code> in <code>.env</code>; everything until Lesson 5 works without one.</p>
+        </li>
+      </ol>
+    </section>
+
+    <div class="note" style="margin-top:22px"><b>Then the code:</b> four parts, in order, into <code>packetcheck/settings.py</code>. This one is mostly small helpers and one class, so it's a shorter lesson than the last.</div>
+
+    <div class="whole">
+      <span>Want the finished file to compare against?</span>
+      <button type="button" class="copy-all" data-lesson="l3" data-label="Copy the whole settings.py">Copy the whole settings.py</button>
+    </div>
+
+    {{L3_PARTS}}
+
+    <section class="part" id="l3-run">
+      <div class="part-head"><span class="pnum">Run it</span><h3>What PacketCheck will use</h3></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.settings</code></pre></div>
+      <p>You should see this. The <code>api_key</code> line shows your own key's first 4 and last 2 characters; this run used a made-up key:</p>
+      {{L3_DEMO}}
+      <p>If you haven't pasted your key yet, you'll also see <code>note: API_KEY is still the example text</code>. That's the program reminding you, not an error.</p>
+      <p class="note">Notice <code>temperature None</code>. That's not a bug: it means "don't send a temperature", which is what Claude 5 needs. On your first day, PacketCheck's <code>doctor</code> command failed because an empty <code>TEMPERATURE=</code> wasn't treated as "nothing".</p>
+    </section>
+
+    <section class="part" id="l3-test">
+      <div class="part-head"><span class="pnum">Test it</span><h3>Testing without your real .env · {{L3_TEST_LINES}} lines</h3></div>
+      <div class="explain">
+        <p>Settings are tricky to test: the result depends on your <code>.env</code> and your terminal. A test that passes on your Mac could fail on the work laptop. These tests control both.</p>
+        <ul>
+          <li>Name <b><code>monkeypatch</code></b> or <b><code>tmp_path</code></b> as a test function's inputs and pytest hands them in. <code>tmp_path</code> is a new empty folder for that one test. <code>monkeypatch</code> changes things (<code>chdir</code>, <code>setenv</code>, <code>delenv</code>) and puts them back when the test ends.</li>
+          <li><b><code>start_clean()</code></b> moves into the empty folder (so your <code>.env</code> isn't there) and removes every PacketCheck setting. Each test then sets only what it's about.</li>
+          <li><b><code>with pytest.raises(ValueError, match="MAX_TOKENS"):</code></b> flips a test around: it passes only if the code inside <em>does</em> raise that error, with that word in the message.</li>
+          <li><b><code>assert "secret" not in str(shown)</code></b> is the most important line in the file: it proves the key can't leak through <code>masked()</code>.</li>
+        </ul>
+      </div>
+      {{L3_TEST}}
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m pytest -q</code></pre></div>
+      <div class="code"><pre><code class="language-none">................                                                         [100%]
+16 passed in 0.10s</code></pre></div>
+      <p>That's 9 from Lesson 2 plus 7 new ones. pytest runs every test file in <code>tests</code>, so the old tests keep guarding the old code.</p>
+    </section>
+
+    <section class="part" id="l3-try">
+      <div class="part-head"><span class="pnum">Try it</span><h3>Three experiments</h3></div>
+      <div class="tries">
+        <div class="try"><h3>A typo</h3><p>In <code>.env</code>, change <code>PROVIDER=claude</code> to <code>PROVIDER=cluade</code> and run <code>python -m packetcheck.settings</code>.</p><p><b>Expect:</b> <code>Settings problem: PROVIDER='cluade' in .env is not one of: azure, claude, fake, gemini, ollama, openai</code>. Fix it back.</p></div>
+        <div class="try"><h3>The terminal wins</h3><p>Set a setting for one run only, without touching <code>.env</code>:</p><p><b>Mac</b></p><div class="code"><pre><code class="language-bash">PROVIDER=fake python -m packetcheck.settings</code></pre></div><p><b>Windows</b></p><div class="code"><pre><code class="language-powershell">$env:PROVIDER="fake"; python -m packetcheck.settings; Remove-Item Env:PROVIDER</code></pre></div><p><b>Expect:</b> <code>provider fake</code>, though <code>.env</code> still says claude.</p></div>
+        <div class="try"><h3>Zero vs nothing</h3><p>Add the line <code>TEMPERATURE=0</code> at the end of <code>.env</code> and run it.</p><p><b>Expect:</b> <code>temperature 0.0</code> instead of <code>None</code>. Claude 5 would refuse that, so delete the line again.</p></div>
+      </div>
+    </section>
+
+    <section class="part" id="l3-check">
+      <div class="part-head"><span class="pnum">Check yourself</span><h3>Can you answer these?</h3></div>
+      <details><summary>Why keep settings in <code>.env</code> instead of writing them in the code?</summary><p>Two reasons. The key is a secret and the code isn't: code gets shared, copied and shown, and a key in it leaks with it. And settings differ by machine: Claude at home, the company gateway at work. With <code>.env</code> the same code runs on both.</p></details>
+      <details><summary>Why does <code>masked()</code> show 4 + 2 characters instead of hiding the key completely?</summary><p>So you can tell <em>which</em> key is loaded (your home key or the work key, the old one or the new one) without exposing it. Six characters of a long random key are nowhere near enough to use it. A key of 8 characters or fewer is hidden completely.</p></details>
+      <details><summary>What's the difference between <code>TEMPERATURE=0</code> and <code>TEMPERATURE=</code>?</summary><p><code>0</code> is a value: "send temperature 0". Empty means <code>None</code>: "don't send a temperature at all". Claude 5 refuses any temperature, so for it only <code>None</code> works.</p></details>
+      <details><summary>Why does a variable set in the terminal beat the one in <code>.env</code>?</summary><p><code>load_dotenv</code> never overwrites a name that's already set. That makes a one-off change easy (Experiment 2), and it lets tests set their own values without editing your file.</p></details>
+      <details><summary>Why do the tests use <code>tmp_path</code> and <code>monkeypatch.chdir</code>?</summary><p>Without them, <code>Settings.load()</code> would read your real <code>.env</code>, and the results would depend on what's in it. A test must give the same answer on every machine, and it must never touch your real key.</p></details>
+      <details><summary>Challenge: warn when the work setup is missing its web address</summary><p>If <code>PROVIDER</code> is <code>openai</code> or <code>azure</code>, PacketCheck needs <code>BASE_URL</code>, the company gateway's address. Add a note at the end of the terminal block when it's empty. One possible answer:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-python">    if settings.provider in ("openai", "azure") and not settings.base_url:
+        print("\nnote: BASE_URL is empty. The company gateway needs its web address in .env.")</code></pre></div><p>Put it at the very end of the file, at the same indentation as the <code>if settings.provider != "fake":</code> line. Try it with <code>PROVIDER=openai python -m packetcheck.settings</code>.</p></details>
+    </section>
+
+    <section class="part" id="l3-next" style="border-top:none">
+      <div class="next">
+        <h3>Lesson 3 done</h3>
+        <p style="margin:0">PacketCheck knows its settings and keeps your key hidden. Continue with <a href="#lesson-4">Lesson 4 · schemas.py</a>, the shapes the AI's answers must fit.</p>
+      </div>
+    </section>
+  </div>
+</section>
+<section class="band" id="lesson-4" style="border-top:2px solid var(--ink)">
+  <div class="read">
+    <div class="lesson-head">
+      <span class="badge"><b><span>Lesson 4</span></b> packetcheck/schemas.py · {{L4_LINES}} lines</span>
+      <h2 style="margin:0">The shape of every answer</h2>
+    </div>
+    <p style="margin-top:14px">Next lesson, PacketCheck starts asking an AI to read documents. If you just asked in plain words, you'd get a paragraph back and have to dig the part number out of it, and every answer would be worded differently. Instead you decide the exact <b>shape</b> of the answer first, a <b>fact card</b>, and ask the AI to fill it in. The answer comes back as data you can trust the layout of, and <b>Pydantic</b> checks every field before your code touches it.</p>
+    <div class="flow" aria-label="From AI answer to stored card">
+      <div><b>The AI answers</b><span>a dictionary in the agreed shape</span><code>{"facts": [...]}</code></div>
+      <div><b>Pydantic checks it</b><span>missing or wrong fields are refused</span><code>FactCard</code></div>
+      <div><b>Lesson 2 checks quotes</b><span>each fact gets a result</span><code>CheckedFact</code></div>
+      <div><b>Saved to disk</b><span>reused while the file is unchanged</span><code>StoredCard</code></div>
+    </div>
+    <p>This is the <b>structured output</b> part of your class requirements: Pydantic models, not string parsing. Still no AI call and no cost; you'll play the AI yourself.</p>
+
+    <h3 style="margin-top:26px">New Python in this lesson</h3>
+    <ul class="concepts">
+      <li><b>Pydantic <code>BaseModel</code></b>: a dataclass that checks its data</li>
+      <li><b><code>Field(description=...)</code></b>: instructions written for the AI</li>
+      <li><b>inheritance</b>: <code>class CheckedFact(Fact)</code></li>
+      <li><b>models inside models</b>: <code>facts: list[Fact]</code></li>
+      <li><b><code>model_validate</code> / <code>model_dump</code></b>: dictionary ↔ model</li>
+      <li><b>JSON</b>: <code>model_dump_json</code>, <code>model_validate_json</code></li>
+      <li><b><code>**dictionary</code></b>: unpack a dict into <code>name=value</code> arguments</li>
+      <li><b>catching <code>ValidationError</code></b> and reading <code>.errors()</code></li>
+    </ul>
+
+    <div class="note" style="margin-top:22px"><b>How this file grows:</b> the real <code>schemas.py</code> also holds the shapes for the cross-check, the story and the chat. You'll add each one in the lesson that uses it (8, 9 and 11), at the end of this same file, so you never type a shape before you know what it's for. Today: five parts, in order, into <code>packetcheck/schemas.py</code>. <code>pydantic</code> is already installed from your <code>requirements.txt</code>.</div>
+
+    <div class="whole">
+      <span>Want the finished file to compare against?</span>
+      <button type="button" class="copy-all" data-lesson="l4" data-label="Copy the whole schemas.py">Copy the whole schemas.py</button>
+    </div>
+
+    {{L4_PARTS}}
+
+    <section class="part" id="l4-run">
+      <div class="part-head"><span class="pnum">Run it</span><h3>Play the AI, then check its answer</h3></div>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.schemas samples/RC-DEMO-7741</code></pre></div>
+      <p>You should see this:</p>
+      {{L4_DEMO}}
+      <ul>
+        <li><b>Step 2</b> is the safety net. A real AI does sometimes leave a field out or send a number as a number. Pydantic names each problem, and in Lesson 5 that message goes back to the AI with a request to fix its answer.</li>
+        <li><b>Step 3</b> caught the made-up quote: nothing in the Control Plan says <i>"CMM-02 calibrated on 2026-08-15"</i>. The other four quotes are real, including the concern about planted error E01.</li>
+        <li>Your JSON size may differ by a few characters, since <code>created</code> holds the current time.</li>
+      </ul>
+      <p>Now see what the AI will actually be shown:</p>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.schemas schema</code></pre></div>
+      <p>It prints the whole <code>FactCard</code> as <b>JSON Schema</b>, the standard format AI services read. Here's the <code>Fact</code> part. Every <code>description</code> is one you wrote in Part 2:</p>
+      {{L4_SCHEMA}}
+    </section>
+
+    <section class="part" id="l4-test">
+      <div class="part-head"><span class="pnum">Test it</span><h3>Tests for the shapes · {{L4_TEST_LINES}} lines</h3></div>
+      <div class="explain">
+        <p>Save as <code>tests/test_schemas.py</code>. The tests play the AI too, with small hand-written answers.</p>
+        <ul>
+          <li><b><code>dict(GOOD_ANSWER)</code></b> makes a copy before deleting a key, so the shared example stays intact for the other tests.</li>
+          <li><b><code>isinstance(x, Fact)</code></b> asks "is x a Fact?". It proves Pydantic turned the inner dictionary into a real model.</li>
+          <li>The last test guards the <b>flat</b> rule: if anyone ever makes a field "text or nothing", <code>null</code> appears in the schema and the test fails.</li>
+        </ul>
+      </div>
+      {{L4_TEST}}
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m pytest -q</code></pre></div>
+      <div class="code"><pre><code class="language-none">........................                                                 [100%]
+24 passed in 0.7s</code></pre></div>
+      <p>That's 9 + 7 from earlier lessons and 8 new.</p>
+    </section>
+
+    <section class="part" id="l4-try">
+      <div class="part-head"><span class="pnum">Try it</span><h3>Three experiments</h3></div>
+      <div class="tries">
+        <div class="try"><h3>Break the flat rule</h3><p>In <code>FactCard</code>, change the <code>doc_number</code> line to:</p><div class="code"><pre><code class="language-python">doc_number: str | None = Field(default=None, description="Document/record number, empty if none")</code></pre></div><p>Run <code>python -m pytest -q</code>, then <code>python -m packetcheck.schemas schema</code>.</p><p><b>Expect:</b> <code>2 failed, 22 passed</code>, and in the schema <code>doc_number</code> becomes <code>"anyOf": [{"type": "string"}, {"type": "null"}]</code>. That's the more complicated shape the flat rule avoids. Change it back.</p></div>
+        <div class="try"><h3>Forget a quote</h3><p>In <code>EXAMPLE_ANSWER</code>, delete <code>"quote": "Material grade | PC-245"</code> (and the comma before it). Run the demo.</p><p><b>Expect:</b> a crash at step 1. Near the bottom it says <code>facts.2.quote</code> and, under it, <code>Field required</code>. Not <code>facts.3</code>: lists count from 0, so the third fact is number 2. Step 1 has no <code>try</code>, which is why it crashes instead of printing nicely. Put the quote back.</p></div>
+        <div class="try"><h3>Rewrite an instruction</h3><p>In <code>Fact</code>, change the <code>quote</code> description to say <code>(under 10 words)</code> instead of 20. Run <code>python -m packetcheck.schemas schema</code> and find it.</p><p><b>Expect:</b> your new wording in the schema. That's how small a prompt change can be, and why Lesson 6 keeps a version number for prompts. Change it back.</p></div>
+      </div>
+    </section>
+
+    <section class="part" id="l4-check">
+      <div class="part-head"><span class="pnum">Check yourself</span><h3>Can you answer these?</h3></div>
+      <details><summary>What does Pydantic add that a dataclass doesn't?</summary><p>Checking. A dataclass accepts whatever you give it; <code>Unit(label=5, text=None)</code> works. A Pydantic model refuses data that doesn't fit and says exactly what's wrong. That matters when the data comes from an AI you don't control.</p></details>
+      <details><summary>Who reads the <code>description</code> text?</summary><p>The AI. Python ignores it. It's sent along with the shape and tells the AI what each field is for. A vague description gets vague answers.</p></details>
+      <details><summary>Why is "unknown" an empty string and not <code>None</code>?</summary><p>The flat rule. "Text or nothing" makes the schema more complicated (<code>anyOf</code> with <code>null</code>), and some providers, especially small local models and company gateways, handle that badly. One simple type per field works everywhere.</p></details>
+      <details><summary>Why doesn't the AI's shape (<code>FactCard</code>) include the <code>check</code> field?</summary><p>So the AI can't mark its own quotes as verified. Only your code, using Lesson 2, fills in <code>check</code>. The AI extracts; the code verifies.</p></details>
+      <details><summary>What's the point of <code>sha256</code>, <code>model</code> and <code>prompt_version</code> on a stored card?</summary><p>They say exactly what made the card. If the file, the model or the prompt changes, the card is out of date and gets rebuilt; if none changed, the saved card is reused and nobody pays for the same AI call twice.</p></details>
+      <details><summary>Challenge: count the facts by kind</summary><p>At the end of the demo, print how many facts of each kind the card has, like <code>{'part_number': 1, 'specification': 1, 'material': 1, 'equipment': 1}</code>. Use the same counting pattern as <code>check_counts</code>. One possible answer:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-python">    kinds = {}
+    for fact in stored.facts:
+        kinds[fact.kind] = kinds.get(fact.kind, 0) + 1
+    print(f"   facts by kind: {kinds}")</code></pre></div><p>Put it at the very end of the file, at the same indentation as the <code>print</code> lines above it. For a bigger challenge, make it a method <code>kind_counts(self)</code> on <code>StoredCard</code>, next to <code>check_counts</code>, and add a test for it.</p></details>
+    </section>
+
+    <section class="part" id="l4-next" style="border-top:none">
+      <div class="next">
+        <h3>Lesson 4 done</h3>
+        <p style="margin:0">You've defined the shapes and checked answers against them. Continue with <a href="#lesson-5">Lesson 5 · llm.py + fake.py</a>, where a real AI fills them in.</p>
+      </div>
+    </section>
+  </div>
+</section>
+<section class="band" id="lesson-5" style="border-top:2px solid var(--ink)">
+  <div class="read">
+    <div class="lesson-head">
+      <span class="badge"><b><span>Lesson 5</span></b> packetcheck/llm.py · {{L5_LINES}} lines + fake.py · {{L5F_LINES}} lines</span>
+      <h2 style="margin:0">Talk to the AI</h2>
+    </div>
+    <p style="margin-top:14px">Everything so far ran on your computer alone. This lesson makes the first real AI call. <code>llm.py</code> is the <b>one</b> place in PacketCheck that talks to an AI: you give it instructions, a request and a shape from Lesson 4, and it hands back a checked <code>FactCard</code>. It's built on <b>LangChain</b>, which makes Claude, the company gateway and the rest look the same to your code, so switching provider is a line in <code>.env</code>.</p>
+    <div class="flow" aria-label="Three ways to get a shaped answer">
+      <div><b>1 · json_schema</b><span>the provider fills the shape natively</span><code>Claude uses this</code></div>
+      <div><b>2 · function_calling</b><span>the shape is offered as a tool to call</span><code>many gateways</code></div>
+      <div><b>3 · prompt</b><span>ask for JSON in words, check, retry once</span><code>works anywhere</code></div>
+      <div><b>remembered</b><span>the first way that works is reused</span><code>no wasted calls</code></div>
+    </div>
+    <p><code>fake.py</code> is a pretend AI with the same methods, for tests and for trying things for free. The class requirements met here: <b>Python and LangChain</b> and <b>structured output</b>.</p>
+
+    <h3 style="margin-top:26px">New Python in this lesson</h3>
+    <ul class="concepts">
+      <li><b>LangChain messages</b>: <code>SystemMessage</code>, <code>HumanMessage</code></li>
+      <li><b>structured output</b>: <code>with_structured_output(FactCard)</code></li>
+      <li><b>your own error class</b>: <code>class ModelError(RuntimeError)</code></li>
+      <li><b>importing inside a function</b>: only what's needed</li>
+      <li><b>passing a method as a value</b>: <code>ask_with_prompt(self.text, ...)</code></li>
+      <li><b><code>break</code> vs <code>continue</code></b> inside <code>try</code> / <code>except</code></li>
+      <li><b>building on first use</b>: <code>if self.chat is None:</code></li>
+      <li><b>stubs in tests</b>: a stand-in that behaves as told</li>
+    </ul>
+
+    <div class="note" style="margin-top:22px"><b>Before you start:</b> check the two LangChain packages from your <code>requirements.txt</code> are installed: <code>python -c "import langchain_core, langchain_anthropic; print('ready')"</code>. Your <code>.env</code> needs a real <code>API_KEY</code> for the Claude runs below; each costs a few cents. No key yet? Everything works with <code>PROVIDER=fake</code>, including all the tests. Two files today: type <code>fake.py</code> first (it's short), then <code>llm.py</code>.</div>
+
+    <h3 style="margin-top:30px">File 1 · packetcheck/fake.py</h3>
+    <div class="whole">
+      <span>The pretend AI, for tests and free runs.</span>
+      <button type="button" class="copy-all" data-lesson="l5f" data-label="Copy the whole fake.py">Copy the whole fake.py</button>
+    </div>
+    {{L5F_PARTS}}
+
+    <h3 style="margin-top:40px">File 2 · packetcheck/llm.py</h3>
+    <div class="whole">
+      <span>The one place that talks to an AI.</span>
+      <button type="button" class="copy-all" data-lesson="l5" data-label="Copy the whole llm.py">Copy the whole llm.py</button>
+    </div>
+    {{L5_PARTS}}
+
+    <section class="part" id="l5-run">
+      <div class="part-head"><span class="pnum">Run it</span><h3>Your first AI calls</h3></div>
+      <p>First the connection check: one plain answer, then one shaped answer.</p>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.llm</code></pre></div>
+      {{L5_PING}}
+      <p>Your times will differ. <code>way: json_schema</code> means Claude filled in the shape natively, the best of the three ways. Now the real thing: Claude reads the Control Plan and fills in your <code>FactCard</code>, and Lesson 2 checks every quote.</p>
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m packetcheck.llm samples/RC-DEMO-7741 06_</code></pre></div>
+      {{L5_CARD}}
+      <ul>
+        <li><b>Every quote verified.</b> The AI copied real text, and your code proved it.</li>
+        <li><b>Look at the last two lines.</b> With only a two-sentence instruction, Claude raised two concerns about this one document. One quotes <code>CP-7741-0215 | Part Number | 7741-0251</code>: it noticed the part number doesn't match the plan's own number. That's planted error E01.</li>
+        <li>An AI doesn't answer the same way twice. Your run will pick slightly different facts and wording; what should stay the same is that the quotes verify.</li>
+      </ul>
+    </section>
+
+    <section class="part" id="l5-test">
+      <div class="part-head"><span class="pnum">Test it</span><h3>Testing AI code without an AI · {{L5_TEST_LINES}} lines</h3></div>
+      <div class="explain">
+        <p>Tests that call Claude would be slow, cost money, need the internet, and give different answers each run. So these tests use a <b>stub</b>: a tiny class with the same methods as a LangChain chat model, programmed to act exactly as each test needs.</p>
+        <ul>
+          <li><b><code>StubChat(native_ways=["function_calling"])</code></b> refuses <code>json_schema</code> and accepts <code>function_calling</code>. The test then checks the client tried them in the right order and remembered the winner.</li>
+          <li><b><code>client.chat = stub</code></b> slots the stub in where the real chat model would go. Because the client builds its chat model only on first use, it never builds a real one.</li>
+          <li><b><code>stub.asked</code></b> is a log of what the client tried. Asserting on it proves a wrong key stops after <em>one</em> try.</li>
+          <li><b><code>make_settings()</code></b> builds <code>Settings</code> directly, without any <code>.env</code>, so nothing depends on your machine.</li>
+        </ul>
+      </div>
+      {{L5_TEST}}
+      <div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-bash">python -m pytest -q</code></pre></div>
+      <div class="code"><pre><code class="language-none">................................                                         [100%]
+32 passed in 0.9s</code></pre></div>
+      <p>24 from earlier lessons and 8 new. No key and no internet needed: they pass with any <code>.env</code>, or none.</p>
+    </section>
+
+    <section class="part" id="l5-try">
+      <div class="part-head"><span class="pnum">Try it</span><h3>Three experiments</h3></div>
+      <div class="tries">
+        <div class="try"><h3>Free and offline</h3><p>Ask the fake AI for the OQ report's card:</p><p><b>Mac</b></p><div class="code"><pre><code class="language-bash">PROVIDER=fake python -m packetcheck.llm samples/RC-DEMO-7741 12_</code></pre></div><p><b>Windows</b></p><div class="code"><pre><code class="language-powershell">$env:PROVIDER="fake"; python -m packetcheck.llm samples/RC-DEMO-7741 12_; Remove-Item Env:PROVIDER</code></pre></div><p><b>Expect:</b> copied lines <code>verified</code>, the made-up quote <code>unverified</code>, and the last line <code>relocated</code>: a real page-1 quote the fake AI said was on page 2.</p></div>
+        <div class="try"><h3>A wrong key</h3><p>Run with a made-up key, without touching <code>.env</code>:</p><p><b>Mac</b></p><div class="code"><pre><code class="language-bash">API_KEY=sk-ant-wrong python -m packetcheck.llm</code></pre></div><p><b>Windows</b></p><div class="code"><pre><code class="language-powershell">$env:API_KEY="sk-ant-wrong"; python -m packetcheck.llm; Remove-Item Env:API_KEY</code></pre></div><p><b>Expect:</b> one line, <code>Problem: AnthropicAuthenticationError: Error code: 401 ... invalid x-api-key</code>. No cost: a wrong key is refused before any work is done.</p></div>
+        <div class="try"><h3>Force the third way</h3><p>Add <code>STRUCTURED_MODE=prompt</code> to <code>.env</code> and run <code>python -m packetcheck.llm</code>.</p><p><b>Expect:</b> the same <code>{'answer': 'ready', 'number': 42}</code>, but <code>way: prompt</code>. Claude got the JSON Schema as text and Pydantic checked its reply. This is the way a basic company gateway would end up using. Remove the line afterwards.</p></div>
+      </div>
+    </section>
+
+    <section class="part" id="l5-check">
+      <div class="part-head"><span class="pnum">Check yourself</span><h3>Can you answer these?</h3></div>
+      <details><summary>Why does <code>structured()</code> know three ways instead of one?</summary><p>Providers differ. Claude supports native structured output; some company gateways only support tool calls; a basic one may support neither. Trying the best way first and falling back means the same code works on all of them, and remembering the winner means the fallback costs extra only once.</p></details>
+      <details><summary>Why is <code>langchain_anthropic</code> imported inside an <code>if</code> instead of at the top?</summary><p>So you only need the package for the provider you use. At the top, every machine would need every provider's package, and the work laptop would fail to start without <code>langchain-anthropic</code>, which it never uses.</p></details>
+      <details><summary>What's a stub, and why do the tests use one instead of Claude?</summary><p>A stand-in object with the same methods as the real thing, which behaves exactly as the test tells it. Claude would make tests slow, paid, online-only and different every run. With a stub you can also create situations that are hard to get on purpose, like a provider that refuses <code>json_schema</code>.</p></details>
+      <details><summary>Why does a 401 error stop the loop instead of trying the next way?</summary><p>A wrong key is wrong for every way. Trying the other two would only add two more failures (and with some providers, two more charges) before reporting the same problem.</p></details>
+      <details><summary>Why does the fake AI put deliberate mistakes in its answers?</summary><p>So every offline run proves the quote check still works: one quote should come back <code>unverified</code> and one <code>relocated</code>. If they ever came back <code>verified</code>, something would be broken.</p></details>
+      <details><summary>Challenge: report how many AI calls the demo made</summary><p>The client counts every call in <code>client.calls</code>. Print it at the end of both demos, like <code>2 AI calls</code>. One possible answer, for the connection check:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code class="language-python">            print(f"   {client.calls} AI calls")</code></pre></div><p>Put it right before the <code>sys.exit(0)</code> after the <code>ping.number + 1</code> line, at the same indentation. For the fact card, add the same line at the very end of the <code>try</code> block, after the loop, at the indentation of <code>for item in ...</code>. With <code>STRUCTURED_MODE=prompt</code>, does the count change?</p></details>
+    </section>
+
+    <section class="part" id="l5-next" style="border-top:none">
+      <div class="next">
+        <h3>Next: Lesson 6 · prompts.py + cards.py</h3>
+        <p style="margin:0">Today's two-sentence instruction becomes a real prompt, written once in <code>prompts.py</code> with a version number. <code>cards.py</code> then reads a whole packet: one fact card per document, long documents split into parts, every quote checked, and each card saved to disk so a file the AI has already read is never paid for twice. At the end you'll have all 13 cards, and a report you can read like Frantz's old notes.</p>
+        <p style="margin:0">When your tests show <code>32 passed</code> and Claude's card for the Control Plan comes back verified (or the fake one does, with <code>PROVIDER=fake</code>), tell Claude <b>"Lesson 5 done"</b>.</p>
+      </div>
+    </section>
+  </div>
+</section>
+</main>
+
+<footer class="band"><div class="read">Written for building PacketCheck by hand. All code on this page was run on the synthetic sample packet before it was published.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-powershell.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+<script>
+{
+  const flash = (btn, ok, label) => {
+    const old = label || btn.textContent;
+    btn.textContent = ok ? "Copied" : "Select and copy";
+    btn.classList.toggle("done", ok);
+    setTimeout(() => { btn.textContent = old; btn.classList.remove("done"); }, 1600);
+  };
+  const copyText = (text, btn, label) => {
+    try {
+      navigator.clipboard.writeText(text).then(() => flash(btn, true, label), () => flash(btn, false, label));
+    } catch (err) { flash(btn, false, label); }
+  };
+  document.querySelectorAll(".code .copy").forEach((btn) => {
+    btn.addEventListener("click", () => copyText(btn.parentElement.querySelector("code").textContent, btn, "Copy"));
+  });
+  document.querySelectorAll(".copy-all").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const sel = '[id^="code-' + btn.dataset.lesson + '-part-"]';
+      const parts = [...document.querySelectorAll(sel)].map((c) => c.textContent.replace(/\s+$/, ""));
+      copyText(parts.join("\n\n\n") + "\n", btn, btn.dataset.label);
+    });
+  });
+}
+</script>

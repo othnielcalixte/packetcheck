@@ -1,0 +1,30 @@
+VERIFIED     12_OQ_Report_OQR-7741-01.pdf
+             quote:    'Approved by (Quality Assurance)'
+             said:     page 2
+             found in: page 2
+
+RELOCATED    12_OQ_Report_OQR-7741-01.pdf
+             quote:    'Approved by (Quality Assurance)'
+             said:     page 1
+             found in: page 2
+
+VERIFIED     06_Control_Plan_7741-0215.xlsx
+             quote:    'Part Number 7741-0251'
+             said:     sheet Control Plan, R2
+             found in: sheet Control Plan
+
+VERIFIED     05_PFMEA_7741-0215.xlsx
+             quote:    'PFMEA Rev D'
+             said:     sheet PFMEA Rev D
+             found in: sheet PFMEA Rev D
+
+APPROXIMATE  12_OQ_Report_OQR-7741-01.pdf
+             quote:    'The OQ acceptance criteria were met at every process setting'
+             said:     page 1
+             found in: page 1
+
+UNVERIFIED   12_OQ_Report_OQR-7741-01.pdf
+             quote:    'Approved by S. Patel on 2026-09-12'
+             said:     page 2
+             found in: -
+

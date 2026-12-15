@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "07_Control_Plan_3306-1180.xlsx",
+ "rel_path": "07_Control_Plan_3306-1180.xlsx",
+ "sha256": "6bdbe395fff62216720e99a02286d8a217734c5c45d01bc23eca537f9062ac49",
+ "ext": ".xlsx",
+ "method": "openpyxl",
+ "units": [
+  {
+   "label": "sheet Control Plan",
+   "text": "R1: SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nR2: Control Plan No. | CP-3306-1180 | Part Number | 3306-1180 | Rev | C\nR3: Characteristic | Specification | Method / Gauge | Sample Size | Frequency | Reaction Plan\nR4: 1. Overall length | 64.00 ±0.10 | CMM-04 | 5 | Per shift | Contain, notify Quality\nR5: 2. Bore diameter | 8.000 +0.015 / -0.000 | BG-11 | 5 | Every 10 parts | Contain, notify Quality\nR6: 3. Hole spacing | 25.00 ±0.05 | CMM-04 | 5 | Per shift | Contain, notify Quality\nR7: 4. Flatness | 0.02 max | CMM-04 | 5 | Per shift | Contain, notify Quality\nR8: 5. Bore surface finish Ra (um) | 0.8 max | PR-07 | 5 | Every 10 parts | Contain, notify Quality\nR9: 6. Thickness | 6.35 ±0.05 | CMM-04 | 5 | Per shift | Contain, notify Quality\nR10: Passivation | ASTM A967 | Cert review | Each lot | Each lot | Reject lot"
+  }
+ ],
+ "warnings": []
+}

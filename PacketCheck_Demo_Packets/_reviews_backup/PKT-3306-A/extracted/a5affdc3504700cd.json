@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "06_PFMEA_3306-1180.xlsx",
+ "rel_path": "06_PFMEA_3306-1180.xlsx",
+ "sha256": "a5affdc3504700cdad7e51bf51a723e09afd56ae0ed69e23a438602c6bee7b72",
+ "ext": ".xlsx",
+ "method": "openpyxl",
+ "units": [
+  {
+   "label": "sheet PFMEA Rev C",
+   "text": "R1: SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nR2: PFMEA - 3306-1180 - Rev C\nR3: Process Step | Failure Mode | Effect | S | Cause | O | Current Controls | D | RPN\nR4: 10 Receive bar stock | Wrong material | Corrosion / biocompat risk | 9 | Supplier mix-up | 2 | Cert review | 3 | 54\nR5: 20 Saw cut | Blank too short | Scrap | 3 | Stop setting | 3 | First-piece check | 3 | 27\nR6: 30 CNC machining - 3-axis mill M-12, manual vise fixture | Bore oversize | Pump misalignment | 8 | Tool wear | 3 | BG-11 check per Control Plan | 3 | 72\nR7: 40 Deburr | Sharp edge left | Handling injury | 6 | Missed edge | 3 | Visual | 5 | 90\nR8: 50 Passivation | Incomplete passivation | Corrosion | 8 | Bath chemistry | 2 | Supplier cert per ASTM A967 | 4 | 64\nR9: 60 Dimensional inspection | Escape of OOT part | Nonconforming part shipped | 8 | Gauge error | 2 | MSA, calibration | 3 | 48\nR10: 70 Surface finish check | Rough bore not detected | Seal wear | 7 | Profilometer error | 2 | Calibration | 3 | 42\nR11: 80 Clean and package | Contamination | Customer rejection | 5 | Dirty bags | 2 | Visual | 4 | 40\nR12: 90 Ship | Wrong part shipped | Line stop at customer | 6 | Label mix-up | 2 | Label scan | 3 | 36"
+  }
+ ],
+ "warnings": []
+}

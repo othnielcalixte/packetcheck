@@ -1,0 +1,5 @@
+# Never put these in git
+.env
+.venv/
+__pycache__/
+reviews/

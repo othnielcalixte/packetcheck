@@ -1,0 +1,174 @@
+{
+ "file_name": "10_Capability_Study.pdf",
+ "rel_path": "10_Capability_Study.pdf",
+ "sha256": "1af90ee2e228e8655284bbe31fc50e8faf146a199a9747bb483dff2d60065c0a",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:01",
+ "doc_type": "capability_study",
+ "title": "Initial Process Capability Study",
+ "doc_number": "CAP-3306-1180",
+ "revision": "A",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Initial process capability study for part 3306-1180 (Bracket, Pump Mount) from Proseware Machining. The run was on 5-axis Cell 4 (5X-200), with 25 subgroups of 5 (n = 125). Five characteristics are reported with Cpk values from 1.60 to 2.00. The document concludes all meet Cpk >= 1.33 and the process is capable.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "Document number",
+   "value": "CAP-3306-1180",
+   "location": "page 1",
+   "quote": "CAP-3306-1180",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "revision",
+   "subject": "Document revision",
+   "value": "A",
+   "location": "page 1",
+   "quote": "CAP-3306-1180",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number and description",
+   "value": "3306-1180 (Bracket, Pump Mount)",
+   "location": "page 1",
+   "quote": "3306-1180 (Bracket, Pump Mount)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Supplier",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "Study run dates",
+   "value": "2026-09-24 to 2026-09-26",
+   "location": "page 1",
+   "quote": "Run 2026-09-24 to 2026-09-26 on 5-axis Cell 4 (5X-200).",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Production machine",
+   "value": "5-axis Cell 4 (5X-200)",
+   "location": "page 1",
+   "quote": "5-axis Cell 4 (5X-200)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Measurement equipment",
+   "value": "CMM-04, BG-11 and PR-07",
+   "location": "page 1",
+   "quote": "Measured with CMM-04,",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Sampling plan",
+   "value": "25 subgroups of 5 (n = 125)",
+   "location": "page 1",
+   "quote": "25 subgroups of 5 (n = 125).",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Capability requirement",
+   "value": "Cpk >= 1.33",
+   "location": "page 1",
+   "quote": "Requirement: Cpk >= 1.33.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Overall length",
+   "value": "n 125; Mean 64.004 mm; Std Dev 0.0160 mm; Cpk 2.00",
+   "location": "page 1",
+   "quote": "Overall length",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Bore diameter",
+   "value": "n 125; Mean 8.0075 mm; Std Dev 0.0015 mm; Cpk 1.67",
+   "location": "page 1",
+   "quote": "Bore diameter",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Hole spacing",
+   "value": "n 125; Mean 24.998 mm; Std Dev 0.0080 mm; Cpk 2.00",
+   "location": "page 1",
+   "quote": "Hole spacing",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Thickness",
+   "value": "n 125; Mean 6.352 mm; Std Dev 0.0100 mm; Cpk 1.60",
+   "location": "page 1",
+   "quote": "Thickness",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Bore surface finish Ra (one-sided)",
+   "value": "n 125; Mean 0.56 um; Std Dev 0.0500; Cpk 1.60",
+   "location": "page 1",
+   "quote": "Bore surface finish Ra (um), one-sided",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Overall conclusion",
+   "value": "all characteristics meet Cpk >= 1.33; process is capable",
+   "location": "page 1",
+   "quote": "Conclusion: all characteristics meet Cpk >= 1.33. The process is capable.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "signature",
+   "subject": "Approval/signature block",
+   "value": "blank",
+   "location": "page 1",
+   "quote": "The process is capable.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [
+  {
+   "severity": "minor",
+   "what": "The study does not state specification limits or nominal values for any characteristic, so the reported Cpk values cannot be verified from the document. No preparer, approver, or date signature is shown either.",
+   "location": "page 1",
+   "quote": "Conclusion: all characteristics meet Cpk >= 1.33.",
+   "why": "Reviewers cannot confirm the Cpk calculations or the means against the drawing tolerances without the limits, and an unsigned study lacks accountability.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "notes": []
+}

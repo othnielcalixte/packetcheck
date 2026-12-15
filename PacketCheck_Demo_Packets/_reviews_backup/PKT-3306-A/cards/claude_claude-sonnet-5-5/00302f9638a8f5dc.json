@@ -1,0 +1,128 @@
+{
+ "file_name": "02_PSW_3306-1180.pdf",
+ "rel_path": "02_PSW_3306-1180.pdf",
+ "sha256": "00302f9638a8f5dccdec523c3e205793634fa94aa051d10d2d7f85e52fe2a0f7",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:07:44",
+ "doc_type": "psw",
+ "title": "Part Submission Warrant",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Part Submission Warrant for Bracket, Pump Mount, customer part number 3306-1180, drawing change level B, submitted at Level 3 by Proseware Machining to Litware Medical. The reason for submission is a change to optional construction / manufacturing process (new 5-axis cell). The warrant is signed by Priya Nair, Quality Manager, dated 2026-11-02.",
+ "facts": [
+  {
+   "kind": "other",
+   "subject": "Part name",
+   "value": "Bracket, Pump Mount",
+   "location": "page 1",
+   "quote": "Bracket, Pump Mount",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Customer part number",
+   "value": "3306-1180",
+   "location": "page 1",
+   "quote": "Customer part number",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "revision",
+   "subject": "Engineering drawing change level",
+   "value": "B",
+   "location": "page 1",
+   "quote": "Engineering drawing change level",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "Drawing date",
+   "value": "2026-08-18",
+   "location": "page 1",
+   "quote": "Drawing date",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Submission level",
+   "value": "Level 3",
+   "location": "page 1",
+   "quote": "Submission level",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "change_description",
+   "subject": "Reason for submission",
+   "value": "Change to optional construction / manufacturing process (new 5-axis cell)",
+   "location": "page 1",
+   "quote": "Change to optional construction / manufacturing process (new 5-axis cell)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Organization",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Customer",
+   "value": "Litware Medical",
+   "location": "page 1",
+   "quote": "Litware Medical",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "signature",
+   "subject": "Authorized signature",
+   "value": "Priya Nair",
+   "location": "page 1",
+   "quote": "Priya Nair",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Signatory title",
+   "value": "Quality Manager",
+   "location": "page 1",
+   "quote": "Quality Manager",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "Signature date",
+   "value": "2026-11-02",
+   "location": "page 1",
+   "quote": "2026-11-02",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Declaration",
+   "value": "all results conform to the drawing",
+   "location": "page 1",
+   "quote": "all results conform to the drawing",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

@@ -1,0 +1,200 @@
+{
+ "packet": "PKT-3306-A",
+ "created": "2026-12-01T10:12:04",
+ "cards_model": "claude:claude-sonnet-5-5",
+ "ref_document": "04_Drawing_3306-1180_RevC.pdf",
+ "ref_part_number": "3306-1180",
+ "ref_revision": "C",
+ "ref_material": "316L",
+ "findings": [
+  {
+   "id": "X01",
+   "check": "measurements",
+   "severity": "critical",
+   "category": "failed_acceptance_criterion",
+   "what": "09_Dimensional_Results.xlsx: Thickness S2 = 6.412 is outside 6.3 to 6.4, yet the row is marked PASS.",
+   "where": [
+    "09_Dimensional_Results.xlsx: sheet Dimensional Results, R9",
+    "04_Drawing_3306-1180_RevC.pdf: page 1"
+   ],
+   "why": "A nonconforming measurement was dispositioned as acceptable. ",
+   "evidence": [
+    {
+     "file": "09_Dimensional_Results.xlsx",
+     "location": "sheet Dimensional Results, R9",
+     "quote": "6 | Thickness | 6.35 ±0.05 | CMM-04 | 6.36 | 6.412 | 6.34 | 6.35 | 6.37 | PASS"
+    },
+    {
+     "file": "04_Drawing_3306-1180_RevC.pdf",
+     "location": "page 1",
+     "quote": "Thickness 6.35 ±0.05"
+    }
+   ],
+   "basis": "document text"
+  },
+  {
+   "id": "X02",
+   "check": "deliverables",
+   "severity": "critical",
+   "category": "missing_document",
+   "what": "Training Records - Cell 4 operators (16_Training_Records_Cell4.pdf) is listed in the checklist (Required Y, Submitted Y), but it is not in the packet. Waiting for the reviewer's answer (run `requests`).",
+   "where": [
+    "03_PPAP_Checklist.xlsx: sheet Checklist, R17"
+   ],
+   "why": "A required deliverable is missing, so the evidence it should provide can't be reviewed.",
+   "evidence": [
+    {
+     "file": "03_PPAP_Checklist.xlsx",
+     "location": "sheet Checklist, R17",
+     "quote": "Training Records - Cell 4 operators | Y | Y | 16_Training_Records_Cell4.pdf"
+    }
+   ],
+   "basis": "document text"
+  },
+  {
+   "id": "X03",
+   "check": "part_numbers",
+   "severity": "major",
+   "category": "data_mismatch",
+   "what": "10_Capability_Study.pdf gives part number 3306-1108; the design record uses 3306-1180 (two characters swapped).",
+   "where": [
+    "10_Capability_Study.pdf: page 1",
+    "04_Drawing_3306-1180_RevC.pdf: page 1"
+   ],
+   "why": "A one-off variant of the part number looks like a typo: the document may not be tied to the part under review, which breaks traceability.",
+   "evidence": [
+    {
+     "file": "10_Capability_Study.pdf",
+     "location": "page 1",
+     "quote": "3306-1108 (Bracket, Pump Mount)"
+    },
+    {
+     "file": "04_Drawing_3306-1180_RevC.pdf",
+     "location": "page 1",
+     "quote": "3306-1180"
+    }
+   ],
+   "basis": "document text"
+  },
+  {
+   "id": "X04",
+   "check": "revision",
+   "severity": "major",
+   "category": "revision_mismatch",
+   "what": "02_PSW_3306-1180.pdf refers to 3306-1180 Rev B; the design record is Rev C.",
+   "where": [
+    "02_PSW_3306-1180.pdf: page 1"
+   ],
+   "why": "The record is tied to a different revision than the one submitted, so it's unclear whether it covers the changed design.",
+   "evidence": [
+    {
+     "file": "02_PSW_3306-1180.pdf",
+     "location": "page 1",
+     "quote": "Engineering drawing change level"
+    }
+   ],
+   "basis": "fact card (quote verified)"
+  },
+  {
+   "id": "X05",
+   "check": "deliverables",
+   "severity": "major",
+   "category": "missing_document",
+   "what": "Training Records - Cell 4 operators is listed in the cover letter enclosures, but it is not in the packet. Waiting for the reviewer's answer (run `requests`).",
+   "where": [
+    "01_Cover_Letter_CR-2026-1122.docx: section: Enclosed deliverables"
+   ],
+   "why": "The submission says it includes this document, but it isn't there.",
+   "evidence": [
+    {
+     "file": "01_Cover_Letter_CR-2026-1122.docx",
+     "location": "section: Enclosed deliverables",
+     "quote": "- Training Records - Cell 4 operators"
+    }
+   ],
+   "basis": "document text"
+  },
+  {
+   "id": "X06",
+   "check": "deliverables",
+   "severity": "minor",
+   "category": "missing_document",
+   "what": "16_Training_Records_Cell4.pdf is cited by 03_PPAP_Checklist.xlsx, but it is not in the packet. Waiting for the reviewer's answer (run `requests`).",
+   "where": [
+    "03_PPAP_Checklist.xlsx: sheet Checklist, R17"
+   ],
+   "why": "Another document relies on it, so that part of the packet can't be confirmed without it.",
+   "evidence": [
+    {
+     "file": "03_PPAP_Checklist.xlsx",
+     "location": "sheet Checklist, R17",
+     "quote": "Training Records - Cell 4 operators | Y | Y | 16_Training_Records_Cell4.pdf"
+    }
+   ],
+   "basis": "document text"
+  }
+ ],
+ "checks": [
+  {
+   "check": "part_numbers",
+   "status": "ran",
+   "findings": 1,
+   "note": "reference part number 3306-1180; looked for same-shaped numbers in 15 files"
+  },
+  {
+   "check": "revision",
+   "status": "ran",
+   "findings": 1,
+   "note": "design record 3306-1180 Rev C; change-describing documents skipped"
+  },
+  {
+   "check": "material",
+   "status": "ran",
+   "findings": 0,
+   "note": "required material 316L"
+  },
+  {
+   "check": "specs",
+   "status": "ran",
+   "findings": 0,
+   "note": "4 drawing characteristics. 07_Control_Plan_3306-1180.xlsx: 4/4 characteristics; 09_Dimensional_Results.xlsx: 4/4 characteristics"
+  },
+  {
+   "check": "measurements",
+   "status": "ran",
+   "findings": 1,
+   "note": "3 measured rows checked against drawing limits"
+  },
+  {
+   "check": "capability",
+   "status": "ran",
+   "findings": 0,
+   "note": "4 Cpk/Ppk values vs. requirement 1.33"
+  },
+  {
+   "check": "calibration",
+   "status": "ran",
+   "findings": 0,
+   "note": "15_Calibration_Records.pdf: no equipment ID or due date on its card"
+  },
+  {
+   "check": "dates",
+   "status": "ran",
+   "findings": 0,
+   "note": "submission date 2026-11-02"
+  },
+  {
+   "check": "deliverables",
+   "status": "ran",
+   "findings": 3,
+   "note": "53 references checked against 15 files; 1 too vague to resolve"
+  },
+  {
+   "check": "pfmea_coverage",
+   "status": "ran",
+   "findings": 0,
+   "note": "flow steps [10, 20, 30, 40, 50, 60, 70, 80, 90]; PFMEA steps [10, 20, 30, 40, 50, 60, 70, 80, 90]"
+  }
+ ],
+ "files_without_cards": []
+}

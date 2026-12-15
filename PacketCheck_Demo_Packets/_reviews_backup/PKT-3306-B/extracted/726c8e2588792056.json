@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "02_PSW_3306-1180.pdf",
+ "rel_path": "02_PSW_3306-1180.pdf",
+ "sha256": "726c8e25887920567ca5e75bbabecabeac98a6d12bc8f78310004ad3547701f6",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPart Submission Warrant\n Field\nEntry\nPart name\nBracket, Pump Mount\nCustomer part number\n3306-1180\nEngineering drawing change level\nC\nDrawing date\n2026-08-18\nSubmission level\nLevel 3\nReason for submission\nChange to optional construction / manufacturing process (new 5-axis cell)\nOrganization\nProseware Machining\nCustomer\nLitware Medical\nDeclaration\nI affirm that the samples represented by this warrant are representative of our parts, were made by a process that\nmeets all PPAP requirements, and that all results conform to the drawing.\nAuthorized signature\nTitle\nDate\nPriya Nair\nQuality Manager\n2026-11-02"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,182 @@
+{
+ "file_name": "09_Dimensional_Results.xlsx",
+ "rel_path": "09_Dimensional_Results.xlsx",
+ "sha256": "6c6cc92af98782eb4d84779243df9db73844484b0c87b4281e152fdf6aaf3f94",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:08:49",
+ "doc_type": "dimensional_results",
+ "title": "Dimensional Results",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Dimensional inspection results sheet for drawing 3306-1180 Rev C, inspected 2026-09-22 by L. Moreno. Six characteristics were measured on five samples each (S1-S5), and all are recorded as PASS. Every reading falls within its stated requirement.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "Drawing number and revision",
+   "value": "3306-1180 Rev C",
+   "location": "sheet Dimensional Results, R2",
+   "quote": "Drawing | 3306-1180 Rev C",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "date",
+   "subject": "Inspection date",
+   "value": "2026-09-22",
+   "location": "sheet Dimensional Results, R2",
+   "quote": "Inspection date | 2026-09-22",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "signature",
+   "subject": "Inspector",
+   "value": "L. Moreno",
+   "location": "sheet Dimensional Results, R2",
+   "quote": "Inspector | L. Moreno",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "specification",
+   "subject": "Overall length (balloon 1)",
+   "value": "64.00 ±0.10",
+   "location": "sheet Dimensional Results, R4",
+   "quote": "Overall length | 64.00 ±0.10",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Gauge for overall length",
+   "value": "CMM-04",
+   "location": "sheet Dimensional Results, R4",
+   "quote": "64.00 ±0.10 | CMM-04",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "result",
+   "subject": "Overall length readings S1-S5",
+   "value": "64.02, 63.98, 64.01, 64, 63.99 - PASS",
+   "location": "sheet Dimensional Results, R4",
+   "quote": "64.02 | 63.98 | 64.01 | 64 | 63.99 | PASS",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore diameter (balloon 2)",
+   "value": "8.000 +0.015 / -0.000",
+   "location": "sheet Dimensional Results, R5",
+   "quote": "Bore diameter | 8.000 +0.015 / -0.000",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Gauge for bore diameter",
+   "value": "BG-11",
+   "location": "sheet Dimensional Results, R5",
+   "quote": "-0.000 | BG-11",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "result",
+   "subject": "Bore diameter readings S1-S5",
+   "value": "8.006, 8.009, 8.007, 8.01, 8.008 - PASS",
+   "location": "sheet Dimensional Results, R5",
+   "quote": "8.006 | 8.009 | 8.007 | 8.01 | 8.008 | PASS",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "specification",
+   "subject": "Hole spacing (balloon 3)",
+   "value": "25.00 ±0.05",
+   "location": "sheet Dimensional Results, R6",
+   "quote": "Hole spacing | 25.00 ±0.05",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "result",
+   "subject": "Hole spacing readings S1-S5",
+   "value": "25.01, 24.99, 25, 25.02, 24.99 - PASS",
+   "location": "sheet Dimensional Results, R6",
+   "quote": "25.01 | 24.99 | 25 | 25.02 | 24.99 | PASS",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "specification",
+   "subject": "Flatness (balloon 4)",
+   "value": "0.02 max",
+   "location": "sheet Dimensional Results, R7",
+   "quote": "Flatness | 0.02 max",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "result",
+   "subject": "Flatness readings S1-S5",
+   "value": "0.011, 0.009, 0.013, 0.01, 0.012 - PASS",
+   "location": "sheet Dimensional Results, R7",
+   "quote": "0.011 | 0.009 | 0.013 | 0.01 | 0.012 | PASS",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore surface finish Ra (balloon 5)",
+   "value": "0.8 max (um)",
+   "location": "sheet Dimensional Results, R8",
+   "quote": "Bore surface finish Ra (um) | 0.8 max",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Gauge for surface finish",
+   "value": "PR-07",
+   "location": "sheet Dimensional Results, R8",
+   "quote": "0.8 max | PR-07",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "result",
+   "subject": "Surface finish readings S1-S5",
+   "value": "0.52, 0.61, 0.48, 0.57, 0.55 - PASS",
+   "location": "sheet Dimensional Results, R8",
+   "quote": "0.52 | 0.61 | 0.48 | 0.57 | 0.55 | PASS",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "specification",
+   "subject": "Thickness (balloon 6)",
+   "value": "6.35 ±0.05",
+   "location": "sheet Dimensional Results, R9",
+   "quote": "Thickness | 6.35 ±0.05",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  },
+  {
+   "kind": "result",
+   "subject": "Thickness readings S1-S5",
+   "value": "6.36, 6.392, 6.34, 6.35, 6.37 - PASS",
+   "location": "sheet Dimensional Results, R9",
+   "quote": "6.36 | 6.392 | 6.34 | 6.35 | 6.37 | PASS",
+   "check": "verified",
+   "found_in": "sheet Dimensional Results"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "11_Material_Cert_Heat_K44718.pdf",
+ "rel_path": "11_Material_Cert_Heat_K44718.pdf",
+ "sha256": "368202ec0d98d2c07d48c589f49c0dd24f985ecfbde1cd9bbb8ba82465f3e859",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nMill Test Certificate\n Product\nSpecification\nHeat\nSize\nDate\n316L stainless steel bar\nASTM A276\nK44718\nDia 25 mm\n2026-08-30\nElement\nRequirement (%)\nResult (%)\nC\n0.030 max\n0.021\nCr\n16.0 - 18.0\n17.2\nNi\n10.0 - 14.0\n12.1\nMo\n2.0 - 3.0\n2.3\nWe certify the material conforms to ASTM A276 316L."
+  }
+ ],
+ "warnings": []
+}

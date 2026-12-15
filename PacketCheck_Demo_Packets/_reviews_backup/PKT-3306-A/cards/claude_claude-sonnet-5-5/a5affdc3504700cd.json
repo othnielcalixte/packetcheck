@@ -1,0 +1,146 @@
+{
+ "file_name": "06_PFMEA_3306-1180.xlsx",
+ "rel_path": "06_PFMEA_3306-1180.xlsx",
+ "sha256": "a5affdc3504700cdad7e51bf51a723e09afd56ae0ed69e23a438602c6bee7b72",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:08:22",
+ "doc_type": "pfmea",
+ "title": "PFMEA - 3306-1180 - Rev C",
+ "doc_number": "",
+ "revision": "Rev C",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Process FMEA for part 3306-1180, Rev C, covering nine process steps from receiving bar stock through shipping. Each step lists failure mode, effect, severity, occurrence, detection and RPN. The RPN values all equal S x O x D, with a maximum of 90 for deburr. The sheet is marked as a synthetic test document.",
+ "facts": [
+  {
+   "kind": "part_number",
+   "subject": "Part number",
+   "value": "3306-1180",
+   "location": "sheet PFMEA Rev C, R2",
+   "quote": "PFMEA - 3306-1180 - Rev C",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "revision",
+   "subject": "PFMEA revision",
+   "value": "Rev C",
+   "location": "sheet PFMEA Rev C, R2",
+   "quote": "PFMEA - 3306-1180 - Rev C",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 10 wrong material risk",
+   "value": "S9 O2 D3 RPN 54; control: Cert review",
+   "location": "sheet PFMEA Rev C, R4",
+   "quote": "Wrong material | Corrosion / biocompat risk | 9",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 20 saw cut",
+   "value": "S3 O3 D3 RPN 27; First-piece check",
+   "location": "sheet PFMEA Rev C, R5",
+   "quote": "Blank too short | Scrap | 3 | Stop setting | 3 | First-piece check | 3 | 27",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Step 30 machine and fixture",
+   "value": "3-axis mill M-12, manual vise fixture",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "30 CNC machining - 3-axis mill M-12, manual vise fixture",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 30 bore oversize risk",
+   "value": "S8 O3 D3 RPN 72; Effect: Pump misalignment",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "Bore oversize | Pump misalignment | 8 | Tool wear | 3",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Step 30 bore inspection gage",
+   "value": "BG-11 check per Control Plan",
+   "location": "sheet PFMEA Rev C, R6",
+   "quote": "BG-11 check per Control Plan",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 40 deburr",
+   "value": "S6 O3 D5 RPN 90; control: Visual",
+   "location": "sheet PFMEA Rev C, R7",
+   "quote": "Sharp edge left | Handling injury | 6 | Missed edge | 3 | Visual | 5 | 90",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "specification",
+   "subject": "Step 50 passivation requirement",
+   "value": "Supplier cert per ASTM A967",
+   "location": "sheet PFMEA Rev C, R8",
+   "quote": "Supplier cert per ASTM A967",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 50 passivation ratings",
+   "value": "S8 O2 D4 RPN 64",
+   "location": "sheet PFMEA Rev C, R8",
+   "quote": "Incomplete passivation | Corrosion | 8 | Bath chemistry | 2",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 60 dimensional inspection",
+   "value": "S8 O2 D3 RPN 48; controls: MSA, calibration",
+   "location": "sheet PFMEA Rev C, R9",
+   "quote": "MSA, calibration | 3 | 48",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 70 surface finish check",
+   "value": "S7 O2 D3 RPN 42; control: Calibration (profilometer error)",
+   "location": "sheet PFMEA Rev C, R10",
+   "quote": "Rough bore not detected | Seal wear | 7 | Profilometer error | 2",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 80 clean and package",
+   "value": "S5 O2 D4 RPN 40; control: Visual",
+   "location": "sheet PFMEA Rev C, R11",
+   "quote": "Contamination | Customer rejection | 5 | Dirty bags | 2 | Visual | 4 | 40",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  },
+  {
+   "kind": "other",
+   "subject": "Step 90 ship",
+   "value": "S6 O2 D3 RPN 36; control: Label scan",
+   "location": "sheet PFMEA Rev C, R12",
+   "quote": "Wrong part shipped | Line stop at customer | 6 | Label mix-up | 2 | Label scan | 3 | 36",
+   "check": "verified",
+   "found_in": "sheet PFMEA Rev C"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

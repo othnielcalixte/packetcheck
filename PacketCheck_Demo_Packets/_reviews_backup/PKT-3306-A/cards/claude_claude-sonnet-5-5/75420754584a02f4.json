@@ -1,0 +1,183 @@
+{
+ "file_name": "13_OQ_Protocol_OQ-3306-02.pdf",
+ "rel_path": "13_OQ_Protocol_OQ-3306-02.pdf",
+ "sha256": "75420754584a02f4f138459ebaa4f5144dbb9eb9451f409a2e2fa7fd5cbd335f",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:23",
+ "doc_type": "oq_protocol",
+ "title": "Operational Qualification Protocol",
+ "doc_number": "OQ-3306-02",
+ "revision": "A",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Operational Qualification protocol OQ-3306-02 Rev A for part 3306-1180 (Bracket, Pump Mount) at Proseware Machining. It defines three runs (low, nominal, high) on 5-axis Cell 4 (5X-200) with 30 parts each. Acceptance requires all 90 parts to meet every drawing characteristic, including bore surface finish Ra 0.8 max. No signature or approval block appears in the text provided.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "Protocol document number",
+   "value": "OQ-3306-02",
+   "location": "page 1",
+   "quote": "OQ-3306-02",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "revision",
+   "subject": "Protocol revision",
+   "value": "A",
+   "location": "page 1",
+   "quote": "OQ-3306-02 A",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number",
+   "value": "3306-1180 (Bracket, Pump Mount)",
+   "location": "page 1",
+   "quote": "3306-1180 (Bracket, Pump Mount)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Supplier",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "revision",
+   "subject": "Part drawing revision under qualification",
+   "value": "Rev C",
+   "location": "page 1, 1. Purpose",
+   "quote": "produces 3306-1180 Rev C parts conforming to the drawing",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Machine",
+   "value": "5X-200 (Cell 4)",
+   "location": "page 1, 2. Equipment",
+   "quote": "5X-200 (Cell 4); fixture HF-3306",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Fixture",
+   "value": "HF-3306",
+   "location": "page 1, 2. Equipment",
+   "quote": "fixture HF-3306",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "CMM",
+   "value": "CMM-04",
+   "location": "page 1, 2. Equipment",
+   "quote": "CMM-04",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Bore gauge",
+   "value": "BG-11",
+   "location": "page 1, 2. Equipment",
+   "quote": "bore gauge BG-11",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Profilometer",
+   "value": "PR-07",
+   "location": "page 1, 2. Equipment",
+   "quote": "profilometer PR-07",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Calibration requirement",
+   "value": "All measuring equipment must be in calibration on the execution dates",
+   "location": "page 1, 2. Equipment",
+   "quote": "All measuring equipment must be in calibration on the execution dates.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Low run parameters",
+   "value": "6000 rpm, 400 mm/min, 30 parts",
+   "location": "page 1, 3. Runs",
+   "quote": "Low 6000 400 30",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Nominal run parameters",
+   "value": "8000 rpm, 600 mm/min, 30 parts",
+   "location": "page 1, 3. Runs",
+   "quote": "Nominal 8000 600 30",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "High run parameters",
+   "value": "10000 rpm, 800 mm/min, 30 parts",
+   "location": "page 1, 3. Runs",
+   "quote": "High 10000 800 30",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Acceptance criteria",
+   "value": "All 90 parts meet every drawing characteristic",
+   "location": "page 1, 4. Acceptance criteria",
+   "quote": "All 90 parts meet every drawing characteristic",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore surface finish",
+   "value": "Ra 0.8 max",
+   "location": "page 1, 4. Acceptance criteria",
+   "quote": "bore surface finish Ra 0.8 max",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "signature",
+   "subject": "Protocol approval signatures",
+   "value": "blank",
+   "location": "page 1",
+   "quote": "Operational Qualification Protocol",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [
+  {
+   "severity": "minor",
+   "what": "No approval/signature block or date is present in the protocol text; protocol approval cannot be verified.",
+   "location": "page 1",
+   "quote": "Operational Qualification Protocol",
+   "why": "A protocol should be approved before execution; absence of approval evidence weakens its validity.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "notes": []
+}

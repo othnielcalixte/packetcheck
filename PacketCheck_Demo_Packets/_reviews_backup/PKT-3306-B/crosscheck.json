@@ -1,0 +1,93 @@
+{
+ "packet": "PKT-3306-B",
+ "created": "2026-12-01T10:09:43",
+ "cards_model": "claude:claude-sonnet-5-5",
+ "ref_document": "04_Drawing_3306-1180_RevC.pdf",
+ "ref_part_number": "3306-1180",
+ "ref_revision": "C",
+ "ref_material": "316L",
+ "findings": [
+  {
+   "id": "X01",
+   "check": "deliverables",
+   "severity": "minor",
+   "category": "missing_document",
+   "what": "WI-3306-30 Rev C is cited by 16_Training_Records_Cell4.pdf, but it is not in the packet. Waiting for the reviewer's answer (run `requests`).",
+   "where": [
+    "16_Training_Records_Cell4.pdf: page 1"
+   ],
+   "why": "Another document relies on it, so that part of the packet can't be confirmed without it.",
+   "evidence": [
+    {
+     "file": "16_Training_Records_Cell4.pdf",
+     "location": "page 1",
+     "quote": "WI-3306-30 Rev C"
+    }
+   ],
+   "basis": "document text"
+  }
+ ],
+ "checks": [
+  {
+   "check": "part_numbers",
+   "status": "ran",
+   "findings": 0,
+   "note": "reference part number 3306-1180; looked for same-shaped numbers in 16 files"
+  },
+  {
+   "check": "revision",
+   "status": "ran",
+   "findings": 0,
+   "note": "design record 3306-1180 Rev C; change-describing documents skipped"
+  },
+  {
+   "check": "material",
+   "status": "ran",
+   "findings": 0,
+   "note": "required material 316L"
+  },
+  {
+   "check": "specs",
+   "status": "ran",
+   "findings": 0,
+   "note": "4 drawing characteristics. 07_Control_Plan_3306-1180.xlsx: 4/4 characteristics; 09_Dimensional_Results.xlsx: 4/4 characteristics"
+  },
+  {
+   "check": "measurements",
+   "status": "ran",
+   "findings": 0,
+   "note": "3 measured rows checked against drawing limits"
+  },
+  {
+   "check": "capability",
+   "status": "ran",
+   "findings": 0,
+   "note": "4 Cpk/Ppk values vs. requirement 1.33"
+  },
+  {
+   "check": "calibration",
+   "status": "ran",
+   "findings": 0,
+   "note": "BG-11 due 2027-03-01; CMM-04 due 2027-03-01; PR-07 due 2027-03-01"
+  },
+  {
+   "check": "dates",
+   "status": "ran",
+   "findings": 0,
+   "note": "submission date 2026-11-02"
+  },
+  {
+   "check": "deliverables",
+   "status": "ran",
+   "findings": 1,
+   "note": "56 references checked against 16 files; 1 too vague to resolve"
+  },
+  {
+   "check": "pfmea_coverage",
+   "status": "ran",
+   "findings": 0,
+   "note": "flow steps [10, 20, 30, 40, 50, 60, 70, 80, 90]; PFMEA steps [10, 20, 30, 40, 50, 60, 70, 80, 90]"
+  }
+ ],
+ "files_without_cards": []
+}

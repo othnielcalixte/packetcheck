@@ -1,0 +1,182 @@
+{
+ "file_name": "04_Drawing_3306-1180_RevC.pdf",
+ "rel_path": "04_Drawing_3306-1180_RevC.pdf",
+ "sha256": "d8eef863dbf38a4545db72c5c42e92586f77fcc948b069e2c7fcc4e5374c8f5f",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:08:01",
+ "doc_type": "drawing",
+ "title": "Engineering Drawing",
+ "doc_number": "3306-1180",
+ "revision": "C",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Engineering drawing for part 3306-1180 (Bracket, Pump Mount), Rev C, supplier Proseware Machining. It lists six characteristics with tolerances, with the bore diameter and bore surface finish designated CTQ. Rev C, per CR-2026-1122, designates the bore as CTQ and tightens the bore finish from Ra 1.6 to Ra 0.8.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "Drawing number",
+   "value": "3306-1180",
+   "location": "page 1",
+   "quote": "3306-1180 (Bracket, Pump Mount)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "revision",
+   "subject": "Drawing revision",
+   "value": "C",
+   "location": "page 1",
+   "quote": "Engineering Drawing 3306-1180 C",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number / description",
+   "value": "3306-1180 (Bracket, Pump Mount)",
+   "location": "page 1",
+   "quote": "3306-1180 (Bracket, Pump Mount)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "other",
+   "subject": "Supplier",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Overall length (balloon 1)",
+   "value": "64.00 ±0.10",
+   "location": "page 1",
+   "quote": "Overall length 64.00 ±0.10",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore diameter (balloon 2), CTQ",
+   "value": "8.000 +0.015 / -0.000",
+   "location": "page 1",
+   "quote": "Bore diameter 8.000 +0.015 / -0.000 Yes",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Hole spacing (balloon 3)",
+   "value": "25.00 ±0.05",
+   "location": "page 1",
+   "quote": "Hole spacing 25.00 ±0.05",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Flatness (balloon 4)",
+   "value": "0.02 max",
+   "location": "page 1",
+   "quote": "Flatness 0.02 max",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore surface finish Ra (balloon 5), CTQ",
+   "value": "0.8 max (um)",
+   "location": "page 1",
+   "quote": "Bore surface finish Ra (um) 0.8 max Yes",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Thickness (balloon 6)",
+   "value": "6.35 ±0.05",
+   "location": "page 1",
+   "quote": "Thickness 6.35 ±0.05",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "material",
+   "subject": "Material",
+   "value": "316L STAINLESS STEEL BAR PER ASTM A276",
+   "location": "page 1",
+   "quote": "MATERIAL: 316L STAINLESS STEEL BAR PER ASTM A276.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Passivation",
+   "value": "PASSIVATE PER ASTM A967 AFTER MACHINING",
+   "location": "page 1",
+   "quote": "PASSIVATE PER ASTM A967 AFTER MACHINING.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "CTQ requirements",
+   "value": "CPK >= 1.33 AND GAGE R&R; < 10% OF TOLERANCE",
+   "location": "page 1",
+   "quote": "CTQ CHARACTERISTICS REQUIRE CPK >= 1.33 AND GAGE R&R; < 10% OF TOLERANCE.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Edge break",
+   "value": "0.2 MAX",
+   "location": "page 1",
+   "quote": "BREAK ALL SHARP EDGES 0.2 MAX.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "change_description",
+   "subject": "Rev B change",
+   "value": "Added edge break note, 2023-05-02",
+   "location": "page 1",
+   "quote": "Added edge break note",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "change_description",
+   "subject": "Rev C change",
+   "value": "CR-2026-1122: bore designated CTQ; bore finish Ra 1.6 to Ra 0.8",
+   "location": "page 1",
+   "quote": "CR-2026-1122: bore designated CTQ; bore finish Ra 1.6 to Ra 0.8",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "Rev C date",
+   "value": "2026-08-18",
+   "location": "page 1",
+   "quote": "2026-08-18",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "document_reference",
+   "subject": "Change request reference",
+   "value": "CR-2026-1122",
+   "location": "page 1",
+   "quote": "CR-2026-1122",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [],
+ "notes": []
+}

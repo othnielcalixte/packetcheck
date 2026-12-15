@@ -1,0 +1,93 @@
+{
+ "file_name": "12_Passivation_Cert.pdf",
+ "rel_path": "12_Passivation_Cert.pdf",
+ "sha256": "a3befd12caf5a16f11f89bf91422776c3e4bdf87806faa19394cbc62a6e88c39",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:09:12",
+ "doc_type": "material_cert",
+ "title": "Certificate of Passivation",
+ "doc_number": "",
+ "revision": "",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Certificate of Passivation issued by Proseware Machining for 400 parts of part number 3306-1180, processed on 2026-09-20 to ASTM A967 (Nitric 2). States parts were cleaned, passivated and water-immersion tested for 24 h with no rust observed. The certificate shows no signature, approver or lot number.",
+ "facts": [
+  {
+   "kind": "other",
+   "subject": "Customer / processor",
+   "value": "Proseware Machining",
+   "location": "page 1",
+   "quote": "Proseware Machining",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number",
+   "value": "3306-1180",
+   "location": "page 1",
+   "quote": "3306-1180",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "measurement",
+   "subject": "Quantity",
+   "value": "400",
+   "location": "page 1",
+   "quote": "400",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "date",
+   "subject": "Process date",
+   "value": "2026-09-20",
+   "location": "page 1",
+   "quote": "2026-09-20",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "specification",
+   "subject": "Passivation specification",
+   "value": "ASTM A967 (Nitric 2)",
+   "location": "page 1",
+   "quote": "ASTM A967 (Nitric 2)",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "kind": "result",
+   "subject": "Water immersion test (24 h)",
+   "value": "no rust observed",
+   "location": "page 1",
+   "quote": "tested (water immersion, 24 h) with no rust observed",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "concerns": [
+  {
+   "severity": "major",
+   "what": "The certificate has no signature, authorized approver name or approval date, so it is not authenticated.",
+   "location": "page 1",
+   "quote": "Certificate of Passivation",
+   "why": "A certificate without an authorized signature or approval is not objective evidence and may not be accepted in the PPAP/change package.",
+   "check": "verified",
+   "found_in": "page 1"
+  },
+  {
+   "severity": "minor",
+   "what": "No material lot/heat number, certificate number or part revision is given, so traceability to the processed parts is limited.",
+   "location": "page 1",
+   "quote": "Part Number",
+   "why": "Traceability of the passivation lot to the part lot and revision cannot be verified.",
+   "check": "verified",
+   "found_in": "page 1"
+  }
+ ],
+ "notes": []
+}

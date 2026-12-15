@@ -1,0 +1,29 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "01_Cover_Letter_CR-2026-1122.docx",
+ "rel_path": "01_Cover_Letter_CR-2026-1122.docx",
+ "sha256": "c523c0e36916bf72584f0ffa80b681851f0aba2414c86d516eb1d2312317b711",
+ "ext": ".docx",
+ "method": "python-docx",
+ "units": [
+  {
+   "label": "section: (start of document)",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD"
+  },
+  {
+   "label": "section: PPAP Submission Cover Letter - CR-2026-1122",
+   "text": "To: Supplier Quality Engineering, Litware Medical\nFrom: Quality, Proseware Machining\nDate: 2026-11-02\nSubject: PPAP Level 3 for 3306-1180 Bracket, Pump Mount, drawing Rev B to Rev C"
+  },
+  {
+   "label": "section: Summary of change",
+   "text": "Under change request CR-2026-1122, machining of 3306-1180 is moving from the manual 3-axis mill M-12 to the automated 5-axis machining Cell 4 (5X-200) to add capacity and improve bore consistency. With this change, drawing 3306-1180 is revised from Rev B to Rev C: the bore diameter is designated CTQ and the bore surface finish requirement is tightened from Ra 1.6 um to Ra 0.8 um. Material (316L stainless steel bar) and passivation (ASTM A967) are unchanged."
+  },
+  {
+   "label": "section: Enclosed deliverables",
+   "text": "- Part Submission Warrant\n- PPAP Checklist\n- Drawing 3306-1180 Rev C\n- Process Flow Diagram\n- PFMEA\n- Control Plan\n- MSA - Bore gauge BG-11\n- Dimensional Results\n- Capability Study\n- Material Certification (Heat K44718)\n- Passivation Certificate\n- OQ Protocol OQ-3306-02\n- OQ Report OQR-3306-02\n- Calibration Records\n- Training Records - Cell 4 operators\nPlease contact the undersigned with any questions. - Priya Nair, Quality Manager, Proseware Machining"
+  }
+ ],
+ "warnings": [
+  "Word files have no fixed page numbers; locations are given by section heading."
+ ]
+}

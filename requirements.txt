@@ -1,0 +1,21 @@
+# --- reading documents (no AI) ---
+pypdf>=5.0
+python-docx>=1.1
+openpyxl>=3.1
+pydantic>=2.7
+python-dotenv>=1.0
+
+# --- AI, through LangChain ---
+langchain-core>=0.3
+langchain-anthropic>=0.3  # Claude
+langchain-openai>=0.3     # Gemini, company API at work, Azure OpenAI
+langchain-ollama>=0.3     # local models (class demo, or any machine that can run Ollama)
+
+# --- user interface ---
+streamlit>=1.40
+
+# --- tests ---
+pytest>=8
+
+# Optional: `pip install pymupdf` for better PDF text on complex tables.
+# PyMuPDF is AGPL-licensed, so check with IT before installing it on a work machine.

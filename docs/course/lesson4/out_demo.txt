@@ -1,0 +1,20 @@
+1. Check the AI's answer against the FactCard shape
+   ok: control_plan, 4 facts, 1 concern
+   card.facts[1].value = '1.20 ±0.10'   (dot access, like a dataclass)
+
+2. A broken answer is refused, with every problem named
+   summary: Field required
+   facts.0.value: Input should be a valid string
+   facts.0.quote: Field required
+
+3. Check every quote against the real file (Lesson 2)
+   verified    'Part Number | 7741-0251'
+   verified    '3. Wall thickness | 1.20 ±0.10'
+   verified    'Material grade | PC-245'
+   unverified  'CMM-02 calibrated on 2026-08-15'
+   verified    'CP-7741-0215 | Part Number | 7741-0251'   (the concern)
+
+4. Store it, and read it back
+   check counts: {'verified': 4, 'unverified': 1}
+   as JSON: 1813 characters
+   read back identical: True

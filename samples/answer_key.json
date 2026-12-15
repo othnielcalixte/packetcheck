@@ -1,0 +1,116 @@
+{
+  "packet": "RC-DEMO-7741",
+  "expected_verdict": "NOT READY",
+  "planted_errors": [
+    {
+      "id": "E01",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "06_Control_Plan_7741-0215.xlsx",
+      "where": "Sheet 'Control Plan', header row, 'Part Number' cell (D2)",
+      "what": "Control Plan header lists part number 7741-0251; every other document uses 7741-0215 (digits transposed).",
+      "why": "The control plan does not identify the part under review, so it may not be controlling the right part.",
+      "found_value": "7741-0251",
+      "expected_value": "7741-0215"
+    },
+    {
+      "id": "E02",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "06_Control_Plan_7741-0215.xlsx",
+      "where": "Sheet 'Control Plan', row '3. Wall thickness', Specification column",
+      "what": "Control Plan wall thickness spec is 1.20 \u00b10.10, but Drawing Rev D specifies 1.20 \u00b10.05 (03_Drawing, page 1, balloon 3).",
+      "why": "Production would accept CTQ parts up to 0.05 mm outside the drawing tolerance.",
+      "found_value": "1.20 \u00b10.10",
+      "expected_value": "1.20 \u00b10.05"
+    },
+    {
+      "id": "E03",
+      "severity": "critical",
+      "category": "data_mismatch",
+      "file": "10_Material_Certification_Lot_R-55821.pdf",
+      "where": "Page 1, product table, 'Grade' column",
+      "what": "Material cert for lot R-55821 shows grade PC-210 (the discontinued resin). Drawing Rev D and the cover letter require PC-245.",
+      "why": "The whole change is the material switch; the cert does not prove the new material was used.",
+      "found_value": "PC-210",
+      "expected_value": "PC-245"
+    },
+    {
+      "id": "E04",
+      "severity": "major",
+      "category": "revision_mismatch",
+      "file": "11_OQ_Protocol_OQ-7741-01.pdf",
+      "where": "Page 1, section 1 'Purpose'",
+      "what": "OQ protocol says it qualifies 7741-0215 Rev C; the packet is for Rev D.",
+      "why": "The protocol is tied to the old revision, so it is unclear the qualification covers the changed design record.",
+      "found_value": "Rev C",
+      "expected_value": "Rev D"
+    },
+    {
+      "id": "E05",
+      "severity": "critical",
+      "category": "failed_acceptance_criterion",
+      "file": "08_Dimensional_Results.xlsx",
+      "where": "Sheet 'Dimensional Results', row balloon 4 'Hole diameter', column S4",
+      "what": "Hole diameter sample S4 = 3.270 mm exceeds the drawing maximum of 3.25 mm (3.20 +0.05), yet the row is marked ACCEPT.",
+      "why": "A CTQ characteristic is out of tolerance and was dispositioned as acceptable.",
+      "found_value": "3.270 / ACCEPT",
+      "expected_value": "<= 3.250 or REJECT"
+    },
+    {
+      "id": "E06",
+      "severity": "critical",
+      "category": "failed_acceptance_criterion",
+      "file": "09_Capability_Study.pdf",
+      "where": "Page 1, capability table row 'Wall thickness' and the Conclusion paragraph",
+      "what": "Wall thickness Cpk = 1.21, below the required 1.33, but the conclusion states all characteristics meet Cpk >= 1.33.",
+      "why": "A CTQ characteristic is not capable, and the report's conclusion contradicts its own data.",
+      "found_value": "Cpk 1.21",
+      "expected_value": "Cpk >= 1.33"
+    },
+    {
+      "id": "E07",
+      "severity": "major",
+      "category": "missing_approval",
+      "file": "12_OQ_Report_OQR-7741-01.pdf",
+      "where": "Page 2, Approvals table, row 'Approved by (Quality Assurance)'",
+      "what": "The QA approval row of the OQ report is blank (no name, signature, or date).",
+      "why": "An unapproved validation report is not an effective record and cannot support PPAP approval.",
+      "found_value": "blank",
+      "expected_value": "QA name, signature, date"
+    },
+    {
+      "id": "E08",
+      "severity": "major",
+      "category": "data_mismatch",
+      "file": "12_OQ_Report_OQR-7741-01.pdf",
+      "where": "Page 1 (executed 2026-09-03 on CMM-02) vs 13_Calibration_Cert_CMM-02.pdf page 1 (calibration due 2026-08-15)",
+      "what": "OQ measurements were taken on CMM-02 on 2026-09-03, but CMM-02's calibration expired on 2026-08-15.",
+      "why": "Measurements from an out-of-calibration gage are not valid evidence; the OQ data may need to be re-measured.",
+      "found_value": "Executed 2026-09-03, cal due 2026-08-15",
+      "expected_value": "Calibration current at execution"
+    },
+    {
+      "id": "E09",
+      "severity": "critical",
+      "category": "missing_document",
+      "file": "02_PPAP_Checklist.xlsx",
+      "where": "Sheet 'Checklist', row 'PQ Report' (file reference 14_PQ_Report_PQR-7741-01.pdf); also listed in cover letter enclosures",
+      "what": "PQ Report PQR-7741-01 is marked Required=Y and Submitted=Y, but no PQ report file is in the packet.",
+      "why": "A required validation deliverable is missing, so process performance at production conditions is not demonstrated.",
+      "found_value": "File not present",
+      "expected_value": "14_PQ_Report_PQR-7741-01.pdf in packet"
+    },
+    {
+      "id": "E10",
+      "severity": "major",
+      "category": "incomplete_traceability",
+      "file": "05_PFMEA_7741-0215.xlsx",
+      "where": "Sheet 'PFMEA Rev D' - no row for step 50 (compare 04_Process_Flow_7741-0215.pdf, page 1, step 50)",
+      "what": "Process Flow step 50 'Ultrasonic insert installation' has no matching PFMEA row; PFMEA jumps from step 40 to 60.",
+      "why": "Every process step must be risk-assessed; insert installation failures (weak pull-out, cracked boss) are unanalyzed.",
+      "found_value": "Steps 10,20,30,40,60,70",
+      "expected_value": "Steps 10-70 incl. 50"
+    }
+  ]
+}

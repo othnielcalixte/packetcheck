@@ -1,0 +1,192 @@
+{
+ "file_name": "07_Control_Plan_3306-1180.xlsx",
+ "rel_path": "07_Control_Plan_3306-1180.xlsx",
+ "sha256": "6bdbe395fff62216720e99a02286d8a217734c5c45d01bc23eca537f9062ac49",
+ "model": "claude:claude-sonnet-5-5",
+ "prompt_version": "cards-v1",
+ "created": "2026-12-01T10:08:29",
+ "doc_type": "control_plan",
+ "title": "Control Plan No. CP-3306-1180",
+ "doc_number": "CP-3306-1180",
+ "revision": "C",
+ "part_numbers": [
+  "3306-1180"
+ ],
+ "summary": "Control plan CP-3306-1180 for part 3306-1180 Rev C. It lists six dimensional and surface characteristics with specifications, gauges, sample sizes, frequencies and reaction plans, plus a passivation requirement controlled by certificate review. No approval or signature block, and no date, appears in the document.",
+ "facts": [
+  {
+   "kind": "document_reference",
+   "subject": "Control plan number",
+   "value": "CP-3306-1180",
+   "location": "sheet Control Plan, R2",
+   "quote": "Control Plan No. | CP-3306-1180",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "part_number",
+   "subject": "Part number",
+   "value": "3306-1180",
+   "location": "sheet Control Plan, R2",
+   "quote": "Part Number | 3306-1180",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "revision",
+   "subject": "Part revision",
+   "value": "C",
+   "location": "sheet Control Plan, R2",
+   "quote": "Part Number | 3306-1180 | Rev | C",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "specification",
+   "subject": "Overall length",
+   "value": "64.00 ±0.10",
+   "location": "sheet Control Plan, R4",
+   "quote": "1. Overall length | 64.00 ±0.10",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Overall length gauge, sample size and frequency",
+   "value": "CMM-04; 5; Per shift",
+   "location": "sheet Control Plan, R4",
+   "quote": "CMM-04 | 5 | Per shift",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore diameter",
+   "value": "8.000 +0.015 / -0.000",
+   "location": "sheet Control Plan, R5",
+   "quote": "2. Bore diameter | 8.000 +0.015 / -0.000",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Bore diameter gauge, sample size and frequency",
+   "value": "BG-11; 5; Every 10 parts",
+   "location": "sheet Control Plan, R5",
+   "quote": "BG-11 | 5 | Every 10 parts",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "specification",
+   "subject": "Hole spacing",
+   "value": "25.00 ±0.05",
+   "location": "sheet Control Plan, R6",
+   "quote": "3. Hole spacing | 25.00 ±0.05",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Hole spacing gauge",
+   "value": "CMM-04",
+   "location": "sheet Control Plan, R6",
+   "quote": "CMM-04 | 5 | Per shift",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "specification",
+   "subject": "Flatness",
+   "value": "0.02 max",
+   "location": "sheet Control Plan, R7",
+   "quote": "4. Flatness | 0.02 max",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Flatness gauge",
+   "value": "CMM-04",
+   "location": "sheet Control Plan, R7",
+   "quote": "CMM-04 | 5 | Per shift",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "specification",
+   "subject": "Bore surface finish Ra (um)",
+   "value": "0.8 max",
+   "location": "sheet Control Plan, R8",
+   "quote": "5. Bore surface finish Ra (um) | 0.8 max",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Surface finish gauge, sample size and frequency",
+   "value": "PR-07; 5; Every 10 parts",
+   "location": "sheet Control Plan, R8",
+   "quote": "PR-07 | 5 | Every 10 parts",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "specification",
+   "subject": "Thickness",
+   "value": "6.35 ±0.05",
+   "location": "sheet Control Plan, R9",
+   "quote": "6. Thickness | 6.35 ±0.05",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "equipment",
+   "subject": "Thickness gauge",
+   "value": "CMM-04",
+   "location": "sheet Control Plan, R9",
+   "quote": "CMM-04 | 5 | Per shift",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "specification",
+   "subject": "Passivation",
+   "value": "ASTM A967",
+   "location": "sheet Control Plan, R10",
+   "quote": "Passivation | ASTM A967 | Cert review",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "kind": "other",
+   "subject": "Passivation control method, frequency and reaction",
+   "value": "Cert review; Each lot; Reject lot",
+   "location": "sheet Control Plan, R10",
+   "quote": "Cert review | Each lot | Each lot | Reject lot",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  }
+ ],
+ "concerns": [
+  {
+   "severity": "minor",
+   "what": "The passivation row has no characteristic number, unlike rows 1-6.",
+   "location": "sheet Control Plan, R10",
+   "quote": "Passivation | ASTM A967",
+   "why": "Inconsistent numbering could suggest the row was added later or is not formally controlled.",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  },
+  {
+   "severity": "minor",
+   "what": "The control plan has no approval or signature block and no date or revision history of its own. The only revision shown is the part Rev C.",
+   "location": "sheet Control Plan, R2",
+   "quote": "Control Plan No. | CP-3306-1180 | Part Number | 3306-1180 | Rev | C",
+   "why": "A control plan without approval signatures or a date cannot show that it was reviewed and released for the PPAP.",
+   "check": "verified",
+   "found_in": "sheet Control Plan"
+  }
+ ],
+ "notes": []
+}

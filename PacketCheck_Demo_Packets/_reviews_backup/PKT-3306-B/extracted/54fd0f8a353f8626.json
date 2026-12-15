@@ -1,0 +1,15 @@
+{
+ "reader_version": "reader-v1",
+ "file_name": "13_OQ_Protocol_OQ-3306-02.pdf",
+ "rel_path": "13_OQ_Protocol_OQ-3306-02.pdf",
+ "sha256": "54fd0f8a353f8626412e0c50c620766abf8f5282417414227f7bb38be9a211ec",
+ "ext": ".pdf",
+ "method": "pypdf",
+ "units": [
+  {
+   "label": "page 1",
+   "text": "SYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nPage 1\nSYNTHETIC TEST DOCUMENT - FICTIONAL DATA - NOT A REAL RECORD\nOperational Qualification Protocol\n Document\nDoc No.\nRev\nPart Number\nSupplier\nOperational Qualification Protocol\nOQ-3306-02\nA\n3306-1180 (Bracket, Pump Mount)\nProseware Machining\n1. Purpose\nDemonstrate that 5-axis Cell 4 (5X-200) produces 3306-1180 Rev C parts conforming to the drawing at the low,\nnominal and high limits of the machining window.\n2. Equipment\n5X-200 (Cell 4); fixture HF-3306; CMM-04; bore gauge BG-11; profilometer PR-07. All measuring equipment must\nbe in calibration on the execution dates.\n3. Runs\n Run\nSpindle (rpm)\nFeed (mm/min)\nParts\nLow\n6000\n400\n30\nNominal\n8000\n600\n30\nHigh\n10000\n800\n30\n4. Acceptance criteria\nAll 90 parts meet every drawing characteristic, including bore surface finish Ra 0.8 max."
+  }
+ ],
+ "warnings": []
+}
