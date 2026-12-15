@@ -134,3 +134,9 @@
 - **Worked:** A caught 7/7 (code caught the wrong plastic, the out-of-tolerance diameter, the swapped part number, the expired caliper and the missing capability study; the model caught the 23.1 in-lb torque marked PASS and the blank QA approval). Verdict NOT READY, 12 calls, 142 s. The chat answered "highest removal torque?" with 23.1 in-lb and 3 verified quotes.
 - **Didn't work at first:** (1) the expired caliper was missed because one calibration cert listed two instruments, and `check_calibration` uses the cert's first due date for every asset on it. Split into one cert per instrument; the code limit is noted and not fixed (presentation day). (2) "TM-55" in the drawing note was read as a cited document that was missing. Removed.
 - **Honest result on B:** Ready with minor fixes, not Ready. There were no blocking issues, but the model asked 4 fair reviewer questions (no PSW form, PFMEA waived, caliper used for a ±0.05 thread pitch, no MSA). The key was left at READY instead of being changed to match the result.
+
+## 2026-12-14: Published to GitHub for the final submission
+- Built: turned the project into a git repo and pushed it to a public GitHub repo (github.com/othnielcalixte/packetcheck).
+- Worked: `.gitignore` keeps `.env`, `.venv/`, `reviews/`, `packets/` and caches out of the repo. Before pushing I checked that no real API key is in any file (only fake test keys like `sk-ant-secret-…`). All 36 offline tests pass.
+- Didn't work: the first `git push` failed with `HTTP 400 / RPC failed` because the push was large (sample PDFs and the slide deck). Fixed with `git config http.postBuffer 524288000` and pushing again.
+- Decision: personal or borrowed files (CLAUDE.md, presentation brief, one-pager, someone else's slide design) are left out of the public repo. The source zip for Canvas is made with `git archive`, so it holds exactly what's on GitHub.
